@@ -23,7 +23,7 @@ def main():
             row = json.loads(line)
             del row["generation_id"]
             out.write((json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n").encode())
-    print(hashlib.sha256(dest.read_bytes()).hexdigest(), dest.name)
+    print(hashlib.sha256(dest.read_bytes()).hexdigest(), dest.name, sep="  ")
 
 
 if __name__ == "__main__":
