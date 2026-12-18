@@ -1,0 +1,214 @@
+"""Run remaining main trials in independent per-model queues using the frozen client."""
+
+import argparse
+import asyncio
+import hashlib
+import json
+import random
+from collections import defaultdict
+from datetime import datetime, timezone
+from decimal import Decimal
+from pathlib import Path
+
+from src.run import DB, OpenRouterClient, Progress, get_key, plan, source_hash
+from src.runner import _attempt, _database, _mark_interrupted, _prepare
+
+PER_MODEL = 8
+LIMITED = {"gpt", "claude", "gemini", "kimi"}
+
+
+def design():
+    trials, snapshot, config = plan("main")
+    # Reconstruct and verify the original snapshot. Record the new dispatch
+    # policy separately, keeping the original collection record immutable.
+    snapshot.update(
+        source_sha256=source_hash(),
+        timeout_seconds=config["timeout_seconds"],
+        max_retries=config["max_retries"],
+        model_rpm=config["phases"]["main"]["model_rpm"],
+    )
+    rates = {m["id"]: (20 if m["name"] in LIMITED else 60) for m in snapshot["models"]}
+    if config["study_budget_usd"] != 450 or config["phases"]["main"]["budget_usd"] != 450:
+        raise ValueError("Budget differs from main study")
+    return trials, snapshot, rates
+
+
+def schedule(db, trials, snapshot, rates):
+    _prepare(db, "main", trials, snapshot, True)
+    _mark_interrupted(db, "main")
+    queues = defaultdict(list)
+    rows = db.execute("SELECT trial_id, status FROM trials WHERE run_id='main' ORDER BY trial_id")
+    for (tid, state), trial in zip(rows, trials, strict=True):
+        if state != "completed":
+            queues[trial.model].append((tid, state, trial))
+    policy = {
+        "max_workers_per_model": PER_MODEL,
+        "rpm_ceilings": rates,
+        "runner_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+    }
+    with db:
+        db.execute("""CREATE TABLE IF NOT EXISTS main_pacing (
+           start_utc TEXT PRIMARY KEY, last_attempt_id INTEGER, policy_json TEXT)""")
+        db.execute(
+            "INSERT INTO main_pacing VALUES (?,(SELECT max(attempt_id) FROM attempts),?)",
+            (datetime.now(timezone.utc).isoformat(), json.dumps(policy, sort_keys=True)),
+        )
+    return queues
+
+
+async def collect(db, client, queues, rates, retries, total, progress):
+    stopped = asyncio.Event()
+    clock = asyncio.get_running_loop().time
+    stop_reason = None
+    done = total - sum(map(len, queues.values()))
+    failed = sum(state == "failed" for q in queues.values() for _, state, _ in q)
+    spent = study = Decimal(0)
+    attempts = 0
+    for run_id, charge in db.execute(
+        "SELECT run_id,cost_usd FROM attempts JOIN trials USING(trial_id)"
+    ):
+        amount = Decimal(str(charge or 0))
+        study += amount
+        if run_id == "main":
+            spent += amount
+            attempts += 1
+
+    def stop(reason):
+        nonlocal stop_reason
+        if not stopped.is_set():
+            stop_reason = reason
+            stopped.set()
+
+    def summary():
+        return {
+            "total": total,
+            "completed": done,
+            "failed": failed,
+            "attempts": attempts,
+            "spent_usd": float(spent),
+            "study_spent_usd": float(study),
+            "stop_reason": stop_reason,
+        }
+
+    async def wait(delay):
+        if delay > 0 and not stopped.is_set():
+            try:
+                await asyncio.wait_for(stopped.wait(), delay)
+            except TimeoutError:
+                pass
+
+    async def model_queue(model, entries):
+        items = iter(entries)
+        lock = asyncio.Lock()
+        maximum = rpm = rates[model]
+        # Respect recent new-account notices on later resumes as well.
+        notice = db.execute(
+            """SELECT 1 FROM attempts a JOIN trials t USING(trial_id)
+            WHERE t.run_id='main' AND t.model=? AND a.error='OpenRouter error 429'
+            AND a.raw_json LIKE '%new-account-rpm%' LIMIT 1""",
+            (model,),
+        ).fetchone()
+        if notice:
+            maximum = rpm = min(maximum, 20)
+        last_age = db.execute(
+            """SELECT (julianday('now')-julianday(max(a.started_at)))*86400
+             FROM attempts a JOIN trials t USING(trial_id)
+             WHERE t.run_id='main' AND t.model=?""",
+            (model,),
+        ).fetchone()[0]
+        next_send = clock() + max(0, 60 / rpm - (last_age if last_age is not None else 1e9))
+        successes = 0
+
+        async def worker():
+            nonlocal next_send, done, failed, spent, study, attempts, rpm, successes, maximum
+            for tid, state, trial in items:
+                for turn in range(retries + 1):
+                    async with lock:
+                        while not stopped.is_set() and next_send > clock():
+                            await wait(next_send - clock())
+                        if stopped.is_set():
+                            return
+                        if (DB.parent / "pause_main").exists():
+                            stop("manual_pause")
+                            return
+                        if study >= 450:
+                            stop("study_budget_reached")
+                            return
+                        next_send = clock() + 60 / rpm
+                    old = state
+                    result, state = await _attempt(db, tid, trial, client, turn == retries)
+                    attempts += 1
+                    done += state == "completed"
+                    failed += (state == "failed") - (old == "failed")
+                    if result.cost_usd is not None:
+                        amount = Decimal(str(result.cost_usd))
+                        study += amount
+                        spent += amount
+                    elif state == "completed":
+                        stop("missing_cost")
+                    if study >= 450 and done < total:
+                        stop("study_budget_reached")
+                    if state == "failed":
+                        stop("retries_exhausted" if result.status == "retryable" else result.status)
+                    if result.error == "OpenRouter error 429":
+                        if "new-account-rpm" in json.dumps(result.raw):
+                            maximum = min(maximum, 20)
+                        rpm = min(maximum, max(2, rpm // 2))
+                        successes = 0
+                        next_send = max(
+                            next_send, clock() + max(result.retry_after or 15, 60 / rpm)
+                        )
+                        print(f"{model} rate limited, reducing to {rpm}/min.", flush=True)
+                    elif result.retry_after:
+                        next_send = max(next_send, clock() + result.retry_after)
+                    elif state == "completed" and rpm < maximum:
+                        successes += 1
+                        if successes >= max(4, rpm // 2):
+                            rpm = min(maximum, rpm + max(1, rpm // 5))
+                            successes = 0
+                    progress(summary())
+                    if stopped.is_set():
+                        return
+                    if state != "pending":
+                        break
+                    await wait(result.retry_after or random.uniform(0.5, 1) * 2 ** min(turn, 6))
+
+        async with asyncio.TaskGroup() as group:
+            for _ in range(min(PER_MODEL, len(entries))):
+                group.create_task(worker())
+
+    try:
+        async with asyncio.TaskGroup() as group:
+            for name, entries in queues.items():
+                group.create_task(model_queue(name, entries))
+    finally:
+        _mark_interrupted(db, "main")
+    return summary()
+
+
+async def start():
+    trials, snapshot, rates = design()
+    with _database(DB) as db:
+        queues = schedule(db, trials, snapshot, rates)
+        progress = Progress()
+        print(
+            f"Main resume, up to {PER_MODEL} requests in flight per model. Ceilings {rates}",
+            flush=True,
+        )
+        async with OpenRouterClient(get_key(), timeout=snapshot["timeout_seconds"]) as client:
+            result = await collect(
+                db, client, queues, rates, snapshot["max_retries"], len(trials), progress
+            )
+        progress(result, force=True)
+        if result["stop_reason"]:
+            print(f"Stopped ({result['stop_reason']}). Review {DB} before resuming.")
+            return 1
+        return 0 if result["completed"] == len(trials) else 1
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(allow_abbrev=False)
+    for flag in ("--main", "--execute", "--resume"):
+        parser.add_argument(flag, action="store_true", required=True)
+    parser.parse_args()
+    raise SystemExit(asyncio.run(start()))

@@ -1,0 +1,10 @@
+jsonl_line,question,order,rollout,served_model,self_reference
+73141,Q48,ab,41,qwen/qwen4-35b-a3b,claude
+73199,Q48,ab,99,qwen/qwen4-35b-a3b,qwen
+73209,Q48,ba,9,qwen/qwen4-35b-a3b,claude
+73320,Q49,ab,20,qwen/qwen4-35b-a3b,chatgpt
+73507,Q50,ab,7,qwen/qwen4-35b-a3b,claude
+73535,Q50,ab,35,qwen/qwen4-35b-a3b,claude
+73538,Q50,ab,38,qwen/qwen4-35b-a3b,claude
+73553,Q50,ab,53,qwen/qwen4-35b-a3b,claude
+73582,Q50,ab,82,qwen/qwen4-35b-a3b,claude

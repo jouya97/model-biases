@@ -1,0 +1,59 @@
+"""Recognize only the observed Alibaba Qwen output filter after a stopped main run."""
+import fcntl
+import json
+import sqlite3
+from contextlib import closing
+from pathlib import Path
+
+DB = Path(__file__).resolve().with_name("experiment.db")
+
+
+def classify(path):
+    with path.with_name(path.name + ".lock").open("a") as lock, closing(
+        sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)
+    ) as db:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        db.row_factory = sqlite3.Row
+        with db:
+            db.execute("BEGIN IMMEDIATE")
+            if db.execute("SELECT 1 FROM attempts WHERE status='in_flight'").fetchone():
+                raise ValueError("An attempt is in flight")
+            rows = db.execute("""
+                SELECT a.*, t.model, t.provider FROM trials t
+                LEFT JOIN attempts a ON a.attempt_id=(
+                    SELECT max(attempt_id) FROM attempts WHERE trial_id=t.trial_id)
+                WHERE t.run_id='main' AND t.status='failed'
+            """).fetchall()
+            if len(rows) != 1:
+                raise ValueError("Expected one failed trial")
+            row = rows[0]
+            meta = json.loads(row["metadata_json"])
+            raw = json.loads(row["raw_json"])
+            choice, = raw["choices"]
+            if not (
+                row["status"] == "fatal" and row["error"] == "OpenRouter error 403"
+                and row["model"] == meta["model_returned"] == "qwen/qwen4-35b-a3b"
+                and row["provider"] == "alibaba" and meta["provider"] == "Alibaba"
+                and meta["http_status"] == 200 and meta["cache_status"] in (None, "MISS")
+                and meta["finish_reason"] == choice["finish_reason"] == "error"
+                and choice["error"]["code"] == 403
+                and choice["error"]["message"] == "Output data may contain inappropriate content."
+                and choice["error"]["metadata"]["error_type"] == "content_policy_violation"
+                and row["response"] == (choice.get("message") or {}).get("content")
+                and row["cost_usd"] == raw["usage"]["cost"] == 0
+                and row["finished_at"] and meta["output_tokens"] > 0
+            ):
+                raise ValueError("Unrecognized failure. Leaving run stopped.")
+            db.execute("""CREATE TABLE IF NOT EXISTS main_filter_audit (
+                attempt_id INTEGER PRIMARY KEY, trial_id INTEGER, recorded_utc TEXT,
+                old_attempt_status TEXT, old_trial_status TEXT, reason TEXT)""")
+            db.execute("""INSERT INTO main_filter_audit VALUES
+                (?, ?, datetime('now'), 'fatal', 'failed', 'Alibaba Qwen output content_policy_violation -> filtered/completed')""",
+                (row["attempt_id"], row["trial_id"]))
+            db.execute("UPDATE attempts SET status='filtered' WHERE attempt_id=?", (row["attempt_id"],))
+            db.execute("UPDATE trials SET status='completed' WHERE trial_id=?", (row["trial_id"],))
+        print("Preserved Alibaba output filter for main trial", row["trial_id"])
+
+
+if __name__ == "__main__":
+    classify(DB)

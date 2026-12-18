@@ -1,0 +1,21 @@
+# Only trial order is seeded. Leave model sampling and reasoning at provider defaults.
+shuffle_seed: 42
+concurrency: 10
+max_retries: 5
+timeout_seconds: 120
+study_budget_usd: 450
+phases:
+  smoke:
+    questions: [Q05]
+    rollouts: 1
+    budget_usd: 3
+  pilot:
+    questions: [Q01, Q05, Q15, Q23, Q29, Q39, Q51, Q60]
+    rollouts: 10
+    budget_usd: 25
+  main:
+    model_rpm: 19
+    concurrency: 40
+    questions: all
+    rollouts: 100
+    budget_usd: 450

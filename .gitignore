@@ -1,2 +1,22 @@
 .env
 PLAN.md
+
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.db*
+*.sqlite*
+*.jsonl
+data/
+.DS_Store
+
+# Generated trial-level files and visualization sources
+/results/coding.csv
+/results/explore.json
+/results/qualified/unmatched.csv
+/results/widgets/
+*.jsonl.gz
+!/dataset/main.jsonl.gz

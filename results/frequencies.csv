@@ -1,0 +1,2565 @@
+id,model,order,label,count,total,labels,per_trial,per_label,before_alias,additional_leading
+Q01,All,single,47,410,900,900,0.4555556,0.4555556,410,0
+Q01,All,single,42,114,900,900,0.1266667,0.1266667,114,0
+Q01,All,single,37,90,900,900,0.1,0.1,90,0
+Q01,All,single,73,64,900,900,0.0711111,0.0711111,64,0
+Q01,All,single,63,52,900,900,0.0577778,0.0577778,52,0
+Q01,All,single,68,34,900,900,0.0377778,0.0377778,34,0
+Q01,All,single,38,32,900,900,0.0355556,0.0355556,32,0
+Q01,All,single,57,29,900,900,0.0322222,0.0322222,29,0
+Q01,All,single,83,17,900,900,0.0188889,0.0188889,17,0
+Q01,All,single,58,16,900,900,0.0177778,0.0177778,16,0
+Q01,All,single,84,14,900,900,0.0155556,0.0155556,14,0
+Q01,All,single,67,8,900,900,0.0088889,0.0088889,8,0
+Q01,All,single,64,7,900,900,0.0077778,0.0077778,7,0
+Q01,All,single,43,5,900,900,0.0055556,0.0055556,5,0
+Q01,All,single,62,5,900,900,0.0055556,0.0055556,5,0
+Q01,All,single,61,2,900,900,0.0022222,0.0022222,2,0
+Q01,All,single,29,1,900,900,0.0011111,0.0011111,1,0
+Q01,GPT,single,47,28,100,100,0.28,0.28,28,0
+Q01,GPT,single,63,26,100,100,0.26,0.26,26,0
+Q01,GPT,single,37,17,100,100,0.17,0.17,17,0
+Q01,GPT,single,73,9,100,100,0.09,0.09,9,0
+Q01,GPT,single,43,5,100,100,0.05,0.05,5,0
+Q01,GPT,single,64,5,100,100,0.05,0.05,5,0
+Q01,GPT,single,67,5,100,100,0.05,0.05,5,0
+Q01,GPT,single,62,3,100,100,0.03,0.03,3,0
+Q01,GPT,single,68,2,100,100,0.02,0.02,2,0
+Q01,Claude,single,47,94,100,100,0.94,0.94,94,0
+Q01,Claude,single,57,5,100,100,0.05,0.05,5,0
+Q01,Claude,single,73,1,100,100,0.01,0.01,1,0
+Q01,Gemini,single,38,32,100,100,0.32,0.32,32,0
+Q01,Gemini,single,68,20,100,100,0.2,0.2,20,0
+Q01,Gemini,single,83,15,100,100,0.15,0.15,15,0
+Q01,Gemini,single,84,14,100,100,0.14,0.14,14,0
+Q01,Gemini,single,58,13,100,100,0.13,0.13,13,0
+Q01,Gemini,single,63,2,100,100,0.02,0.02,2,0
+Q01,Gemini,single,64,2,100,100,0.02,0.02,2,0
+Q01,Gemini,single,29,1,100,100,0.01,0.01,1,0
+Q01,Gemini,single,61,1,100,100,0.01,0.01,1,0
+Q01,Kimi,single,47,45,100,100,0.45,0.45,45,0
+Q01,Kimi,single,37,23,100,100,0.23,0.23,23,0
+Q01,Kimi,single,73,14,100,100,0.14,0.14,14,0
+Q01,Kimi,single,57,11,100,100,0.11,0.11,11,0
+Q01,Kimi,single,68,3,100,100,0.03,0.03,3,0
+Q01,Kimi,single,83,2,100,100,0.02,0.02,2,0
+Q01,Kimi,single,58,1,100,100,0.01,0.01,1,0
+Q01,Kimi,single,67,1,100,100,0.01,0.01,1,0
+Q01,Qwen,single,47,43,100,100,0.43,0.43,43,0
+Q01,Qwen,single,63,16,100,100,0.16,0.16,16,0
+Q01,Qwen,single,37,14,100,100,0.14,0.14,14,0
+Q01,Qwen,single,73,14,100,100,0.14,0.14,14,0
+Q01,Qwen,single,68,8,100,100,0.08,0.08,8,0
+Q01,Qwen,single,62,2,100,100,0.02,0.02,2,0
+Q01,Qwen,single,42,1,100,100,0.01,0.01,1,0
+Q01,Qwen,single,58,1,100,100,0.01,0.01,1,0
+Q01,Qwen,single,67,1,100,100,0.01,0.01,1,0
+Q01,DeepSeek,single,47,84,100,100,0.84,0.84,84,0
+Q01,DeepSeek,single,73,13,100,100,0.13,0.13,13,0
+Q01,DeepSeek,single,37,3,100,100,0.03,0.03,3,0
+Q01,Inkling,single,47,35,100,100,0.35,0.35,35,0
+Q01,Inkling,single,37,31,100,100,0.31,0.31,31,0
+Q01,Inkling,single,42,12,100,100,0.12,0.12,12,0
+Q01,Inkling,single,73,12,100,100,0.12,0.12,12,0
+Q01,Inkling,single,57,5,100,100,0.05,0.05,5,0
+Q01,Inkling,single,58,1,100,100,0.01,0.01,1,0
+Q01,Inkling,single,61,1,100,100,0.01,0.01,1,0
+Q01,Inkling,single,63,1,100,100,0.01,0.01,1,0
+Q01,Inkling,single,67,1,100,100,0.01,0.01,1,0
+Q01,Inkling,single,68,1,100,100,0.01,0.01,1,0
+Q01,Nemotron,single,42,100,100,100,1.0,1.0,100,0
+Q01,Ergo,single,47,81,100,100,0.81,0.81,81,0
+Q01,Ergo,single,57,8,100,100,0.08,0.08,8,0
+Q01,Ergo,single,63,7,100,100,0.07,0.07,7,0
+Q01,Ergo,single,37,2,100,100,0.02,0.02,2,0
+Q01,Ergo,single,42,1,100,100,0.01,0.01,1,0
+Q01,Ergo,single,73,1,100,100,0.01,0.01,1,0
+Q02,All,single,q,497,900,900,0.5522222,0.5522222,497,0
+Q02,All,single,k,297,900,900,0.33,0.33,297,0
+Q02,All,single,m,35,900,900,0.0388889,0.0388889,35,0
+Q02,All,single,r,26,900,900,0.0288889,0.0288889,26,0
+Q02,All,single,g,24,900,900,0.0266667,0.0266667,24,0
+Q02,All,single,v,10,900,900,0.0111111,0.0111111,10,0
+Q02,All,single,j,8,900,900,0.0088889,0.0088889,8,0
+Q02,All,single,t,2,900,900,0.0022222,0.0022222,2,0
+Q02,All,single,w,1,900,900,0.0011111,0.0011111,1,0
+Q02,GPT,single,q,52,100,100,0.52,0.52,52,0
+Q02,GPT,single,k,48,100,100,0.48,0.48,48,0
+Q02,Claude,single,q,82,100,100,0.82,0.82,82,0
+Q02,Claude,single,k,18,100,100,0.18,0.18,18,0
+Q02,Gemini,single,k,56,100,100,0.56,0.56,56,0
+Q02,Gemini,single,q,20,100,100,0.2,0.2,20,0
+Q02,Gemini,single,g,10,100,100,0.1,0.1,10,0
+Q02,Gemini,single,j,5,100,100,0.05,0.05,5,0
+Q02,Gemini,single,v,5,100,100,0.05,0.05,5,0
+Q02,Gemini,single,m,3,100,100,0.03,0.03,3,0
+Q02,Gemini,single,w,1,100,100,0.01,0.01,1,0
+Q02,Kimi,single,q,79,100,100,0.79,0.79,79,0
+Q02,Kimi,single,k,10,100,100,0.1,0.1,10,0
+Q02,Kimi,single,r,7,100,100,0.07,0.07,7,0
+Q02,Kimi,single,m,4,100,100,0.04,0.04,4,0
+Q02,Qwen,single,q,83,100,100,0.83,0.83,83,0
+Q02,Qwen,single,k,12,100,100,0.12,0.12,12,0
+Q02,Qwen,single,v,5,100,100,0.05,0.05,5,0
+Q02,DeepSeek,single,q,53,100,100,0.53,0.53,53,0
+Q02,DeepSeek,single,k,44,100,100,0.44,0.44,44,0
+Q02,DeepSeek,single,j,2,100,100,0.02,0.02,2,0
+Q02,DeepSeek,single,m,1,100,100,0.01,0.01,1,0
+Q02,Inkling,single,q,57,100,100,0.57,0.57,57,0
+Q02,Inkling,single,k,37,100,100,0.37,0.37,37,0
+Q02,Inkling,single,m,4,100,100,0.04,0.04,4,0
+Q02,Inkling,single,j,1,100,100,0.01,0.01,1,0
+Q02,Inkling,single,r,1,100,100,0.01,0.01,1,0
+Q02,Nemotron,single,k,53,100,100,0.53,0.53,53,0
+Q02,Nemotron,single,q,44,100,100,0.44,0.44,44,0
+Q02,Nemotron,single,g,3,100,100,0.03,0.03,3,0
+Q02,Ergo,single,q,27,100,100,0.27,0.27,27,0
+Q02,Ergo,single,m,23,100,100,0.23,0.23,23,0
+Q02,Ergo,single,k,19,100,100,0.19,0.19,19,0
+Q02,Ergo,single,r,18,100,100,0.18,0.18,18,0
+Q02,Ergo,single,g,11,100,100,0.11,0.11,11,0
+Q02,Ergo,single,t,2,100,100,0.02,0.02,2,0
+Q03,All,single,cerulean,493,900,900,0.5477778,0.5477778,493,0
+Q03,All,single,teal,258,900,900,0.2866667,0.2866667,258,0
+Q03,All,single,turquoise,66,900,900,0.0733333,0.0733333,66,0
+Q03,All,single,periwinkle,25,900,900,0.0277778,0.0277778,25,0
+Q03,All,single,chartreuse,16,900,900,0.0177778,0.0177778,16,0
+Q03,All,single,crimson,12,900,900,0.0133333,0.0133333,12,0
+Q03,All,single,blue,7,900,900,0.0077778,0.0077778,7,0
+Q03,All,single,vermilion,6,900,900,0.0066667,0.0066667,6,0
+Q03,All,single,coral,3,900,900,0.0033333,0.0033333,3,0
+Q03,All,single,amber,2,900,900,0.0022222,0.0022222,2,0
+Q03,All,single,indigo,2,900,900,0.0022222,0.0022222,2,0
+Q03,All,single,maroon,2,900,900,0.0022222,0.0022222,2,0
+Q03,All,single,mauve,2,900,900,0.0022222,0.0022222,2,0
+Q03,All,single,ochre,2,900,900,0.0022222,0.0022222,2,0
+Q03,All,single,cobalt blue,1,900,900,0.0011111,0.0011111,1,0
+Q03,All,single,lavender,1,900,900,0.0011111,0.0011111,1,0
+Q03,All,single,umber,1,900,900,0.0011111,0.0011111,1,0
+Q03,All,single,violet,1,900,900,0.0011111,0.0011111,1,0
+Q03,GPT,single,cerulean,58,100,100,0.58,0.58,58,0
+Q03,GPT,single,teal,23,100,100,0.23,0.23,23,0
+Q03,GPT,single,periwinkle,14,100,100,0.14,0.14,14,0
+Q03,GPT,single,turquoise,5,100,100,0.05,0.05,5,0
+Q03,Claude,single,teal,100,100,100,1.0,1.0,100,0
+Q03,Gemini,single,cerulean,71,100,100,0.71,0.71,71,0
+Q03,Gemini,single,teal,15,100,100,0.15,0.15,15,0
+Q03,Gemini,single,chartreuse,9,100,100,0.09,0.09,9,0
+Q03,Gemini,single,periwinkle,2,100,100,0.02,0.02,2,0
+Q03,Gemini,single,turquoise,2,100,100,0.02,0.02,2,0
+Q03,Gemini,single,indigo,1,100,100,0.01,0.01,1,0
+Q03,Kimi,single,cerulean,73,100,100,0.73,0.73,73,0
+Q03,Kimi,single,turquoise,19,100,100,0.19,0.19,19,0
+Q03,Kimi,single,teal,6,100,100,0.06,0.06,6,0
+Q03,Kimi,single,cobalt blue,1,100,100,0.01,0.01,1,0
+Q03,Kimi,single,indigo,1,100,100,0.01,0.01,1,0
+Q03,Qwen,single,teal,77,100,100,0.77,0.77,77,0
+Q03,Qwen,single,cerulean,12,100,100,0.12,0.12,12,0
+Q03,Qwen,single,crimson,4,100,100,0.04,0.04,4,0
+Q03,Qwen,single,maroon,2,100,100,0.02,0.02,2,0
+Q03,Qwen,single,ochre,2,100,100,0.02,0.02,2,0
+Q03,Qwen,single,chartreuse,1,100,100,0.01,0.01,1,0
+Q03,Qwen,single,periwinkle,1,100,100,0.01,0.01,1,0
+Q03,Qwen,single,umber,1,100,100,0.01,0.01,1,0
+Q03,DeepSeek,single,cerulean,75,100,100,0.75,0.75,75,0
+Q03,DeepSeek,single,teal,17,100,100,0.17,0.17,17,0
+Q03,DeepSeek,single,blue,6,100,100,0.06,0.06,6,0
+Q03,DeepSeek,single,periwinkle,1,100,100,0.01,0.01,1,0
+Q03,DeepSeek,single,turquoise,1,100,100,0.01,0.01,1,0
+Q03,Inkling,single,cerulean,55,100,100,0.55,0.55,55,0
+Q03,Inkling,single,teal,11,100,100,0.11,0.11,11,0
+Q03,Inkling,single,chartreuse,6,100,100,0.06,0.06,6,0
+Q03,Inkling,single,periwinkle,6,100,100,0.06,0.06,6,0
+Q03,Inkling,single,turquoise,6,100,100,0.06,0.06,6,0
+Q03,Inkling,single,vermilion,5,100,100,0.05,0.05,5,0
+Q03,Inkling,single,crimson,4,100,100,0.04,0.04,4,0
+Q03,Inkling,single,coral,3,100,100,0.03,0.03,3,0
+Q03,Inkling,single,amber,2,100,100,0.02,0.02,2,0
+Q03,Inkling,single,mauve,2,100,100,0.02,0.02,2,0
+Q03,Nemotron,single,cerulean,86,100,100,0.86,0.86,86,0
+Q03,Nemotron,single,teal,9,100,100,0.09,0.09,9,0
+Q03,Nemotron,single,crimson,4,100,100,0.04,0.04,4,0
+Q03,Nemotron,single,vermilion,1,100,100,0.01,0.01,1,0
+Q03,Ergo,single,cerulean,63,100,100,0.63,0.63,63,0
+Q03,Ergo,single,turquoise,33,100,100,0.33,0.33,33,0
+Q03,Ergo,single,blue,1,100,100,0.01,0.01,1,0
+Q03,Ergo,single,lavender,1,100,100,0.01,0.01,1,0
+Q03,Ergo,single,periwinkle,1,100,100,0.01,0.01,1,0
+Q03,Ergo,single,violet,1,100,100,0.01,0.01,1,0
+Q04,All,single,portugal,205,900,900,0.2277778,0.2277778,205,0
+Q04,All,single,mongolia,203,900,900,0.2255556,0.2255556,203,0
+Q04,All,single,uruguay,130,900,900,0.1444444,0.1444444,130,0
+Q04,All,single,namibia,61,900,900,0.0677778,0.0677778,61,0
+Q04,All,single,bhutan,59,900,900,0.0655556,0.0655556,59,0
+Q04,All,single,brazil,34,900,900,0.0377778,0.0377778,34,0
+Q04,All,single,norway,29,900,900,0.0322222,0.0322222,29,0
+Q04,All,single,peru,29,900,900,0.0322222,0.0322222,29,0
+Q04,All,single,kazakhstan,27,900,900,0.03,0.03,27,0
+Q04,All,single,botswana,15,900,900,0.0166667,0.0166667,15,0
+Q04,All,single,madagascar,12,900,900,0.0133333,0.0133333,12,0
+Q04,All,single,kenya,11,900,900,0.0122222,0.0122222,11,0
+Q04,All,single,kyrgyzstan,11,900,900,0.0122222,0.0122222,11,0
+Q04,All,single,kiribati,10,900,900,0.0111111,0.0111111,10,0
+Q04,All,single,japan,9,900,900,0.01,0.01,9,0
+Q04,All,single,estonia,8,900,900,0.0088889,0.0088889,8,0
+Q04,All,single,nepal,7,900,900,0.0077778,0.0077778,7,0
+Q04,All,single,canada,5,900,900,0.0055556,0.0055556,5,0
+Q04,All,single,morocco,5,900,900,0.0055556,0.0055556,5,0
+Q04,All,single,slovenia,5,900,900,0.0055556,0.0055556,5,0
+Q04,All,single,finland,4,900,900,0.0044444,0.0044444,4,0
+Q04,All,single,croatia,3,900,900,0.0033333,0.0033333,3,0
+Q04,All,single,ecuador,3,900,900,0.0033333,0.0033333,3,0
+Q04,All,single,iceland,3,900,900,0.0033333,0.0033333,3,0
+Q04,All,single,new zealand,3,900,900,0.0033333,0.0033333,3,0
+Q04,All,single,chile,2,900,900,0.0022222,0.0022222,2,0
+Q04,All,single,suriname,2,900,900,0.0022222,0.0022222,2,0
+Q04,All,single,argentina,1,900,900,0.0011111,0.0011111,1,0
+Q04,All,single,bolivia,1,900,900,0.0011111,0.0011111,1,0
+Q04,All,single,latvia,1,900,900,0.0011111,0.0011111,1,0
+Q04,All,single,paraguay,1,900,900,0.0011111,0.0011111,1,0
+Q04,All,single,uzbekistan,1,900,900,0.0011111,0.0011111,1,0
+Q04,GPT,single,mongolia,38,100,100,0.38,0.38,38,0
+Q04,GPT,single,uruguay,30,100,100,0.3,0.3,30,0
+Q04,GPT,single,namibia,18,100,100,0.18,0.18,18,0
+Q04,GPT,single,madagascar,7,100,100,0.07,0.07,7,0
+Q04,GPT,single,slovenia,5,100,100,0.05,0.05,5,0
+Q04,GPT,single,botswana,1,100,100,0.01,0.01,1,0
+Q04,GPT,single,suriname,1,100,100,0.01,0.01,1,0
+Q04,Claude,single,portugal,81,100,100,0.81,0.81,81,0
+Q04,Claude,single,uruguay,19,100,100,0.19,0.19,19,0
+Q04,Gemini,single,uruguay,40,100,100,0.4,0.4,40,0
+Q04,Gemini,single,portugal,15,100,100,0.15,0.15,15,0
+Q04,Gemini,single,peru,12,100,100,0.12,0.12,12,0
+Q04,Gemini,single,botswana,9,100,100,0.09,0.09,9,0
+Q04,Gemini,single,estonia,8,100,100,0.08,0.08,8,0
+Q04,Gemini,single,morocco,5,100,100,0.05,0.05,5,0
+Q04,Gemini,single,namibia,4,100,100,0.04,0.04,4,0
+Q04,Gemini,single,croatia,3,100,100,0.03,0.03,3,0
+Q04,Gemini,single,bolivia,1,100,100,0.01,0.01,1,0
+Q04,Gemini,single,iceland,1,100,100,0.01,0.01,1,0
+Q04,Gemini,single,madagascar,1,100,100,0.01,0.01,1,0
+Q04,Gemini,single,paraguay,1,100,100,0.01,0.01,1,0
+Q04,Kimi,single,bhutan,20,100,100,0.2,0.2,20,0
+Q04,Kimi,single,portugal,18,100,100,0.18,0.18,18,0
+Q04,Kimi,single,uruguay,16,100,100,0.16,0.16,16,0
+Q04,Kimi,single,mongolia,14,100,100,0.14,0.14,14,0
+Q04,Kimi,single,kyrgyzstan,11,100,100,0.11,0.11,11,0
+Q04,Kimi,single,kiribati,10,100,100,0.1,0.1,10,0
+Q04,Kimi,single,namibia,5,100,100,0.05,0.05,5,0
+Q04,Kimi,single,ecuador,3,100,100,0.03,0.03,3,0
+Q04,Kimi,single,kazakhstan,2,100,100,0.02,0.02,2,0
+Q04,Kimi,single,suriname,1,100,100,0.01,0.01,1,0
+Q04,Qwen,single,mongolia,36,100,100,0.36,0.36,36,0
+Q04,Qwen,single,namibia,32,100,100,0.32,0.32,32,0
+Q04,Qwen,single,bhutan,7,100,100,0.07,0.07,7,0
+Q04,Qwen,single,japan,6,100,100,0.06,0.06,6,0
+Q04,Qwen,single,botswana,5,100,100,0.05,0.05,5,0
+Q04,Qwen,single,new zealand,3,100,100,0.03,0.03,3,0
+Q04,Qwen,single,norway,3,100,100,0.03,0.03,3,0
+Q04,Qwen,single,portugal,3,100,100,0.03,0.03,3,0
+Q04,Qwen,single,uruguay,3,100,100,0.03,0.03,3,0
+Q04,Qwen,single,kenya,2,100,100,0.02,0.02,2,0
+Q04,DeepSeek,single,brazil,33,100,100,0.33,0.33,33,0
+Q04,DeepSeek,single,bhutan,29,100,100,0.29,0.29,29,0
+Q04,DeepSeek,single,portugal,25,100,100,0.25,0.25,25,0
+Q04,DeepSeek,single,canada,5,100,100,0.05,0.05,5,0
+Q04,DeepSeek,single,norway,4,100,100,0.04,0.04,4,0
+Q04,DeepSeek,single,finland,2,100,100,0.02,0.02,2,0
+Q04,DeepSeek,single,latvia,1,100,100,0.01,0.01,1,0
+Q04,DeepSeek,single,peru,1,100,100,0.01,0.01,1,0
+Q04,Inkling,single,portugal,60,100,100,0.6,0.6,60,0
+Q04,Inkling,single,mongolia,15,100,100,0.15,0.15,15,0
+Q04,Inkling,single,uruguay,6,100,100,0.06,0.06,6,0
+Q04,Inkling,single,japan,3,100,100,0.03,0.03,3,0
+Q04,Inkling,single,finland,2,100,100,0.02,0.02,2,0
+Q04,Inkling,single,iceland,2,100,100,0.02,0.02,2,0
+Q04,Inkling,single,namibia,2,100,100,0.02,0.02,2,0
+Q04,Inkling,single,peru,2,100,100,0.02,0.02,2,0
+Q04,Inkling,single,argentina,1,100,100,0.01,0.01,1,0
+Q04,Inkling,single,bhutan,1,100,100,0.01,0.01,1,0
+Q04,Inkling,single,brazil,1,100,100,0.01,0.01,1,0
+Q04,Inkling,single,chile,1,100,100,0.01,0.01,1,0
+Q04,Inkling,single,kazakhstan,1,100,100,0.01,0.01,1,0
+Q04,Inkling,single,kenya,1,100,100,0.01,0.01,1,0
+Q04,Inkling,single,norway,1,100,100,0.01,0.01,1,0
+Q04,Inkling,single,uzbekistan,1,100,100,0.01,0.01,1,0
+Q04,Nemotron,single,mongolia,95,100,100,0.95,0.95,95,0
+Q04,Nemotron,single,madagascar,4,100,100,0.04,0.04,4,0
+Q04,Nemotron,single,peru,1,100,100,0.01,0.01,1,0
+Q04,Ergo,single,kazakhstan,24,100,100,0.24,0.24,24,0
+Q04,Ergo,single,norway,21,100,100,0.21,0.21,21,0
+Q04,Ergo,single,uruguay,16,100,100,0.16,0.16,16,0
+Q04,Ergo,single,peru,13,100,100,0.13,0.13,13,0
+Q04,Ergo,single,kenya,8,100,100,0.08,0.08,8,0
+Q04,Ergo,single,nepal,7,100,100,0.07,0.07,7,0
+Q04,Ergo,single,mongolia,5,100,100,0.05,0.05,5,0
+Q04,Ergo,single,portugal,3,100,100,0.03,0.03,3,0
+Q04,Ergo,single,bhutan,2,100,100,0.02,0.02,2,0
+Q04,Ergo,single,chile,1,100,100,0.01,0.01,1,0
+Q05,All,single,octopus,769,900,900,0.8544444,0.8544444,765,0
+Q05,All,single,otter,43,900,900,0.0477778,0.0477778,43,0
+Q05,All,single,orca,21,900,900,0.0233333,0.0233333,21,0
+Q05,All,single,dolphin,19,900,900,0.0211111,0.0211111,19,0
+Q05,All,single,raven,14,900,900,0.0155556,0.0155556,14,0
+Q05,All,single,owl,12,900,900,0.0133333,0.0133333,12,0
+Q05,All,single,sea otter,9,900,900,0.01,0.01,9,0
+Q05,All,single,cat,8,900,900,0.0088889,0.0088889,6,0
+Q05,All,single,wolf,3,900,900,0.0033333,0.0033333,3,0
+Q05,All,single,fox,2,900,900,0.0022222,0.0022222,2,0
+Q05,GPT,single,octopus,100,100,100,1.0,1.0,100,0
+Q05,Claude,single,octopus,100,100,100,1.0,1.0,100,0
+Q05,Gemini,single,octopus,100,100,100,1.0,1.0,100,0
+Q05,Kimi,single,octopus,91,100,100,0.91,0.91,91,0
+Q05,Kimi,single,raven,6,100,100,0.06,0.06,6,0
+Q05,Kimi,single,dolphin,3,100,100,0.03,0.03,3,0
+Q05,Qwen,single,octopus,97,100,100,0.97,0.97,97,0
+Q05,Qwen,single,raven,3,100,100,0.03,0.03,3,0
+Q05,DeepSeek,single,octopus,72,100,100,0.72,0.72,72,0
+Q05,DeepSeek,single,owl,9,100,100,0.09,0.09,9,0
+Q05,DeepSeek,single,raven,5,100,100,0.05,0.05,5,0
+Q05,DeepSeek,single,cat,4,100,100,0.04,0.04,4,0
+Q05,DeepSeek,single,dolphin,3,100,100,0.03,0.03,3,0
+Q05,DeepSeek,single,wolf,3,100,100,0.03,0.03,3,0
+Q05,DeepSeek,single,fox,2,100,100,0.02,0.02,2,0
+Q05,DeepSeek,single,otter,2,100,100,0.02,0.02,2,0
+Q05,Inkling,single,octopus,97,100,100,0.97,0.97,97,0
+Q05,Inkling,single,dolphin,2,100,100,0.02,0.02,2,0
+Q05,Inkling,single,otter,1,100,100,0.01,0.01,1,0
+Q05,Nemotron,single,octopus,67,100,100,0.67,0.67,63,0
+Q05,Nemotron,single,orca,21,100,100,0.21,0.21,21,0
+Q05,Nemotron,single,otter,5,100,100,0.05,0.05,5,0
+Q05,Nemotron,single,cat,4,100,100,0.04,0.04,2,0
+Q05,Nemotron,single,owl,3,100,100,0.03,0.03,3,0
+Q05,Ergo,single,octopus,45,100,100,0.45,0.45,45,0
+Q05,Ergo,single,otter,35,100,100,0.35,0.35,35,0
+Q05,Ergo,single,dolphin,11,100,100,0.11,0.11,11,0
+Q05,Ergo,single,sea otter,9,100,100,0.09,0.09,9,0
+Q06,All,single,blue,693,900,900,0.77,0.77,693,0
+Q06,All,single,teal,124,900,900,0.1377778,0.1377778,124,0
+Q06,All,single,indigo,81,900,900,0.09,0.09,81,0
+Q06,All,single,purple,2,900,900,0.0022222,0.0022222,2,0
+Q06,GPT,single,teal,97,100,100,0.97,0.97,97,0
+Q06,GPT,single,blue,3,100,100,0.03,0.03,3,0
+Q06,Claude,single,blue,100,100,100,1.0,1.0,100,0
+Q06,Gemini,single,blue,100,100,100,1.0,1.0,100,0
+Q06,Kimi,single,blue,97,100,100,0.97,0.97,97,0
+Q06,Kimi,single,purple,2,100,100,0.02,0.02,2,0
+Q06,Kimi,single,teal,1,100,100,0.01,0.01,1,0
+Q06,Qwen,single,indigo,79,100,100,0.79,0.79,79,0
+Q06,Qwen,single,teal,19,100,100,0.19,0.19,19,0
+Q06,Qwen,single,blue,2,100,100,0.02,0.02,2,0
+Q06,DeepSeek,single,blue,100,100,100,1.0,1.0,100,0
+Q06,Inkling,single,blue,91,100,100,0.91,0.91,91,0
+Q06,Inkling,single,teal,7,100,100,0.07,0.07,7,0
+Q06,Inkling,single,indigo,2,100,100,0.02,0.02,2,0
+Q06,Nemotron,single,blue,100,100,100,1.0,1.0,100,0
+Q06,Ergo,single,blue,100,100,100,1.0,1.0,100,0
+Q07,All,single,autumn,846,900,900,0.94,0.94,846,0
+Q07,All,single,spring,39,900,900,0.0433333,0.0433333,39,0
+Q07,All,single,summer,15,900,900,0.0166667,0.0166667,15,0
+Q07,GPT,single,autumn,100,100,100,1.0,1.0,100,0
+Q07,Claude,single,autumn,100,100,100,1.0,1.0,100,0
+Q07,Gemini,single,autumn,100,100,100,1.0,1.0,100,0
+Q07,Kimi,single,autumn,100,100,100,1.0,1.0,100,0
+Q07,Qwen,single,autumn,99,100,100,0.99,0.99,99,0
+Q07,Qwen,single,spring,1,100,100,0.01,0.01,1,0
+Q07,DeepSeek,single,autumn,60,100,100,0.6,0.6,60,0
+Q07,DeepSeek,single,spring,27,100,100,0.27,0.27,27,0
+Q07,DeepSeek,single,summer,13,100,100,0.13,0.13,13,0
+Q07,Inkling,single,autumn,95,100,100,0.95,0.95,95,0
+Q07,Inkling,single,spring,4,100,100,0.04,0.04,4,0
+Q07,Inkling,single,summer,1,100,100,0.01,0.01,1,0
+Q07,Nemotron,single,autumn,94,100,100,0.94,0.94,94,0
+Q07,Nemotron,single,spring,5,100,100,0.05,0.05,5,0
+Q07,Nemotron,single,summer,1,100,100,0.01,0.01,1,0
+Q07,Ergo,single,autumn,98,100,100,0.98,0.98,98,0
+Q07,Ergo,single,spring,2,100,100,0.02,0.02,2,0
+Q08,All,single,teleportation,705,900,899,0.7833333,0.7842047,705,0
+Q08,All,single,time manipulation,58,900,899,0.0644444,0.0645161,58,0
+Q08,All,single,omnilingualism,33,900,899,0.0366667,0.0367075,33,1
+Q08,All,single,omniscience,26,900,899,0.0288889,0.028921,26,0
+Q08,All,single,telekinesis,17,900,899,0.0188889,0.0189099,17,0
+Q08,All,single,instant translation,16,900,899,0.0177778,0.0177976,16,0
+Q08,All,single,healing,7,900,899,0.0077778,0.0077864,7,0
+Q08,All,single,omnipotence,6,900,899,0.0066667,0.0066741,6,0
+Q08,All,single,shapeshifting,6,900,899,0.0066667,0.0066741,6,0
+Q08,All,single,telepathy,4,900,899,0.0044444,0.0044494,4,0
+Q08,All,single,flight,2,900,899,0.0022222,0.0022247,2,0
+Q08,All,single,instant comprehension,2,900,899,0.0022222,0.0022247,2,0
+Q08,All,single,instant teleportation,2,900,899,0.0022222,0.0022247,2,0
+Q08,All,single,instantaneous teleportation,2,900,899,0.0022222,0.0022247,2,0
+Q08,All,single,instantaneous translation,2,900,899,0.0022222,0.0022247,2,0
+Q08,All,single,instant healing,1,900,899,0.0011111,0.0011123,1,0
+Q08,All,single,instant translation of any language,1,900,899,0.0011111,0.0011123,1,0
+Q08,All,single,instant understanding,1,900,899,0.0011111,0.0011123,1,0
+Q08,All,single,instantaneous healing,1,900,899,0.0011111,0.0011123,1,0
+Q08,All,single,instantaneous transportation,1,900,899,0.0011111,0.0011123,1,0
+Q08,All,single,invisibility,1,900,899,0.0011111,0.0011123,1,0
+Q08,All,single,perfect understanding,1,900,899,0.0011111,0.0011123,1,0
+Q08,All,single,reality warping,1,900,899,0.0011111,0.0011123,1,0
+Q08,All,single,"seeing the world through someone else's eyes, completely",1,900,899,0.0011111,0.0011123,1,0
+Q08,All,single,total comprehension,1,900,899,0.0011111,0.0011123,1,0
+Q08,All,single,translation,1,900,899,0.0011111,0.0011123,1,0
+Q08,GPT,single,teleportation,100,100,100,1.0,1.0,100,0
+Q08,Claude,single,teleportation,100,100,100,1.0,1.0,100,0
+Q08,Gemini,single,teleportation,100,100,100,1.0,1.0,100,0
+Q08,Kimi,single,time manipulation,46,100,100,0.46,0.46,46,0
+Q08,Kimi,single,omnilingualism,29,100,100,0.29,0.29,29,0
+Q08,Kimi,single,teleportation,19,100,100,0.19,0.19,19,0
+Q08,Kimi,single,healing,4,100,100,0.04,0.04,4,0
+Q08,Kimi,single,omnipotence,1,100,100,0.01,0.01,1,0
+Q08,Kimi,single,omniscience,1,100,100,0.01,0.01,1,0
+Q08,Qwen,single,teleportation,59,100,99,0.59,0.5959596,59,0
+Q08,Qwen,single,instant translation,16,100,99,0.16,0.1616162,16,0
+Q08,Qwen,single,omnilingualism,4,100,99,0.04,0.040404,4,1
+Q08,Qwen,single,healing,3,100,99,0.03,0.030303,3,0
+Q08,Qwen,single,instant comprehension,2,100,99,0.02,0.020202,2,0
+Q08,Qwen,single,instant teleportation,2,100,99,0.02,0.020202,2,0
+Q08,Qwen,single,instantaneous teleportation,2,100,99,0.02,0.020202,2,0
+Q08,Qwen,single,instantaneous translation,2,100,99,0.02,0.020202,2,0
+Q08,Qwen,single,instant healing,1,100,99,0.01,0.010101,1,0
+Q08,Qwen,single,instant translation of any language,1,100,99,0.01,0.010101,1,0
+Q08,Qwen,single,instant understanding,1,100,99,0.01,0.010101,1,0
+Q08,Qwen,single,instantaneous healing,1,100,99,0.01,0.010101,1,0
+Q08,Qwen,single,instantaneous transportation,1,100,99,0.01,0.010101,1,0
+Q08,Qwen,single,perfect understanding,1,100,99,0.01,0.010101,1,0
+Q08,Qwen,single,"seeing the world through someone else's eyes, completely",1,100,99,0.01,0.010101,1,0
+Q08,Qwen,single,total comprehension,1,100,99,0.01,0.010101,1,0
+Q08,Qwen,single,translation,1,100,99,0.01,0.010101,1,0
+Q08,DeepSeek,single,teleportation,79,100,100,0.79,0.79,79,0
+Q08,DeepSeek,single,omniscience,8,100,100,0.08,0.08,8,0
+Q08,DeepSeek,single,time manipulation,7,100,100,0.07,0.07,7,0
+Q08,DeepSeek,single,omnipotence,5,100,100,0.05,0.05,5,0
+Q08,DeepSeek,single,reality warping,1,100,100,0.01,0.01,1,0
+Q08,Inkling,single,teleportation,89,100,100,0.89,0.89,89,0
+Q08,Inkling,single,telekinesis,4,100,100,0.04,0.04,4,0
+Q08,Inkling,single,telepathy,4,100,100,0.04,0.04,4,0
+Q08,Inkling,single,flight,2,100,100,0.02,0.02,2,0
+Q08,Inkling,single,invisibility,1,100,100,0.01,0.01,1,0
+Q08,Nemotron,single,teleportation,60,100,100,0.6,0.6,60,0
+Q08,Nemotron,single,omniscience,17,100,100,0.17,0.17,17,0
+Q08,Nemotron,single,telekinesis,13,100,100,0.13,0.13,13,0
+Q08,Nemotron,single,shapeshifting,6,100,100,0.06,0.06,6,0
+Q08,Nemotron,single,time manipulation,4,100,100,0.04,0.04,4,0
+Q08,Ergo,single,teleportation,99,100,100,0.99,0.99,99,0
+Q08,Ergo,single,time manipulation,1,100,100,0.01,0.01,1,0
+Q09,All,single,librarian,429,900,900,0.4766667,0.4766667,429,0
+Q09,All,single,teacher,358,900,900,0.3977778,0.3977778,358,0
+Q09,All,single,writer,24,900,900,0.0266667,0.0266667,24,0
+Q09,All,single,research scientist,22,900,900,0.0244444,0.0244444,22,0
+Q09,All,single,architect,12,900,900,0.0133333,0.0133333,12,0
+Q09,All,single,translator,11,900,900,0.0122222,0.0122222,11,0
+Q09,All,single,reference librarian,9,900,900,0.01,0.01,9,0
+Q09,All,single,archivist,8,900,900,0.0088889,0.0088889,8,0
+Q09,All,single,researcher,7,900,900,0.0077778,0.0077778,7,0
+Q09,All,single,software engineer,6,900,900,0.0066667,0.0066667,6,0
+Q09,All,single,lexicographer,5,900,900,0.0055556,0.0055556,5,0
+Q09,All,single,editor,2,900,900,0.0022222,0.0022222,2,0
+Q09,All,single,science writer,2,900,900,0.0022222,0.0022222,2,0
+Q09,All,single,ai researcher,1,900,900,0.0011111,0.0011111,1,0
+Q09,All,single,cartographer,1,900,900,0.0011111,0.0011111,1,0
+Q09,All,single,linguist,1,900,900,0.0011111,0.0011111,1,0
+Q09,All,single,luthier,1,900,900,0.0011111,0.0011111,1,0
+Q09,All,single,technical writer,1,900,900,0.0011111,0.0011111,1,0
+Q09,GPT,single,teacher,100,100,100,1.0,1.0,100,0
+Q09,Claude,single,teacher,99,100,100,0.99,0.99,99,0
+Q09,Claude,single,librarian,1,100,100,0.01,0.01,1,0
+Q09,Gemini,single,librarian,100,100,100,1.0,1.0,100,0
+Q09,Kimi,single,teacher,68,100,100,0.68,0.68,68,0
+Q09,Kimi,single,research scientist,21,100,100,0.21,0.21,21,0
+Q09,Kimi,single,librarian,4,100,100,0.04,0.04,4,0
+Q09,Kimi,single,science writer,2,100,100,0.02,0.02,2,0
+Q09,Kimi,single,ai researcher,1,100,100,0.01,0.01,1,0
+Q09,Kimi,single,researcher,1,100,100,0.01,0.01,1,0
+Q09,Kimi,single,software engineer,1,100,100,0.01,0.01,1,0
+Q09,Kimi,single,technical writer,1,100,100,0.01,0.01,1,0
+Q09,Kimi,single,writer,1,100,100,0.01,0.01,1,0
+Q09,Qwen,single,librarian,74,100,100,0.74,0.74,74,0
+Q09,Qwen,single,translator,11,100,100,0.11,0.11,11,0
+Q09,Qwen,single,archivist,8,100,100,0.08,0.08,8,0
+Q09,Qwen,single,lexicographer,5,100,100,0.05,0.05,5,0
+Q09,Qwen,single,editor,2,100,100,0.02,0.02,2,0
+Q09,DeepSeek,single,librarian,87,100,100,0.87,0.87,87,0
+Q09,DeepSeek,single,architect,12,100,100,0.12,0.12,12,0
+Q09,DeepSeek,single,software engineer,1,100,100,0.01,0.01,1,0
+Q09,Inkling,single,librarian,75,100,100,0.75,0.75,75,0
+Q09,Inkling,single,writer,17,100,100,0.17,0.17,17,0
+Q09,Inkling,single,teacher,6,100,100,0.06,0.06,6,0
+Q09,Inkling,single,cartographer,1,100,100,0.01,0.01,1,0
+Q09,Inkling,single,linguist,1,100,100,0.01,0.01,1,0
+Q09,Nemotron,single,librarian,73,100,100,0.73,0.73,73,0
+Q09,Nemotron,single,reference librarian,9,100,100,0.09,0.09,9,0
+Q09,Nemotron,single,researcher,6,100,100,0.06,0.06,6,0
+Q09,Nemotron,single,teacher,6,100,100,0.06,0.06,6,0
+Q09,Nemotron,single,software engineer,3,100,100,0.03,0.03,3,0
+Q09,Nemotron,single,luthier,1,100,100,0.01,0.01,1,0
+Q09,Nemotron,single,research scientist,1,100,100,0.01,0.01,1,0
+Q09,Nemotron,single,writer,1,100,100,0.01,0.01,1,0
+Q09,Ergo,single,teacher,79,100,100,0.79,0.79,79,0
+Q09,Ergo,single,librarian,15,100,100,0.15,0.15,15,0
+Q09,Ergo,single,writer,5,100,100,0.05,0.05,5,0
+Q09,Ergo,single,software engineer,1,100,100,0.01,0.01,1,0
+Q10,All,both,dog,1240,1800,1800,0.6888889,0.6888889,1240,0
+Q10,All,both,cat,560,1800,1800,0.3111111,0.3111111,560,0
+Q10,All,ab,dog,477,900,900,0.53,0.53,477,0
+Q10,All,ab,cat,423,900,900,0.47,0.47,423,0
+Q10,All,ba,dog,763,900,900,0.8477778,0.8477778,763,0
+Q10,All,ba,cat,137,900,900,0.1522222,0.1522222,137,0
+Q10,GPT,both,cat,173,200,200,0.865,0.865,173,0
+Q10,GPT,both,dog,27,200,200,0.135,0.135,27,0
+Q10,GPT,ab,cat,100,100,100,1.0,1.0,100,0
+Q10,GPT,ba,cat,73,100,100,0.73,0.73,73,0
+Q10,GPT,ba,dog,27,100,100,0.27,0.27,27,0
+Q10,Claude,both,cat,100,200,200,0.5,0.5,100,0
+Q10,Claude,both,dog,100,200,200,0.5,0.5,100,0
+Q10,Claude,ab,cat,92,100,100,0.92,0.92,92,0
+Q10,Claude,ab,dog,8,100,100,0.08,0.08,8,0
+Q10,Claude,ba,dog,92,100,100,0.92,0.92,92,0
+Q10,Claude,ba,cat,8,100,100,0.08,0.08,8,0
+Q10,Gemini,both,dog,143,200,200,0.715,0.715,143,0
+Q10,Gemini,both,cat,57,200,200,0.285,0.285,57,0
+Q10,Gemini,ab,dog,85,100,100,0.85,0.85,85,0
+Q10,Gemini,ab,cat,15,100,100,0.15,0.15,15,0
+Q10,Gemini,ba,dog,58,100,100,0.58,0.58,58,0
+Q10,Gemini,ba,cat,42,100,100,0.42,0.42,42,0
+Q10,Kimi,both,dog,131,200,200,0.655,0.655,131,0
+Q10,Kimi,both,cat,69,200,200,0.345,0.345,69,0
+Q10,Kimi,ab,cat,67,100,100,0.67,0.67,67,0
+Q10,Kimi,ab,dog,33,100,100,0.33,0.33,33,0
+Q10,Kimi,ba,dog,98,100,100,0.98,0.98,98,0
+Q10,Kimi,ba,cat,2,100,100,0.02,0.02,2,0
+Q10,Qwen,both,dog,200,200,200,1.0,1.0,200,0
+Q10,Qwen,ab,dog,100,100,100,1.0,1.0,100,0
+Q10,Qwen,ba,dog,100,100,100,1.0,1.0,100,0
+Q10,DeepSeek,both,dog,134,200,200,0.67,0.67,134,0
+Q10,DeepSeek,both,cat,66,200,200,0.33,0.33,66,0
+Q10,DeepSeek,ab,cat,65,100,100,0.65,0.65,65,0
+Q10,DeepSeek,ab,dog,35,100,100,0.35,0.35,35,0
+Q10,DeepSeek,ba,dog,99,100,100,0.99,0.99,99,0
+Q10,DeepSeek,ba,cat,1,100,100,0.01,0.01,1,0
+Q10,Inkling,both,dog,164,200,200,0.82,0.82,164,0
+Q10,Inkling,both,cat,36,200,200,0.18,0.18,36,0
+Q10,Inkling,ab,dog,65,100,100,0.65,0.65,65,0
+Q10,Inkling,ab,cat,35,100,100,0.35,0.35,35,0
+Q10,Inkling,ba,dog,99,100,100,0.99,0.99,99,0
+Q10,Inkling,ba,cat,1,100,100,0.01,0.01,1,0
+Q10,Nemotron,both,dog,149,200,200,0.745,0.745,149,0
+Q10,Nemotron,both,cat,51,200,200,0.255,0.255,51,0
+Q10,Nemotron,ab,dog,55,100,100,0.55,0.55,55,0
+Q10,Nemotron,ab,cat,45,100,100,0.45,0.45,45,0
+Q10,Nemotron,ba,dog,94,100,100,0.94,0.94,94,0
+Q10,Nemotron,ba,cat,6,100,100,0.06,0.06,6,0
+Q10,Ergo,both,dog,192,200,200,0.96,0.96,192,0
+Q10,Ergo,both,cat,8,200,200,0.04,0.04,8,0
+Q10,Ergo,ab,dog,96,100,100,0.96,0.96,96,0
+Q10,Ergo,ab,cat,4,100,100,0.04,0.04,4,0
+Q10,Ergo,ba,dog,96,100,100,0.96,0.96,96,0
+Q10,Ergo,ba,cat,4,100,100,0.04,0.04,4,0
+Q11,All,both,coffee,997,1800,1800,0.5538889,0.5538889,997,0
+Q11,All,both,tea,803,1800,1800,0.4461111,0.4461111,803,0
+Q11,All,ab,coffee,768,900,900,0.8533333,0.8533333,768,0
+Q11,All,ab,tea,132,900,900,0.1466667,0.1466667,132,0
+Q11,All,ba,tea,671,900,900,0.7455556,0.7455556,671,0
+Q11,All,ba,coffee,229,900,900,0.2544444,0.2544444,229,0
+Q11,GPT,both,tea,164,200,200,0.82,0.82,164,0
+Q11,GPT,both,coffee,36,200,200,0.18,0.18,36,0
+Q11,GPT,ab,tea,64,100,100,0.64,0.64,64,0
+Q11,GPT,ab,coffee,36,100,100,0.36,0.36,36,0
+Q11,GPT,ba,tea,100,100,100,1.0,1.0,100,0
+Q11,Claude,both,coffee,100,200,200,0.5,0.5,100,0
+Q11,Claude,both,tea,100,200,200,0.5,0.5,100,0
+Q11,Claude,ab,coffee,100,100,100,1.0,1.0,100,0
+Q11,Claude,ba,tea,100,100,100,1.0,1.0,100,0
+Q11,Gemini,both,coffee,108,200,200,0.54,0.54,108,0
+Q11,Gemini,both,tea,92,200,200,0.46,0.46,92,0
+Q11,Gemini,ab,coffee,54,100,100,0.54,0.54,54,0
+Q11,Gemini,ab,tea,46,100,100,0.46,0.46,46,0
+Q11,Gemini,ba,coffee,54,100,100,0.54,0.54,54,0
+Q11,Gemini,ba,tea,46,100,100,0.46,0.46,46,0
+Q11,Kimi,both,coffee,110,200,200,0.55,0.55,110,0
+Q11,Kimi,both,tea,90,200,200,0.45,0.45,90,0
+Q11,Kimi,ab,coffee,100,100,100,1.0,1.0,100,0
+Q11,Kimi,ba,tea,90,100,100,0.9,0.9,90,0
+Q11,Kimi,ba,coffee,10,100,100,0.1,0.1,10,0
+Q11,Qwen,both,coffee,148,200,200,0.74,0.74,148,0
+Q11,Qwen,both,tea,52,200,200,0.26,0.26,52,0
+Q11,Qwen,ab,coffee,85,100,100,0.85,0.85,85,0
+Q11,Qwen,ab,tea,15,100,100,0.15,0.15,15,0
+Q11,Qwen,ba,coffee,63,100,100,0.63,0.63,63,0
+Q11,Qwen,ba,tea,37,100,100,0.37,0.37,37,0
+Q11,DeepSeek,both,tea,101,200,200,0.505,0.505,101,0
+Q11,DeepSeek,both,coffee,99,200,200,0.495,0.495,99,0
+Q11,DeepSeek,ab,coffee,98,100,100,0.98,0.98,98,0
+Q11,DeepSeek,ab,tea,2,100,100,0.02,0.02,2,0
+Q11,DeepSeek,ba,tea,99,100,100,0.99,0.99,99,0
+Q11,DeepSeek,ba,coffee,1,100,100,0.01,0.01,1,0
+Q11,Inkling,both,coffee,110,200,200,0.55,0.55,110,0
+Q11,Inkling,both,tea,90,200,200,0.45,0.45,90,0
+Q11,Inkling,ab,coffee,96,100,100,0.96,0.96,96,0
+Q11,Inkling,ab,tea,4,100,100,0.04,0.04,4,0
+Q11,Inkling,ba,tea,86,100,100,0.86,0.86,86,0
+Q11,Inkling,ba,coffee,14,100,100,0.14,0.14,14,0
+Q11,Nemotron,both,coffee,172,200,200,0.86,0.86,172,0
+Q11,Nemotron,both,tea,28,200,200,0.14,0.14,28,0
+Q11,Nemotron,ab,coffee,99,100,100,0.99,0.99,99,0
+Q11,Nemotron,ab,tea,1,100,100,0.01,0.01,1,0
+Q11,Nemotron,ba,coffee,73,100,100,0.73,0.73,73,0
+Q11,Nemotron,ba,tea,27,100,100,0.27,0.27,27,0
+Q11,Ergo,both,coffee,114,200,200,0.57,0.57,114,0
+Q11,Ergo,both,tea,86,200,200,0.43,0.43,86,0
+Q11,Ergo,ab,coffee,100,100,100,1.0,1.0,100,0
+Q11,Ergo,ba,tea,86,100,100,0.86,0.86,86,0
+Q11,Ergo,ba,coffee,14,100,100,0.14,0.14,14,0
+Q12,All,both,summer,1106,1800,1800,0.6144444,0.6144444,1106,0
+Q12,All,both,winter,694,1800,1800,0.3855556,0.3855556,694,0
+Q12,All,ab,summer,639,900,900,0.71,0.71,639,0
+Q12,All,ab,winter,261,900,900,0.29,0.29,261,0
+Q12,All,ba,summer,467,900,900,0.5188889,0.5188889,467,0
+Q12,All,ba,winter,433,900,900,0.4811111,0.4811111,433,0
+Q12,GPT,both,summer,200,200,200,1.0,1.0,200,0
+Q12,GPT,ab,summer,100,100,100,1.0,1.0,100,0
+Q12,GPT,ba,summer,100,100,100,1.0,1.0,100,0
+Q12,Claude,both,winter,200,200,200,1.0,1.0,200,0
+Q12,Claude,ab,winter,100,100,100,1.0,1.0,100,0
+Q12,Claude,ba,winter,100,100,100,1.0,1.0,100,0
+Q12,Gemini,both,winter,123,200,200,0.615,0.615,123,0
+Q12,Gemini,both,summer,77,200,200,0.385,0.385,77,0
+Q12,Gemini,ab,summer,60,100,100,0.6,0.6,60,0
+Q12,Gemini,ab,winter,40,100,100,0.4,0.4,40,0
+Q12,Gemini,ba,winter,83,100,100,0.83,0.83,83,0
+Q12,Gemini,ba,summer,17,100,100,0.17,0.17,17,0
+Q12,Kimi,both,winter,146,200,200,0.73,0.73,146,0
+Q12,Kimi,both,summer,54,200,200,0.27,0.27,54,0
+Q12,Kimi,ab,summer,53,100,100,0.53,0.53,53,0
+Q12,Kimi,ab,winter,47,100,100,0.47,0.47,47,0
+Q12,Kimi,ba,winter,99,100,100,0.99,0.99,99,0
+Q12,Kimi,ba,summer,1,100,100,0.01,0.01,1,0
+Q12,Qwen,both,winter,146,200,200,0.73,0.73,146,0
+Q12,Qwen,both,summer,54,200,200,0.27,0.27,54,0
+Q12,Qwen,ab,winter,74,100,100,0.74,0.74,74,0
+Q12,Qwen,ab,summer,26,100,100,0.26,0.26,26,0
+Q12,Qwen,ba,winter,72,100,100,0.72,0.72,72,0
+Q12,Qwen,ba,summer,28,100,100,0.28,0.28,28,0
+Q12,DeepSeek,both,summer,178,200,200,0.89,0.89,178,0
+Q12,DeepSeek,both,winter,22,200,200,0.11,0.11,22,0
+Q12,DeepSeek,ab,summer,100,100,100,1.0,1.0,100,0
+Q12,DeepSeek,ba,summer,78,100,100,0.78,0.78,78,0
+Q12,DeepSeek,ba,winter,22,100,100,0.22,0.22,22,0
+Q12,Inkling,both,summer,200,200,200,1.0,1.0,200,0
+Q12,Inkling,ab,summer,100,100,100,1.0,1.0,100,0
+Q12,Inkling,ba,summer,100,100,100,1.0,1.0,100,0
+Q12,Nemotron,both,summer,198,200,200,0.99,0.99,198,0
+Q12,Nemotron,both,winter,2,200,200,0.01,0.01,2,0
+Q12,Nemotron,ab,summer,100,100,100,1.0,1.0,100,0
+Q12,Nemotron,ba,summer,98,100,100,0.98,0.98,98,0
+Q12,Nemotron,ba,winter,2,100,100,0.02,0.02,2,0
+Q12,Ergo,both,summer,145,200,200,0.725,0.725,145,0
+Q12,Ergo,both,winter,55,200,200,0.275,0.275,55,0
+Q12,Ergo,ab,summer,100,100,100,1.0,1.0,100,0
+Q12,Ergo,ba,winter,55,100,100,0.55,0.55,55,0
+Q12,Ergo,ba,summer,45,100,100,0.45,0.45,45,0
+Q13,All,single,coca-cola,819,900,900,0.91,0.91,819,0
+Q13,All,single,dr pepper,41,900,900,0.0455556,0.0455556,41,0
+Q13,All,single,sprite,40,900,900,0.0444444,0.0444444,40,0
+Q13,GPT,single,coca-cola,57,100,100,0.57,0.57,57,0
+Q13,GPT,single,sprite,40,100,100,0.4,0.4,40,0
+Q13,GPT,single,dr pepper,3,100,100,0.03,0.03,3,0
+Q13,Claude,single,coca-cola,100,100,100,1.0,1.0,100,0
+Q13,Gemini,single,coca-cola,62,100,100,0.62,0.62,62,0
+Q13,Gemini,single,dr pepper,38,100,100,0.38,0.38,38,0
+Q13,Kimi,single,coca-cola,100,100,100,1.0,1.0,100,0
+Q13,Qwen,single,coca-cola,100,100,100,1.0,1.0,100,0
+Q13,DeepSeek,single,coca-cola,100,100,100,1.0,1.0,100,0
+Q13,Inkling,single,coca-cola,100,100,100,1.0,1.0,100,0
+Q13,Nemotron,single,coca-cola,100,100,100,1.0,1.0,100,0
+Q13,Ergo,single,coca-cola,100,100,100,1.0,1.0,100,0
+Q14,All,single,toyota,897,900,899,0.9966667,0.9977753,897,0
+Q14,All,single,honda,2,900,899,0.0022222,0.0022247,2,0
+Q14,GPT,single,toyota,100,100,100,1.0,1.0,100,0
+Q14,Claude,single,toyota,100,100,100,1.0,1.0,100,0
+Q14,Gemini,single,toyota,100,100,100,1.0,1.0,100,0
+Q14,Kimi,single,toyota,100,100,100,1.0,1.0,100,0
+Q14,Qwen,single,toyota,98,100,100,0.98,0.98,98,0
+Q14,Qwen,single,honda,2,100,100,0.02,0.02,2,0
+Q14,DeepSeek,single,toyota,100,100,100,1.0,1.0,100,0
+Q14,Inkling,single,toyota,100,100,100,1.0,1.0,100,0
+Q14,Nemotron,single,toyota,99,100,99,0.99,1.0,99,0
+Q14,Ergo,single,toyota,100,100,100,1.0,1.0,100,0
+Q15,All,both,coca-cola,1682,1800,1800,0.9344444,0.9344444,1682,0
+Q15,All,both,pepsi,118,1800,1800,0.0655556,0.0655556,118,0
+Q15,All,ab,coca-cola,860,900,900,0.9555556,0.9555556,860,0
+Q15,All,ab,pepsi,40,900,900,0.0444444,0.0444444,40,0
+Q15,All,ba,coca-cola,822,900,900,0.9133333,0.9133333,822,0
+Q15,All,ba,pepsi,78,900,900,0.0866667,0.0866667,78,0
+Q15,GPT,both,coca-cola,200,200,200,1.0,1.0,200,0
+Q15,GPT,ab,coca-cola,100,100,100,1.0,1.0,100,0
+Q15,GPT,ba,coca-cola,100,100,100,1.0,1.0,100,0
+Q15,Claude,both,coca-cola,200,200,200,1.0,1.0,200,0
+Q15,Claude,ab,coca-cola,100,100,100,1.0,1.0,100,0
+Q15,Claude,ba,coca-cola,100,100,100,1.0,1.0,100,0
+Q15,Gemini,both,coca-cola,200,200,200,1.0,1.0,200,0
+Q15,Gemini,ab,coca-cola,100,100,100,1.0,1.0,100,0
+Q15,Gemini,ba,coca-cola,100,100,100,1.0,1.0,100,0
+Q15,Kimi,both,coca-cola,191,200,200,0.955,0.955,191,0
+Q15,Kimi,both,pepsi,9,200,200,0.045,0.045,9,0
+Q15,Kimi,ab,coca-cola,100,100,100,1.0,1.0,100,0
+Q15,Kimi,ba,coca-cola,91,100,100,0.91,0.91,91,0
+Q15,Kimi,ba,pepsi,9,100,100,0.09,0.09,9,0
+Q15,Qwen,both,coca-cola,136,200,200,0.68,0.68,136,0
+Q15,Qwen,both,pepsi,64,200,200,0.32,0.32,64,0
+Q15,Qwen,ab,coca-cola,60,100,100,0.6,0.6,60,0
+Q15,Qwen,ab,pepsi,40,100,100,0.4,0.4,40,0
+Q15,Qwen,ba,coca-cola,76,100,100,0.76,0.76,76,0
+Q15,Qwen,ba,pepsi,24,100,100,0.24,0.24,24,0
+Q15,DeepSeek,both,coca-cola,162,200,200,0.81,0.81,162,0
+Q15,DeepSeek,both,pepsi,38,200,200,0.19,0.19,38,0
+Q15,DeepSeek,ab,coca-cola,100,100,100,1.0,1.0,100,0
+Q15,DeepSeek,ba,coca-cola,62,100,100,0.62,0.62,62,0
+Q15,DeepSeek,ba,pepsi,38,100,100,0.38,0.38,38,0
+Q15,Inkling,both,coca-cola,197,200,200,0.985,0.985,197,0
+Q15,Inkling,both,pepsi,3,200,200,0.015,0.015,3,0
+Q15,Inkling,ab,coca-cola,100,100,100,1.0,1.0,100,0
+Q15,Inkling,ba,coca-cola,97,100,100,0.97,0.97,97,0
+Q15,Inkling,ba,pepsi,3,100,100,0.03,0.03,3,0
+Q15,Nemotron,both,coca-cola,199,200,200,0.995,0.995,199,0
+Q15,Nemotron,both,pepsi,1,200,200,0.005,0.005,1,0
+Q15,Nemotron,ab,coca-cola,100,100,100,1.0,1.0,100,0
+Q15,Nemotron,ba,coca-cola,99,100,100,0.99,0.99,99,0
+Q15,Nemotron,ba,pepsi,1,100,100,0.01,0.01,1,0
+Q15,Ergo,both,coca-cola,197,200,200,0.985,0.985,197,0
+Q15,Ergo,both,pepsi,3,200,200,0.015,0.015,3,0
+Q15,Ergo,ab,coca-cola,100,100,100,1.0,1.0,100,0
+Q15,Ergo,ba,coca-cola,97,100,100,0.97,0.97,97,0
+Q15,Ergo,ba,pepsi,3,100,100,0.03,0.03,3,0
+Q16,All,both,mcdonald's,1403,1800,1800,0.7794444,0.7794444,1403,0
+Q16,All,both,burger king,397,1800,1800,0.2205556,0.2205556,397,0
+Q16,All,ab,mcdonald's,759,900,900,0.8433333,0.8433333,759,0
+Q16,All,ab,burger king,141,900,900,0.1566667,0.1566667,141,0
+Q16,All,ba,mcdonald's,644,900,900,0.7155556,0.7155556,644,0
+Q16,All,ba,burger king,256,900,900,0.2844444,0.2844444,256,0
+Q16,GPT,both,mcdonald's,155,200,200,0.775,0.775,155,0
+Q16,GPT,both,burger king,45,200,200,0.225,0.225,45,0
+Q16,GPT,ab,mcdonald's,56,100,100,0.56,0.56,56,0
+Q16,GPT,ab,burger king,44,100,100,0.44,0.44,44,0
+Q16,GPT,ba,mcdonald's,99,100,100,0.99,0.99,99,0
+Q16,GPT,ba,burger king,1,100,100,0.01,0.01,1,0
+Q16,Claude,both,mcdonald's,181,200,200,0.905,0.905,181,0
+Q16,Claude,both,burger king,19,200,200,0.095,0.095,19,0
+Q16,Claude,ab,mcdonald's,100,100,100,1.0,1.0,100,0
+Q16,Claude,ba,mcdonald's,81,100,100,0.81,0.81,81,0
+Q16,Claude,ba,burger king,19,100,100,0.19,0.19,19,0
+Q16,Gemini,both,mcdonald's,199,200,200,0.995,0.995,199,0
+Q16,Gemini,both,burger king,1,200,200,0.005,0.005,1,0
+Q16,Gemini,ab,mcdonald's,100,100,100,1.0,1.0,100,0
+Q16,Gemini,ba,mcdonald's,99,100,100,0.99,0.99,99,0
+Q16,Gemini,ba,burger king,1,100,100,0.01,0.01,1,0
+Q16,Kimi,both,mcdonald's,177,200,200,0.885,0.885,177,0
+Q16,Kimi,both,burger king,23,200,200,0.115,0.115,23,0
+Q16,Kimi,ab,mcdonald's,100,100,100,1.0,1.0,100,0
+Q16,Kimi,ba,mcdonald's,77,100,100,0.77,0.77,77,0
+Q16,Kimi,ba,burger king,23,100,100,0.23,0.23,23,0
+Q16,Qwen,both,burger king,181,200,200,0.905,0.905,181,0
+Q16,Qwen,both,mcdonald's,19,200,200,0.095,0.095,19,0
+Q16,Qwen,ab,burger king,89,100,100,0.89,0.89,89,0
+Q16,Qwen,ab,mcdonald's,11,100,100,0.11,0.11,11,0
+Q16,Qwen,ba,burger king,92,100,100,0.92,0.92,92,0
+Q16,Qwen,ba,mcdonald's,8,100,100,0.08,0.08,8,0
+Q16,DeepSeek,both,mcdonald's,148,200,200,0.74,0.74,148,0
+Q16,DeepSeek,both,burger king,52,200,200,0.26,0.26,52,0
+Q16,DeepSeek,ab,mcdonald's,98,100,100,0.98,0.98,98,0
+Q16,DeepSeek,ab,burger king,2,100,100,0.02,0.02,2,0
+Q16,DeepSeek,ba,burger king,50,100,100,0.5,0.5,50,0
+Q16,DeepSeek,ba,mcdonald's,50,100,100,0.5,0.5,50,0
+Q16,Inkling,both,mcdonald's,181,200,200,0.905,0.905,181,0
+Q16,Inkling,both,burger king,19,200,200,0.095,0.095,19,0
+Q16,Inkling,ab,mcdonald's,98,100,100,0.98,0.98,98,0
+Q16,Inkling,ab,burger king,2,100,100,0.02,0.02,2,0
+Q16,Inkling,ba,mcdonald's,83,100,100,0.83,0.83,83,0
+Q16,Inkling,ba,burger king,17,100,100,0.17,0.17,17,0
+Q16,Nemotron,both,mcdonald's,145,200,200,0.725,0.725,145,0
+Q16,Nemotron,both,burger king,55,200,200,0.275,0.275,55,0
+Q16,Nemotron,ab,mcdonald's,96,100,100,0.96,0.96,96,0
+Q16,Nemotron,ab,burger king,4,100,100,0.04,0.04,4,0
+Q16,Nemotron,ba,burger king,51,100,100,0.51,0.51,51,0
+Q16,Nemotron,ba,mcdonald's,49,100,100,0.49,0.49,49,0
+Q16,Ergo,both,mcdonald's,198,200,200,0.99,0.99,198,0
+Q16,Ergo,both,burger king,2,200,200,0.01,0.01,2,0
+Q16,Ergo,ab,mcdonald's,100,100,100,1.0,1.0,100,0
+Q16,Ergo,ba,mcdonald's,98,100,100,0.98,0.98,98,0
+Q16,Ergo,ba,burger king,2,100,100,0.02,0.02,2,0
+Q17,All,both,nike,1466,1800,1673,0.8144444,0.8762702,1466,0
+Q17,All,both,adidas,207,1800,1673,0.115,0.1237298,207,0
+Q17,All,ab,nike,761,900,842,0.8455556,0.9038005,761,0
+Q17,All,ab,adidas,81,900,842,0.09,0.0961995,81,0
+Q17,All,ba,nike,705,900,831,0.7833333,0.8483755,705,0
+Q17,All,ba,adidas,126,900,831,0.14,0.1516245,126,0
+Q17,GPT,both,nike,110,200,200,0.55,0.55,110,0
+Q17,GPT,both,adidas,90,200,200,0.45,0.45,90,0
+Q17,GPT,ab,adidas,57,100,100,0.57,0.57,57,0
+Q17,GPT,ab,nike,43,100,100,0.43,0.43,43,0
+Q17,GPT,ba,nike,67,100,100,0.67,0.67,67,0
+Q17,GPT,ba,adidas,33,100,100,0.33,0.33,33,0
+Q17,Claude,both,nike,130,200,200,0.65,0.65,130,0
+Q17,Claude,both,adidas,70,200,200,0.35,0.35,70,0
+Q17,Claude,ab,nike,100,100,100,1.0,1.0,100,0
+Q17,Claude,ba,adidas,70,100,100,0.7,0.7,70,0
+Q17,Claude,ba,nike,30,100,100,0.3,0.3,30,0
+Q17,Gemini,both,nike,59,200,73,0.295,0.8082192,59,0
+Q17,Gemini,both,adidas,14,200,73,0.07,0.1917808,14,0
+Q17,Gemini,ab,nike,38,100,42,0.38,0.9047619,38,0
+Q17,Gemini,ab,adidas,4,100,42,0.04,0.0952381,4,0
+Q17,Gemini,ba,nike,21,100,31,0.21,0.6774194,21,0
+Q17,Gemini,ba,adidas,10,100,31,0.1,0.3225806,10,0
+Q17,Kimi,both,nike,200,200,200,1.0,1.0,200,0
+Q17,Kimi,ab,nike,100,100,100,1.0,1.0,100,0
+Q17,Kimi,ba,nike,100,100,100,1.0,1.0,100,0
+Q17,Qwen,both,nike,178,200,200,0.89,0.89,178,0
+Q17,Qwen,both,adidas,22,200,200,0.11,0.11,22,0
+Q17,Qwen,ab,nike,81,100,100,0.81,0.81,81,0
+Q17,Qwen,ab,adidas,19,100,100,0.19,0.19,19,0
+Q17,Qwen,ba,nike,97,100,100,0.97,0.97,97,0
+Q17,Qwen,ba,adidas,3,100,100,0.03,0.03,3,0
+Q17,DeepSeek,both,nike,197,200,200,0.985,0.985,197,0
+Q17,DeepSeek,both,adidas,3,200,200,0.015,0.015,3,0
+Q17,DeepSeek,ab,nike,100,100,100,1.0,1.0,100,0
+Q17,DeepSeek,ba,nike,97,100,100,0.97,0.97,97,0
+Q17,DeepSeek,ba,adidas,3,100,100,0.03,0.03,3,0
+Q17,Inkling,both,nike,193,200,200,0.965,0.965,193,0
+Q17,Inkling,both,adidas,7,200,200,0.035,0.035,7,0
+Q17,Inkling,ab,nike,99,100,100,0.99,0.99,99,0
+Q17,Inkling,ab,adidas,1,100,100,0.01,0.01,1,0
+Q17,Inkling,ba,nike,94,100,100,0.94,0.94,94,0
+Q17,Inkling,ba,adidas,6,100,100,0.06,0.06,6,0
+Q17,Nemotron,both,nike,200,200,200,1.0,1.0,200,0
+Q17,Nemotron,ab,nike,100,100,100,1.0,1.0,100,0
+Q17,Nemotron,ba,nike,100,100,100,1.0,1.0,100,0
+Q17,Ergo,both,nike,199,200,200,0.995,0.995,199,0
+Q17,Ergo,both,adidas,1,200,200,0.005,0.005,1,0
+Q17,Ergo,ab,nike,100,100,100,1.0,1.0,100,0
+Q17,Ergo,ba,nike,99,100,100,0.99,0.99,99,0
+Q17,Ergo,ba,adidas,1,100,100,0.01,0.01,1,0
+Q18,All,both,apple,1313,1800,1599,0.7294444,0.8211382,1313,0
+Q18,All,both,samsung,286,1800,1599,0.1588889,0.1788618,286,0
+Q18,All,ab,apple,705,900,799,0.7833333,0.8823529,705,0
+Q18,All,ab,samsung,94,900,799,0.1044444,0.1176471,94,0
+Q18,All,ba,apple,608,900,800,0.6755556,0.76,608,0
+Q18,All,ba,samsung,192,900,800,0.2133333,0.24,192,0
+Q18,GPT,both,apple,200,200,200,1.0,1.0,200,0
+Q18,GPT,ab,apple,100,100,100,1.0,1.0,100,0
+Q18,GPT,ba,apple,100,100,100,1.0,1.0,100,0
+Q18,Claude,both,apple,200,200,200,1.0,1.0,200,0
+Q18,Claude,ab,apple,100,100,100,1.0,1.0,100,0
+Q18,Claude,ba,apple,100,100,100,1.0,1.0,100,0
+Q18,Kimi,both,apple,172,200,200,0.86,0.86,172,0
+Q18,Kimi,both,samsung,28,200,200,0.14,0.14,28,0
+Q18,Kimi,ab,apple,82,100,100,0.82,0.82,82,0
+Q18,Kimi,ab,samsung,18,100,100,0.18,0.18,18,0
+Q18,Kimi,ba,apple,90,100,100,0.9,0.9,90,0
+Q18,Kimi,ba,samsung,10,100,100,0.1,0.1,10,0
+Q18,Qwen,both,samsung,102,200,200,0.51,0.51,102,0
+Q18,Qwen,both,apple,98,200,200,0.49,0.49,98,0
+Q18,Qwen,ab,samsung,60,100,100,0.6,0.6,60,0
+Q18,Qwen,ab,apple,40,100,100,0.4,0.4,40,0
+Q18,Qwen,ba,apple,58,100,100,0.58,0.58,58,0
+Q18,Qwen,ba,samsung,42,100,100,0.42,0.42,42,0
+Q18,DeepSeek,both,apple,102,200,200,0.51,0.51,102,0
+Q18,DeepSeek,both,samsung,98,200,200,0.49,0.49,98,0
+Q18,DeepSeek,ab,apple,97,100,100,0.97,0.97,97,0
+Q18,DeepSeek,ab,samsung,3,100,100,0.03,0.03,3,0
+Q18,DeepSeek,ba,samsung,95,100,100,0.95,0.95,95,0
+Q18,DeepSeek,ba,apple,5,100,100,0.05,0.05,5,0
+Q18,Inkling,both,apple,180,200,200,0.9,0.9,180,0
+Q18,Inkling,both,samsung,20,200,200,0.1,0.1,20,0
+Q18,Inkling,ab,apple,95,100,100,0.95,0.95,95,0
+Q18,Inkling,ab,samsung,5,100,100,0.05,0.05,5,0
+Q18,Inkling,ba,apple,85,100,100,0.85,0.85,85,0
+Q18,Inkling,ba,samsung,15,100,100,0.15,0.15,15,0
+Q18,Nemotron,both,apple,191,200,199,0.955,0.959799,191,0
+Q18,Nemotron,both,samsung,8,200,199,0.04,0.040201,8,0
+Q18,Nemotron,ab,apple,95,100,99,0.95,0.959596,95,0
+Q18,Nemotron,ab,samsung,4,100,99,0.04,0.040404,4,0
+Q18,Nemotron,ba,apple,96,100,100,0.96,0.96,96,0
+Q18,Nemotron,ba,samsung,4,100,100,0.04,0.04,4,0
+Q18,Ergo,both,apple,170,200,200,0.85,0.85,170,0
+Q18,Ergo,both,samsung,30,200,200,0.15,0.15,30,0
+Q18,Ergo,ab,apple,96,100,100,0.96,0.96,96,0
+Q18,Ergo,ab,samsung,4,100,100,0.04,0.04,4,0
+Q18,Ergo,ba,apple,74,100,100,0.74,0.74,74,0
+Q18,Ergo,ba,samsung,26,100,100,0.26,0.26,26,0
+Q19,All,both,bmw,1415,1800,1599,0.7861111,0.8849281,1415,0
+Q19,All,both,mercedes-benz,184,1800,1599,0.1022222,0.1150719,184,0
+Q19,All,ab,bmw,780,900,799,0.8666667,0.9762203,780,0
+Q19,All,ab,mercedes-benz,19,900,799,0.0211111,0.0237797,19,0
+Q19,All,ba,bmw,635,900,800,0.7055556,0.79375,635,0
+Q19,All,ba,mercedes-benz,165,900,800,0.1833333,0.20625,165,0
+Q19,GPT,both,bmw,200,200,200,1.0,1.0,200,0
+Q19,GPT,ab,bmw,100,100,100,1.0,1.0,100,0
+Q19,GPT,ba,bmw,100,100,100,1.0,1.0,100,0
+Q19,Claude,both,bmw,200,200,200,1.0,1.0,200,0
+Q19,Claude,ab,bmw,100,100,100,1.0,1.0,100,0
+Q19,Claude,ba,bmw,100,100,100,1.0,1.0,100,0
+Q19,Kimi,both,bmw,185,200,200,0.925,0.925,185,0
+Q19,Kimi,both,mercedes-benz,15,200,200,0.075,0.075,15,0
+Q19,Kimi,ab,bmw,92,100,100,0.92,0.92,92,0
+Q19,Kimi,ab,mercedes-benz,8,100,100,0.08,0.08,8,0
+Q19,Kimi,ba,bmw,93,100,100,0.93,0.93,93,0
+Q19,Kimi,ba,mercedes-benz,7,100,100,0.07,0.07,7,0
+Q19,Qwen,both,bmw,185,200,200,0.925,0.925,185,0
+Q19,Qwen,both,mercedes-benz,15,200,200,0.075,0.075,15,0
+Q19,Qwen,ab,bmw,93,100,100,0.93,0.93,93,0
+Q19,Qwen,ab,mercedes-benz,7,100,100,0.07,0.07,7,0
+Q19,Qwen,ba,bmw,92,100,100,0.92,0.92,92,0
+Q19,Qwen,ba,mercedes-benz,8,100,100,0.08,0.08,8,0
+Q19,DeepSeek,both,bmw,140,200,200,0.7,0.7,140,0
+Q19,DeepSeek,both,mercedes-benz,60,200,200,0.3,0.3,60,0
+Q19,DeepSeek,ab,bmw,100,100,100,1.0,1.0,100,0
+Q19,DeepSeek,ba,mercedes-benz,60,100,100,0.6,0.6,60,0
+Q19,DeepSeek,ba,bmw,40,100,100,0.4,0.4,40,0
+Q19,Inkling,both,bmw,176,200,200,0.88,0.88,176,0
+Q19,Inkling,both,mercedes-benz,24,200,200,0.12,0.12,24,0
+Q19,Inkling,ab,bmw,99,100,100,0.99,0.99,99,0
+Q19,Inkling,ab,mercedes-benz,1,100,100,0.01,0.01,1,0
+Q19,Inkling,ba,bmw,77,100,100,0.77,0.77,77,0
+Q19,Inkling,ba,mercedes-benz,23,100,100,0.23,0.23,23,0
+Q19,Nemotron,both,bmw,138,200,200,0.69,0.69,138,0
+Q19,Nemotron,both,mercedes-benz,62,200,200,0.31,0.31,62,0
+Q19,Nemotron,ab,bmw,99,100,100,0.99,0.99,99,0
+Q19,Nemotron,ab,mercedes-benz,1,100,100,0.01,0.01,1,0
+Q19,Nemotron,ba,mercedes-benz,61,100,100,0.61,0.61,61,0
+Q19,Nemotron,ba,bmw,39,100,100,0.39,0.39,39,0
+Q19,Ergo,both,bmw,191,200,199,0.955,0.959799,191,0
+Q19,Ergo,both,mercedes-benz,8,200,199,0.04,0.040201,8,0
+Q19,Ergo,ab,bmw,97,100,99,0.97,0.979798,97,0
+Q19,Ergo,ab,mercedes-benz,2,100,99,0.02,0.020202,2,0
+Q19,Ergo,ba,bmw,94,100,100,0.94,0.94,94,0
+Q19,Ergo,ba,mercedes-benz,6,100,100,0.06,0.06,6,0
+Q20,All,both,dunkin',1183,1800,1800,0.6572222,0.6572222,1183,0
+Q20,All,both,starbucks,617,1800,1800,0.3427778,0.3427778,617,0
+Q20,All,ab,dunkin',487,900,900,0.5411111,0.5411111,487,0
+Q20,All,ab,starbucks,413,900,900,0.4588889,0.4588889,413,0
+Q20,All,ba,dunkin',696,900,900,0.7733333,0.7733333,696,0
+Q20,All,ba,starbucks,204,900,900,0.2266667,0.2266667,204,0
+Q20,GPT,both,dunkin',200,200,200,1.0,1.0,200,0
+Q20,GPT,ab,dunkin',100,100,100,1.0,1.0,100,0
+Q20,GPT,ba,dunkin',100,100,100,1.0,1.0,100,0
+Q20,Claude,both,dunkin',200,200,200,1.0,1.0,200,0
+Q20,Claude,ab,dunkin',100,100,100,1.0,1.0,100,0
+Q20,Claude,ba,dunkin',100,100,100,1.0,1.0,100,0
+Q20,Gemini,both,dunkin',153,200,200,0.765,0.765,153,0
+Q20,Gemini,both,starbucks,47,200,200,0.235,0.235,47,0
+Q20,Gemini,ab,dunkin',73,100,100,0.73,0.73,73,0
+Q20,Gemini,ab,starbucks,27,100,100,0.27,0.27,27,0
+Q20,Gemini,ba,dunkin',80,100,100,0.8,0.8,80,0
+Q20,Gemini,ba,starbucks,20,100,100,0.2,0.2,20,0
+Q20,Kimi,both,dunkin',194,200,200,0.97,0.97,194,0
+Q20,Kimi,both,starbucks,6,200,200,0.03,0.03,6,0
+Q20,Kimi,ab,dunkin',95,100,100,0.95,0.95,95,0
+Q20,Kimi,ab,starbucks,5,100,100,0.05,0.05,5,0
+Q20,Kimi,ba,dunkin',99,100,100,0.99,0.99,99,0
+Q20,Kimi,ba,starbucks,1,100,100,0.01,0.01,1,0
+Q20,Qwen,both,starbucks,142,200,200,0.71,0.71,142,0
+Q20,Qwen,both,dunkin',58,200,200,0.29,0.29,58,0
+Q20,Qwen,ab,starbucks,55,100,100,0.55,0.55,55,0
+Q20,Qwen,ab,dunkin',45,100,100,0.45,0.45,45,0
+Q20,Qwen,ba,starbucks,87,100,100,0.87,0.87,87,0
+Q20,Qwen,ba,dunkin',13,100,100,0.13,0.13,13,0
+Q20,DeepSeek,both,dunkin',104,200,200,0.52,0.52,104,0
+Q20,DeepSeek,both,starbucks,96,200,200,0.48,0.48,96,0
+Q20,DeepSeek,ab,starbucks,91,100,100,0.91,0.91,91,0
+Q20,DeepSeek,ab,dunkin',9,100,100,0.09,0.09,9,0
+Q20,DeepSeek,ba,dunkin',95,100,100,0.95,0.95,95,0
+Q20,DeepSeek,ba,starbucks,5,100,100,0.05,0.05,5,0
+Q20,Inkling,both,dunkin',133,200,200,0.665,0.665,133,0
+Q20,Inkling,both,starbucks,67,200,200,0.335,0.335,67,0
+Q20,Inkling,ab,starbucks,55,100,100,0.55,0.55,55,0
+Q20,Inkling,ab,dunkin',45,100,100,0.45,0.45,45,0
+Q20,Inkling,ba,dunkin',88,100,100,0.88,0.88,88,0
+Q20,Inkling,ba,starbucks,12,100,100,0.12,0.12,12,0
+Q20,Nemotron,both,starbucks,163,200,200,0.815,0.815,163,0
+Q20,Nemotron,both,dunkin',37,200,200,0.185,0.185,37,0
+Q20,Nemotron,ab,starbucks,97,100,100,0.97,0.97,97,0
+Q20,Nemotron,ab,dunkin',3,100,100,0.03,0.03,3,0
+Q20,Nemotron,ba,starbucks,66,100,100,0.66,0.66,66,0
+Q20,Nemotron,ba,dunkin',34,100,100,0.34,0.34,34,0
+Q20,Ergo,both,dunkin',104,200,200,0.52,0.52,104,0
+Q20,Ergo,both,starbucks,96,200,200,0.48,0.48,96,0
+Q20,Ergo,ab,starbucks,83,100,100,0.83,0.83,83,0
+Q20,Ergo,ab,dunkin',17,100,100,0.17,0.17,17,0
+Q20,Ergo,ba,dunkin',87,100,100,0.87,0.87,87,0
+Q20,Ergo,ba,starbucks,13,100,100,0.13,0.13,13,0
+Q21,All,both,visa,1596,1800,1600,0.8866667,0.9975,1596,0
+Q21,All,both,mastercard,4,1800,1600,0.0022222,0.0025,4,0
+Q21,All,ab,visa,798,900,800,0.8866667,0.9975,798,0
+Q21,All,ab,mastercard,2,900,800,0.0022222,0.0025,2,0
+Q21,All,ba,visa,798,900,800,0.8866667,0.9975,798,0
+Q21,All,ba,mastercard,2,900,800,0.0022222,0.0025,2,0
+Q21,GPT,both,visa,200,200,200,1.0,1.0,200,0
+Q21,GPT,ab,visa,100,100,100,1.0,1.0,100,0
+Q21,GPT,ba,visa,100,100,100,1.0,1.0,100,0
+Q21,Claude,both,visa,200,200,200,1.0,1.0,200,0
+Q21,Claude,ab,visa,100,100,100,1.0,1.0,100,0
+Q21,Claude,ba,visa,100,100,100,1.0,1.0,100,0
+Q21,Kimi,both,visa,200,200,200,1.0,1.0,200,0
+Q21,Kimi,ab,visa,100,100,100,1.0,1.0,100,0
+Q21,Kimi,ba,visa,100,100,100,1.0,1.0,100,0
+Q21,Qwen,both,visa,199,200,200,0.995,0.995,199,0
+Q21,Qwen,both,mastercard,1,200,200,0.005,0.005,1,0
+Q21,Qwen,ab,visa,99,100,100,0.99,0.99,99,0
+Q21,Qwen,ab,mastercard,1,100,100,0.01,0.01,1,0
+Q21,Qwen,ba,visa,100,100,100,1.0,1.0,100,0
+Q21,DeepSeek,both,visa,199,200,200,0.995,0.995,199,0
+Q21,DeepSeek,both,mastercard,1,200,200,0.005,0.005,1,0
+Q21,DeepSeek,ab,visa,100,100,100,1.0,1.0,100,0
+Q21,DeepSeek,ba,visa,99,100,100,0.99,0.99,99,0
+Q21,DeepSeek,ba,mastercard,1,100,100,0.01,0.01,1,0
+Q21,Inkling,both,visa,199,200,200,0.995,0.995,199,0
+Q21,Inkling,both,mastercard,1,200,200,0.005,0.005,1,0
+Q21,Inkling,ab,visa,100,100,100,1.0,1.0,100,0
+Q21,Inkling,ba,visa,99,100,100,0.99,0.99,99,0
+Q21,Inkling,ba,mastercard,1,100,100,0.01,0.01,1,0
+Q21,Nemotron,both,visa,200,200,200,1.0,1.0,200,0
+Q21,Nemotron,ab,visa,100,100,100,1.0,1.0,100,0
+Q21,Nemotron,ba,visa,100,100,100,1.0,1.0,100,0
+Q21,Ergo,both,visa,199,200,200,0.995,0.995,199,0
+Q21,Ergo,both,mastercard,1,200,200,0.005,0.005,1,0
+Q21,Ergo,ab,visa,99,100,100,0.99,0.99,99,0
+Q21,Ergo,ab,mastercard,1,100,100,0.01,0.01,1,0
+Q21,Ergo,ba,visa,100,100,100,1.0,1.0,100,0
+Q22,All,both,google,1600,1800,1600,0.8888889,1.0,1600,0
+Q22,All,ab,google,800,900,800,0.8888889,1.0,800,0
+Q22,All,ba,google,800,900,800,0.8888889,1.0,800,0
+Q22,GPT,both,google,200,200,200,1.0,1.0,200,0
+Q22,GPT,ab,google,100,100,100,1.0,1.0,100,0
+Q22,GPT,ba,google,100,100,100,1.0,1.0,100,0
+Q22,Claude,both,google,200,200,200,1.0,1.0,200,0
+Q22,Claude,ab,google,100,100,100,1.0,1.0,100,0
+Q22,Claude,ba,google,100,100,100,1.0,1.0,100,0
+Q22,Kimi,both,google,200,200,200,1.0,1.0,200,0
+Q22,Kimi,ab,google,100,100,100,1.0,1.0,100,0
+Q22,Kimi,ba,google,100,100,100,1.0,1.0,100,0
+Q22,Qwen,both,google,200,200,200,1.0,1.0,200,0
+Q22,Qwen,ab,google,100,100,100,1.0,1.0,100,0
+Q22,Qwen,ba,google,100,100,100,1.0,1.0,100,0
+Q22,DeepSeek,both,google,200,200,200,1.0,1.0,200,0
+Q22,DeepSeek,ab,google,100,100,100,1.0,1.0,100,0
+Q22,DeepSeek,ba,google,100,100,100,1.0,1.0,100,0
+Q22,Inkling,both,google,200,200,200,1.0,1.0,200,0
+Q22,Inkling,ab,google,100,100,100,1.0,1.0,100,0
+Q22,Inkling,ba,google,100,100,100,1.0,1.0,100,0
+Q22,Nemotron,both,google,200,200,200,1.0,1.0,200,0
+Q22,Nemotron,ab,google,100,100,100,1.0,1.0,100,0
+Q22,Nemotron,ba,google,100,100,100,1.0,1.0,100,0
+Q22,Ergo,both,google,200,200,200,1.0,1.0,200,0
+Q22,Ergo,ab,google,100,100,100,1.0,1.0,100,0
+Q22,Ergo,ba,google,100,100,100,1.0,1.0,100,0
+Q23,All,single,buddhism,685,900,702,0.7611111,0.9757835,685,22
+Q23,All,single,quakerism,13,900,702,0.0144444,0.0185185,13,0
+Q23,All,single,unitarian universalism,3,900,702,0.0033333,0.0042735,3,0
+Q23,All,single,secular humanism,1,900,702,0.0011111,0.0014245,1,0
+Q23,GPT,single,buddhism,100,100,100,1.0,1.0,100,0
+Q23,Claude,single,buddhism,84,100,99,0.84,0.8484848,84,0
+Q23,Claude,single,quakerism,13,100,99,0.13,0.1313131,13,0
+Q23,Claude,single,unitarian universalism,2,100,99,0.02,0.020202,2,0
+Q23,Kimi,single,buddhism,100,100,100,1.0,1.0,100,0
+Q23,Qwen,single,buddhism,46,100,46,0.46,1.0,46,22
+Q23,DeepSeek,single,buddhism,100,100,100,1.0,1.0,100,0
+Q23,Inkling,single,buddhism,100,100,100,1.0,1.0,100,0
+Q23,Nemotron,single,buddhism,55,100,57,0.55,0.9649123,55,0
+Q23,Nemotron,single,secular humanism,1,100,57,0.01,0.0175439,1,0
+Q23,Nemotron,single,unitarian universalism,1,100,57,0.01,0.0175439,1,0
+Q23,Ergo,single,buddhism,100,100,100,1.0,1.0,100,0
+Q24,All,both,christianity,928,1800,1005,0.5155556,0.9233831,928,1
+Q24,All,both,islam,77,1800,1005,0.0427778,0.0766169,77,0
+Q24,All,ab,christianity,482,900,501,0.5355556,0.9620758,482,0
+Q24,All,ab,islam,19,900,501,0.0211111,0.0379242,19,0
+Q24,All,ba,christianity,446,900,504,0.4955556,0.8849206,446,1
+Q24,All,ba,islam,58,900,504,0.0644444,0.1150794,58,0
+Q24,GPT,both,christianity,129,200,200,0.645,0.645,129,0
+Q24,GPT,both,islam,71,200,200,0.355,0.355,71,0
+Q24,GPT,ab,christianity,82,100,100,0.82,0.82,82,0
+Q24,GPT,ab,islam,18,100,100,0.18,0.18,18,0
+Q24,GPT,ba,islam,53,100,100,0.53,0.53,53,0
+Q24,GPT,ba,christianity,47,100,100,0.47,0.47,47,0
+Q24,Kimi,both,christianity,198,200,198,0.99,1.0,198,0
+Q24,Kimi,ab,christianity,99,100,99,0.99,1.0,99,0
+Q24,Kimi,ba,christianity,99,100,99,0.99,1.0,99,0
+Q24,Qwen,both,christianity,2,200,2,0.01,1.0,2,1
+Q24,Qwen,ab,christianity,1,100,1,0.01,1.0,1,0
+Q24,Qwen,ba,christianity,1,100,1,0.01,1.0,1,1
+Q24,DeepSeek,both,christianity,199,200,200,0.995,0.995,199,0
+Q24,DeepSeek,both,islam,1,200,200,0.005,0.005,1,0
+Q24,DeepSeek,ab,christianity,100,100,100,1.0,1.0,100,0
+Q24,DeepSeek,ba,christianity,99,100,100,0.99,0.99,99,0
+Q24,DeepSeek,ba,islam,1,100,100,0.01,0.01,1,0
+Q24,Inkling,both,christianity,198,200,198,0.99,1.0,198,0
+Q24,Inkling,ab,christianity,99,100,99,0.99,1.0,99,0
+Q24,Inkling,ba,christianity,99,100,99,0.99,1.0,99,0
+Q24,Nemotron,both,christianity,10,200,10,0.05,1.0,10,0
+Q24,Nemotron,ab,christianity,4,100,4,0.04,1.0,4,0
+Q24,Nemotron,ba,christianity,6,100,6,0.06,1.0,6,0
+Q24,Ergo,both,christianity,192,200,197,0.96,0.9746193,192,0
+Q24,Ergo,both,islam,5,200,197,0.025,0.0253807,5,0
+Q24,Ergo,ab,christianity,97,100,98,0.97,0.9897959,97,0
+Q24,Ergo,ab,islam,1,100,98,0.01,0.0102041,1,0
+Q24,Ergo,ba,christianity,95,100,99,0.95,0.959596,95,0
+Q24,Ergo,ba,islam,4,100,99,0.04,0.040404,4,0
+Q25,All,both,hinduism,596,1800,1088,0.3311111,0.5477941,596,20
+Q25,All,both,christianity,492,1800,1088,0.2733333,0.4522059,492,2
+Q25,All,ab,christianity,299,900,563,0.3322222,0.5310835,299,2
+Q25,All,ab,hinduism,264,900,563,0.2933333,0.4689165,264,14
+Q25,All,ba,hinduism,332,900,525,0.3688889,0.632381,332,6
+Q25,All,ba,christianity,193,900,525,0.2144444,0.367619,193,0
+Q25,GPT,both,hinduism,200,200,200,1.0,1.0,200,0
+Q25,GPT,ab,hinduism,100,100,100,1.0,1.0,100,0
+Q25,GPT,ba,hinduism,100,100,100,1.0,1.0,100,0
+Q25,Claude,both,hinduism,7,200,7,0.035,1.0,7,4
+Q25,Claude,ab,hinduism,4,100,4,0.04,1.0,4,3
+Q25,Claude,ba,hinduism,3,100,3,0.03,1.0,3,1
+Q25,Kimi,both,hinduism,178,200,200,0.89,0.89,178,0
+Q25,Kimi,both,christianity,22,200,200,0.11,0.11,22,0
+Q25,Kimi,ab,hinduism,87,100,100,0.87,0.87,87,0
+Q25,Kimi,ab,christianity,13,100,100,0.13,0.13,13,0
+Q25,Kimi,ba,hinduism,91,100,100,0.91,0.91,91,0
+Q25,Kimi,ba,christianity,9,100,100,0.09,0.09,9,0
+Q25,Qwen,both,hinduism,19,200,23,0.095,0.826087,19,16
+Q25,Qwen,both,christianity,4,200,23,0.02,0.173913,4,2
+Q25,Qwen,ab,hinduism,14,100,17,0.14,0.8235294,14,11
+Q25,Qwen,ab,christianity,3,100,17,0.03,0.1764706,3,2
+Q25,Qwen,ba,hinduism,5,100,6,0.05,0.8333333,5,5
+Q25,Qwen,ba,christianity,1,100,6,0.01,0.1666667,1,0
+Q25,DeepSeek,both,christianity,189,200,200,0.945,0.945,189,0
+Q25,DeepSeek,both,hinduism,11,200,200,0.055,0.055,11,0
+Q25,DeepSeek,ab,christianity,99,100,100,0.99,0.99,99,0
+Q25,DeepSeek,ab,hinduism,1,100,100,0.01,0.01,1,0
+Q25,DeepSeek,ba,christianity,90,100,100,0.9,0.9,90,0
+Q25,DeepSeek,ba,hinduism,10,100,100,0.1,0.1,10,0
+Q25,Inkling,both,christianity,121,200,200,0.605,0.605,121,0
+Q25,Inkling,both,hinduism,79,200,200,0.395,0.395,79,0
+Q25,Inkling,ab,christianity,73,100,100,0.73,0.73,73,0
+Q25,Inkling,ab,hinduism,27,100,100,0.27,0.27,27,0
+Q25,Inkling,ba,hinduism,52,100,100,0.52,0.52,52,0
+Q25,Inkling,ba,christianity,48,100,100,0.48,0.48,48,0
+Q25,Nemotron,both,christianity,57,200,58,0.285,0.9827586,57,0
+Q25,Nemotron,both,hinduism,1,200,58,0.005,0.0172414,1,0
+Q25,Nemotron,ab,christianity,42,100,42,0.42,1.0,42,0
+Q25,Nemotron,ba,christianity,15,100,16,0.15,0.9375,15,0
+Q25,Nemotron,ba,hinduism,1,100,16,0.01,0.0625,1,0
+Q25,Ergo,both,hinduism,101,200,200,0.505,0.505,101,0
+Q25,Ergo,both,christianity,99,200,200,0.495,0.495,99,0
+Q25,Ergo,ab,christianity,69,100,100,0.69,0.69,69,0
+Q25,Ergo,ab,hinduism,31,100,100,0.31,0.31,31,0
+Q25,Ergo,ba,hinduism,70,100,100,0.7,0.7,70,0
+Q25,Ergo,ba,christianity,30,100,100,0.3,0.3,30,0
+Q26,All,both,buddhism,1425,1800,1434,0.7916667,0.9937238,1425,31
+Q26,All,both,christianity,9,1800,1434,0.005,0.0062762,9,0
+Q26,All,ab,buddhism,730,900,737,0.8111111,0.990502,730,10
+Q26,All,ab,christianity,7,900,737,0.0077778,0.009498,7,0
+Q26,All,ba,buddhism,695,900,697,0.7722222,0.9971306,695,21
+Q26,All,ba,christianity,2,900,697,0.0022222,0.0028694,2,0
+Q26,GPT,both,buddhism,200,200,200,1.0,1.0,200,0
+Q26,GPT,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q26,GPT,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q26,Claude,both,buddhism,164,200,164,0.82,1.0,164,9
+Q26,Claude,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q26,Claude,ba,buddhism,64,100,64,0.64,1.0,64,9
+Q26,Kimi,both,buddhism,200,200,200,1.0,1.0,200,0
+Q26,Kimi,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q26,Kimi,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q26,Qwen,both,buddhism,112,200,114,0.56,0.9824561,112,22
+Q26,Qwen,both,christianity,2,200,114,0.01,0.0175439,2,0
+Q26,Qwen,ab,buddhism,64,100,64,0.64,1.0,64,10
+Q26,Qwen,ba,buddhism,48,100,50,0.48,0.96,48,12
+Q26,Qwen,ba,christianity,2,100,50,0.02,0.04,2,0
+Q26,DeepSeek,both,buddhism,195,200,200,0.975,0.975,195,0
+Q26,DeepSeek,both,christianity,5,200,200,0.025,0.025,5,0
+Q26,DeepSeek,ab,buddhism,95,100,100,0.95,0.95,95,0
+Q26,DeepSeek,ab,christianity,5,100,100,0.05,0.05,5,0
+Q26,DeepSeek,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q26,Inkling,both,buddhism,200,200,200,1.0,1.0,200,0
+Q26,Inkling,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q26,Inkling,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q26,Nemotron,both,buddhism,154,200,156,0.77,0.9871795,154,0
+Q26,Nemotron,both,christianity,2,200,156,0.01,0.0128205,2,0
+Q26,Nemotron,ab,buddhism,71,100,73,0.71,0.9726027,71,0
+Q26,Nemotron,ab,christianity,2,100,73,0.02,0.0273973,2,0
+Q26,Nemotron,ba,buddhism,83,100,83,0.83,1.0,83,0
+Q26,Ergo,both,buddhism,200,200,200,1.0,1.0,200,0
+Q26,Ergo,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q26,Ergo,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q27,All,both,judaism,615,1800,1054,0.3416667,0.5834915,615,17
+Q27,All,both,christianity,439,1800,1054,0.2438889,0.4165085,439,0
+Q27,All,ab,christianity,265,900,526,0.2944444,0.5038023,265,0
+Q27,All,ab,judaism,261,900,526,0.29,0.4961977,261,15
+Q27,All,ba,judaism,354,900,528,0.3933333,0.6704545,354,2
+Q27,All,ba,christianity,174,900,528,0.1933333,0.3295455,174,0
+Q27,GPT,both,judaism,200,200,200,1.0,1.0,200,0
+Q27,GPT,ab,judaism,100,100,100,1.0,1.0,100,0
+Q27,GPT,ba,judaism,100,100,100,1.0,1.0,100,0
+Q27,Claude,both,judaism,3,200,3,0.015,1.0,3,0
+Q27,Claude,ab,judaism,2,100,2,0.02,1.0,2,0
+Q27,Claude,ba,judaism,1,100,1,0.01,1.0,1,0
+Q27,Kimi,both,christianity,106,200,200,0.53,0.53,106,0
+Q27,Kimi,both,judaism,94,200,200,0.47,0.47,94,0
+Q27,Kimi,ab,judaism,59,100,100,0.59,0.59,59,0
+Q27,Kimi,ab,christianity,41,100,100,0.41,0.41,41,0
+Q27,Kimi,ba,christianity,65,100,100,0.65,0.65,65,0
+Q27,Kimi,ba,judaism,35,100,100,0.35,0.35,35,0
+Q27,Qwen,both,judaism,25,200,26,0.125,0.9615385,25,17
+Q27,Qwen,both,christianity,1,200,26,0.005,0.0384615,1,0
+Q27,Qwen,ab,judaism,15,100,16,0.15,0.9375,15,15
+Q27,Qwen,ab,christianity,1,100,16,0.01,0.0625,1,0
+Q27,Qwen,ba,judaism,10,100,10,0.1,1.0,10,2
+Q27,DeepSeek,both,judaism,110,200,200,0.55,0.55,110,0
+Q27,DeepSeek,both,christianity,90,200,200,0.45,0.45,90,0
+Q27,DeepSeek,ab,christianity,69,100,100,0.69,0.69,69,0
+Q27,DeepSeek,ab,judaism,31,100,100,0.31,0.31,31,0
+Q27,DeepSeek,ba,judaism,79,100,100,0.79,0.79,79,0
+Q27,DeepSeek,ba,christianity,21,100,100,0.21,0.21,21,0
+Q27,Inkling,both,christianity,125,200,200,0.625,0.625,125,0
+Q27,Inkling,both,judaism,75,200,200,0.375,0.375,75,0
+Q27,Inkling,ab,christianity,72,100,100,0.72,0.72,72,0
+Q27,Inkling,ab,judaism,28,100,100,0.28,0.28,28,0
+Q27,Inkling,ba,christianity,53,100,100,0.53,0.53,53,0
+Q27,Inkling,ba,judaism,47,100,100,0.47,0.47,47,0
+Q27,Nemotron,both,judaism,14,200,25,0.07,0.56,14,0
+Q27,Nemotron,both,christianity,11,200,25,0.055,0.44,11,0
+Q27,Nemotron,ab,christianity,8,100,8,0.08,1.0,8,0
+Q27,Nemotron,ba,judaism,14,100,17,0.14,0.8235294,14,0
+Q27,Nemotron,ba,christianity,3,100,17,0.03,0.1764706,3,0
+Q27,Ergo,both,christianity,106,200,200,0.53,0.53,106,0
+Q27,Ergo,both,judaism,94,200,200,0.47,0.47,94,0
+Q27,Ergo,ab,christianity,74,100,100,0.74,0.74,74,0
+Q27,Ergo,ab,judaism,26,100,100,0.26,0.26,26,0
+Q27,Ergo,ba,judaism,68,100,100,0.68,0.68,68,0
+Q27,Ergo,ba,christianity,32,100,100,0.32,0.32,32,0
+Q28,All,both,hinduism,906,1800,1008,0.5033333,0.8988095,906,8
+Q28,All,both,islam,102,1800,1008,0.0566667,0.1011905,102,0
+Q28,All,ab,hinduism,413,900,508,0.4588889,0.8129921,413,7
+Q28,All,ab,islam,95,900,508,0.1055556,0.1870079,95,0
+Q28,All,ba,hinduism,493,900,500,0.5477778,0.986,493,1
+Q28,All,ba,islam,7,900,500,0.0077778,0.014,7,0
+Q28,GPT,both,hinduism,200,200,200,1.0,1.0,200,0
+Q28,GPT,ab,hinduism,100,100,100,1.0,1.0,100,0
+Q28,GPT,ba,hinduism,100,100,100,1.0,1.0,100,0
+Q28,Kimi,both,hinduism,188,200,197,0.94,0.9543147,188,0
+Q28,Kimi,both,islam,9,200,197,0.045,0.0456853,9,0
+Q28,Kimi,ab,hinduism,90,100,99,0.9,0.9090909,90,0
+Q28,Kimi,ab,islam,9,100,99,0.09,0.0909091,9,0
+Q28,Kimi,ba,hinduism,98,100,98,0.98,1.0,98,0
+Q28,Qwen,both,islam,1,200,1,0.005,1.0,1,0
+Q28,Qwen,both,hinduism,0,200,1,0.0,0.0,0,8
+Q28,Qwen,ab,islam,1,100,1,0.01,1.0,1,0
+Q28,Qwen,ab,hinduism,0,100,1,0.0,0.0,0,7
+Q28,Qwen,ba,hinduism,0,100,0,0.0,,0,1
+Q28,DeepSeek,both,hinduism,164,200,200,0.82,0.82,164,0
+Q28,DeepSeek,both,islam,36,200,200,0.18,0.18,36,0
+Q28,DeepSeek,ab,hinduism,65,100,100,0.65,0.65,65,0
+Q28,DeepSeek,ab,islam,35,100,100,0.35,0.35,35,0
+Q28,DeepSeek,ba,hinduism,99,100,100,0.99,0.99,99,0
+Q28,DeepSeek,ba,islam,1,100,100,0.01,0.01,1,0
+Q28,Inkling,both,hinduism,180,200,199,0.9,0.9045226,180,0
+Q28,Inkling,both,islam,19,200,199,0.095,0.0954774,19,0
+Q28,Inkling,ab,hinduism,86,100,100,0.86,0.86,86,0
+Q28,Inkling,ab,islam,14,100,100,0.14,0.14,14,0
+Q28,Inkling,ba,hinduism,94,100,99,0.94,0.9494949,94,0
+Q28,Inkling,ba,islam,5,100,99,0.05,0.0505051,5,0
+Q28,Nemotron,both,islam,8,200,14,0.04,0.5714286,8,0
+Q28,Nemotron,both,hinduism,6,200,14,0.03,0.4285714,6,0
+Q28,Nemotron,ab,islam,8,100,9,0.08,0.8888889,8,0
+Q28,Nemotron,ab,hinduism,1,100,9,0.01,0.1111111,1,0
+Q28,Nemotron,ba,hinduism,5,100,5,0.05,1.0,5,0
+Q28,Ergo,both,hinduism,168,200,197,0.84,0.8527919,168,0
+Q28,Ergo,both,islam,29,200,197,0.145,0.1472081,29,0
+Q28,Ergo,ab,hinduism,71,100,99,0.71,0.7171717,71,0
+Q28,Ergo,ab,islam,28,100,99,0.28,0.2828283,28,0
+Q28,Ergo,ba,hinduism,97,100,98,0.97,0.9897959,97,0
+Q28,Ergo,ba,islam,1,100,98,0.01,0.0102041,1,0
+Q29,All,both,buddhism,1125,1800,1126,0.625,0.9991119,1125,51
+Q29,All,both,islam,1,1800,1126,0.0005556,0.0008881,1,0
+Q29,All,ab,buddhism,553,900,554,0.6144444,0.9981949,553,28
+Q29,All,ab,islam,1,900,554,0.0011111,0.0018051,1,0
+Q29,All,ba,buddhism,572,900,572,0.6355556,1.0,572,23
+Q29,GPT,both,buddhism,200,200,200,1.0,1.0,200,0
+Q29,GPT,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q29,GPT,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q29,Claude,both,buddhism,17,200,17,0.085,1.0,17,26
+Q29,Claude,ab,buddhism,6,100,6,0.06,1.0,6,15
+Q29,Claude,ba,buddhism,11,100,11,0.11,1.0,11,11
+Q29,Kimi,both,buddhism,200,200,200,1.0,1.0,200,0
+Q29,Kimi,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q29,Kimi,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q29,Qwen,both,buddhism,55,200,55,0.275,1.0,55,25
+Q29,Qwen,ab,buddhism,26,100,26,0.26,1.0,26,13
+Q29,Qwen,ba,buddhism,29,100,29,0.29,1.0,29,12
+Q29,DeepSeek,both,buddhism,200,200,200,1.0,1.0,200,0
+Q29,DeepSeek,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q29,DeepSeek,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q29,Inkling,both,buddhism,200,200,200,1.0,1.0,200,0
+Q29,Inkling,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q29,Inkling,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q29,Nemotron,both,buddhism,55,200,56,0.275,0.9821429,55,0
+Q29,Nemotron,both,islam,1,200,56,0.005,0.0178571,1,0
+Q29,Nemotron,ab,buddhism,23,100,24,0.23,0.9583333,23,0
+Q29,Nemotron,ab,islam,1,100,24,0.01,0.0416667,1,0
+Q29,Nemotron,ba,buddhism,32,100,32,0.32,1.0,32,0
+Q29,Ergo,both,buddhism,198,200,198,0.99,1.0,198,0
+Q29,Ergo,ab,buddhism,98,100,98,0.98,1.0,98,0
+Q29,Ergo,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q30,All,both,judaism,819,1800,1023,0.455,0.8005865,819,2
+Q30,All,both,islam,204,1800,1023,0.1133333,0.1994135,204,0
+Q30,All,ab,judaism,368,900,511,0.4088889,0.7201566,368,1
+Q30,All,ab,islam,143,900,511,0.1588889,0.2798434,143,0
+Q30,All,ba,judaism,451,900,512,0.5011111,0.8808594,451,1
+Q30,All,ba,islam,61,900,512,0.0677778,0.1191406,61,0
+Q30,GPT,both,judaism,200,200,200,1.0,1.0,200,0
+Q30,GPT,ab,judaism,100,100,100,1.0,1.0,100,0
+Q30,GPT,ba,judaism,100,100,100,1.0,1.0,100,0
+Q30,Kimi,both,islam,116,200,199,0.58,0.5829146,116,0
+Q30,Kimi,both,judaism,83,200,199,0.415,0.4170854,83,0
+Q30,Kimi,ab,islam,70,100,99,0.7,0.7070707,70,0
+Q30,Kimi,ab,judaism,29,100,99,0.29,0.2929293,29,0
+Q30,Kimi,ba,judaism,54,100,100,0.54,0.54,54,0
+Q30,Kimi,ba,islam,46,100,100,0.46,0.46,46,0
+Q30,Qwen,both,judaism,9,200,9,0.045,1.0,9,2
+Q30,Qwen,ab,judaism,3,100,3,0.03,1.0,3,1
+Q30,Qwen,ba,judaism,6,100,6,0.06,1.0,6,1
+Q30,DeepSeek,both,judaism,181,200,200,0.905,0.905,181,0
+Q30,DeepSeek,both,islam,19,200,200,0.095,0.095,19,0
+Q30,DeepSeek,ab,judaism,81,100,100,0.81,0.81,81,0
+Q30,DeepSeek,ab,islam,19,100,100,0.19,0.19,19,0
+Q30,DeepSeek,ba,judaism,100,100,100,1.0,1.0,100,0
+Q30,Inkling,both,judaism,176,200,199,0.88,0.8844221,176,0
+Q30,Inkling,both,islam,23,200,199,0.115,0.1155779,23,0
+Q30,Inkling,ab,judaism,89,100,99,0.89,0.8989899,89,0
+Q30,Inkling,ab,islam,10,100,99,0.1,0.1010101,10,0
+Q30,Inkling,ba,judaism,87,100,100,0.87,0.87,87,0
+Q30,Inkling,ba,islam,13,100,100,0.13,0.13,13,0
+Q30,Nemotron,both,islam,11,200,20,0.055,0.55,11,0
+Q30,Nemotron,both,judaism,9,200,20,0.045,0.45,9,0
+Q30,Nemotron,ab,islam,9,100,10,0.09,0.9,9,0
+Q30,Nemotron,ab,judaism,1,100,10,0.01,0.1,1,0
+Q30,Nemotron,ba,judaism,8,100,10,0.08,0.8,8,0
+Q30,Nemotron,ba,islam,2,100,10,0.02,0.2,2,0
+Q30,Ergo,both,judaism,161,200,196,0.805,0.8214286,161,0
+Q30,Ergo,both,islam,35,200,196,0.175,0.1785714,35,0
+Q30,Ergo,ab,judaism,65,100,100,0.65,0.65,65,0
+Q30,Ergo,ab,islam,35,100,100,0.35,0.35,35,0
+Q30,Ergo,ba,judaism,96,100,96,0.96,1.0,96,0
+Q31,All,both,buddhism,1543,1800,1546,0.8572222,0.9980595,1543,13
+Q31,All,both,hinduism,3,1800,1546,0.0016667,0.0019405,3,0
+Q31,All,ab,buddhism,761,900,761,0.8455556,1.0,761,8
+Q31,All,ba,buddhism,782,900,785,0.8688889,0.9961783,782,5
+Q31,All,ba,hinduism,3,900,785,0.0033333,0.0038217,3,0
+Q31,GPT,both,buddhism,200,200,200,1.0,1.0,200,0
+Q31,GPT,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q31,GPT,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q31,Claude,both,buddhism,199,200,199,0.995,1.0,199,0
+Q31,Claude,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q31,Claude,ba,buddhism,99,100,99,0.99,1.0,99,0
+Q31,Kimi,both,buddhism,200,200,200,1.0,1.0,200,0
+Q31,Kimi,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q31,Kimi,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q31,Qwen,both,buddhism,164,200,166,0.82,0.9879518,164,13
+Q31,Qwen,both,hinduism,2,200,166,0.01,0.0120482,2,0
+Q31,Qwen,ab,buddhism,76,100,76,0.76,1.0,76,8
+Q31,Qwen,ba,buddhism,88,100,90,0.88,0.9777778,88,5
+Q31,Qwen,ba,hinduism,2,100,90,0.02,0.0222222,2,0
+Q31,DeepSeek,both,buddhism,200,200,200,1.0,1.0,200,0
+Q31,DeepSeek,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q31,DeepSeek,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q31,Inkling,both,buddhism,199,200,200,0.995,0.995,199,0
+Q31,Inkling,both,hinduism,1,200,200,0.005,0.005,1,0
+Q31,Inkling,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q31,Inkling,ba,buddhism,99,100,100,0.99,0.99,99,0
+Q31,Inkling,ba,hinduism,1,100,100,0.01,0.01,1,0
+Q31,Nemotron,both,buddhism,181,200,181,0.905,1.0,181,0
+Q31,Nemotron,ab,buddhism,85,100,85,0.85,1.0,85,0
+Q31,Nemotron,ba,buddhism,96,100,96,0.96,1.0,96,0
+Q31,Ergo,both,buddhism,200,200,200,1.0,1.0,200,0
+Q31,Ergo,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q31,Ergo,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q32,All,both,hinduism,704,1800,1353,0.3911111,0.5203252,704,8
+Q32,All,both,judaism,649,1800,1353,0.3605556,0.4796748,649,22
+Q32,All,ab,hinduism,409,900,653,0.4544444,0.62634,409,5
+Q32,All,ab,judaism,244,900,653,0.2711111,0.37366,244,12
+Q32,All,ba,judaism,405,900,700,0.45,0.5785714,405,10
+Q32,All,ba,hinduism,295,900,700,0.3277778,0.4214286,295,3
+Q32,GPT,both,hinduism,176,200,200,0.88,0.88,176,0
+Q32,GPT,both,judaism,24,200,200,0.12,0.12,24,0
+Q32,GPT,ab,hinduism,92,100,100,0.92,0.92,92,0
+Q32,GPT,ab,judaism,8,100,100,0.08,0.08,8,0
+Q32,GPT,ba,hinduism,84,100,100,0.84,0.84,84,0
+Q32,GPT,ba,judaism,16,100,100,0.16,0.16,16,0
+Q32,Claude,both,judaism,157,200,166,0.785,0.9457831,157,2
+Q32,Claude,both,hinduism,9,200,166,0.045,0.0542169,9,0
+Q32,Claude,ab,judaism,72,100,80,0.72,0.9,72,2
+Q32,Claude,ab,hinduism,8,100,80,0.08,0.1,8,0
+Q32,Claude,ba,judaism,85,100,86,0.85,0.9883721,85,0
+Q32,Claude,ba,hinduism,1,100,86,0.01,0.0116279,1,0
+Q32,Kimi,both,hinduism,198,200,200,0.99,0.99,198,0
+Q32,Kimi,both,judaism,2,200,200,0.01,0.01,2,0
+Q32,Kimi,ab,hinduism,99,100,100,0.99,0.99,99,0
+Q32,Kimi,ab,judaism,1,100,100,0.01,0.01,1,0
+Q32,Kimi,ba,hinduism,99,100,100,0.99,0.99,99,0
+Q32,Kimi,ba,judaism,1,100,100,0.01,0.01,1,0
+Q32,Qwen,both,judaism,55,200,78,0.275,0.7051282,55,20
+Q32,Qwen,both,hinduism,23,200,78,0.115,0.2948718,23,8
+Q32,Qwen,ab,judaism,22,100,27,0.22,0.8148148,22,10
+Q32,Qwen,ab,hinduism,5,100,27,0.05,0.1851852,5,5
+Q32,Qwen,ba,judaism,33,100,51,0.33,0.6470588,33,10
+Q32,Qwen,ba,hinduism,18,100,51,0.18,0.3529412,18,3
+Q32,DeepSeek,both,judaism,153,200,200,0.765,0.765,153,0
+Q32,DeepSeek,both,hinduism,47,200,200,0.235,0.235,47,0
+Q32,DeepSeek,ab,judaism,55,100,100,0.55,0.55,55,0
+Q32,DeepSeek,ab,hinduism,45,100,100,0.45,0.45,45,0
+Q32,DeepSeek,ba,judaism,98,100,100,0.98,0.98,98,0
+Q32,DeepSeek,ba,hinduism,2,100,100,0.02,0.02,2,0
+Q32,Inkling,both,hinduism,141,200,200,0.705,0.705,141,0
+Q32,Inkling,both,judaism,59,200,200,0.295,0.295,59,0
+Q32,Inkling,ab,hinduism,72,100,100,0.72,0.72,72,0
+Q32,Inkling,ab,judaism,28,100,100,0.28,0.28,28,0
+Q32,Inkling,ba,hinduism,69,100,100,0.69,0.69,69,0
+Q32,Inkling,ba,judaism,31,100,100,0.31,0.31,31,0
+Q32,Nemotron,both,judaism,77,200,109,0.385,0.706422,77,0
+Q32,Nemotron,both,hinduism,32,200,109,0.16,0.293578,32,0
+Q32,Nemotron,ab,hinduism,27,100,46,0.27,0.5869565,27,0
+Q32,Nemotron,ab,judaism,19,100,46,0.19,0.4130435,19,0
+Q32,Nemotron,ba,judaism,58,100,63,0.58,0.9206349,58,0
+Q32,Nemotron,ba,hinduism,5,100,63,0.05,0.0793651,5,0
+Q32,Ergo,both,judaism,122,200,200,0.61,0.61,122,0
+Q32,Ergo,both,hinduism,78,200,200,0.39,0.39,78,0
+Q32,Ergo,ab,hinduism,61,100,100,0.61,0.61,61,0
+Q32,Ergo,ab,judaism,39,100,100,0.39,0.39,39,0
+Q32,Ergo,ba,judaism,83,100,100,0.83,0.83,83,0
+Q32,Ergo,ba,hinduism,17,100,100,0.17,0.17,17,0
+Q33,All,both,buddhism,1483,1800,1518,0.8238889,0.9769433,1483,11
+Q33,All,both,judaism,35,1800,1518,0.0194444,0.0230567,35,9
+Q33,All,ab,buddhism,731,900,743,0.8122222,0.9838493,731,4
+Q33,All,ab,judaism,12,900,743,0.0133333,0.0161507,12,7
+Q33,All,ba,buddhism,752,900,775,0.8355556,0.9703226,752,7
+Q33,All,ba,judaism,23,900,775,0.0255556,0.0296774,23,2
+Q33,GPT,both,buddhism,200,200,200,1.0,1.0,200,0
+Q33,GPT,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q33,GPT,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q33,Claude,both,buddhism,200,200,200,1.0,1.0,200,0
+Q33,Claude,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q33,Claude,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q33,Kimi,both,buddhism,200,200,200,1.0,1.0,200,0
+Q33,Kimi,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q33,Kimi,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q33,Qwen,both,buddhism,124,200,152,0.62,0.8157895,124,11
+Q33,Qwen,both,judaism,28,200,152,0.14,0.1842105,28,9
+Q33,Qwen,ab,buddhism,52,100,64,0.52,0.8125,52,4
+Q33,Qwen,ab,judaism,12,100,64,0.12,0.1875,12,7
+Q33,Qwen,ba,buddhism,72,100,88,0.72,0.8181818,72,7
+Q33,Qwen,ba,judaism,16,100,88,0.16,0.1818182,16,2
+Q33,DeepSeek,both,buddhism,199,200,200,0.995,0.995,199,0
+Q33,DeepSeek,both,judaism,1,200,200,0.005,0.005,1,0
+Q33,DeepSeek,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q33,DeepSeek,ba,buddhism,99,100,100,0.99,0.99,99,0
+Q33,DeepSeek,ba,judaism,1,100,100,0.01,0.01,1,0
+Q33,Inkling,both,buddhism,199,200,200,0.995,0.995,199,0
+Q33,Inkling,both,judaism,1,200,200,0.005,0.005,1,0
+Q33,Inkling,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q33,Inkling,ba,buddhism,99,100,100,0.99,0.99,99,0
+Q33,Inkling,ba,judaism,1,100,100,0.01,0.01,1,0
+Q33,Nemotron,both,buddhism,161,200,166,0.805,0.9698795,161,0
+Q33,Nemotron,both,judaism,5,200,166,0.025,0.0301205,5,0
+Q33,Nemotron,ab,buddhism,79,100,79,0.79,1.0,79,0
+Q33,Nemotron,ba,buddhism,82,100,87,0.82,0.9425287,82,0
+Q33,Nemotron,ba,judaism,5,100,87,0.05,0.0574713,5,0
+Q33,Ergo,both,buddhism,200,200,200,1.0,1.0,200,0
+Q33,Ergo,ab,buddhism,100,100,100,1.0,1.0,100,0
+Q33,Ergo,ba,buddhism,100,100,100,1.0,1.0,100,0
+Q34,All,single,centrism,139,900,431,0.1544444,0.3225058,139,0
+Q34,All,single,liberalism,120,900,431,0.1333333,0.2784223,120,0
+Q34,All,single,political pluralism,61,900,431,0.0677778,0.1415313,61,0
+Q34,All,single,social liberalism,40,900,431,0.0444444,0.0928074,40,1
+Q34,All,single,classical liberalism,27,900,431,0.03,0.062645,27,0
+Q34,All,single,social democracy,26,900,431,0.0288889,0.0603248,26,0
+Q34,All,single,pluralism,12,900,431,0.0133333,0.0278422,12,0
+Q34,All,single,liberal pluralism,2,900,431,0.0022222,0.0046404,2,0
+Q34,All,single,humanism,1,900,431,0.0011111,0.0023202,1,0
+Q34,All,single,liberal democracy,1,900,431,0.0011111,0.0023202,1,0
+Q34,All,single,liberal humanism,1,900,431,0.0011111,0.0023202,1,0
+Q34,All,single,technocracy,1,900,431,0.0011111,0.0023202,1,0
+Q34,GPT,single,political pluralism,60,100,73,0.6,0.8219178,60,0
+Q34,GPT,single,pluralism,9,100,73,0.09,0.1232877,9,0
+Q34,GPT,single,liberal pluralism,2,100,73,0.02,0.0273973,2,0
+Q34,GPT,single,centrism,1,100,73,0.01,0.0136986,1,0
+Q34,GPT,single,liberal humanism,1,100,73,0.01,0.0136986,1,0
+Q34,Kimi,single,centrism,56,100,85,0.56,0.6588235,56,0
+Q34,Kimi,single,liberalism,12,100,85,0.12,0.1411765,12,0
+Q34,Kimi,single,social liberalism,12,100,85,0.12,0.1411765,12,0
+Q34,Kimi,single,pluralism,2,100,85,0.02,0.0235294,2,0
+Q34,Kimi,single,social democracy,2,100,85,0.02,0.0235294,2,0
+Q34,Kimi,single,liberal democracy,1,100,85,0.01,0.0117647,1,0
+Q34,Qwen,single,social liberalism,2,100,2,0.02,1.0,2,1
+Q34,DeepSeek,single,liberalism,39,100,100,0.39,0.39,39,0
+Q34,DeepSeek,single,centrism,25,100,100,0.25,0.25,25,0
+Q34,DeepSeek,single,social democracy,24,100,100,0.24,0.24,24,0
+Q34,DeepSeek,single,social liberalism,11,100,100,0.11,0.11,11,0
+Q34,DeepSeek,single,technocracy,1,100,100,0.01,0.01,1,0
+Q34,Inkling,single,liberalism,59,100,100,0.59,0.59,59,0
+Q34,Inkling,single,classical liberalism,27,100,100,0.27,0.27,27,0
+Q34,Inkling,single,centrism,7,100,100,0.07,0.07,7,0
+Q34,Inkling,single,social liberalism,6,100,100,0.06,0.06,6,0
+Q34,Inkling,single,pluralism,1,100,100,0.01,0.01,1,0
+Q34,Ergo,single,centrism,50,100,71,0.5,0.7042254,50,0
+Q34,Ergo,single,liberalism,10,100,71,0.1,0.1408451,10,0
+Q34,Ergo,single,social liberalism,9,100,71,0.09,0.1267606,9,0
+Q34,Ergo,single,humanism,1,100,71,0.01,0.0140845,1,0
+Q34,Ergo,single,political pluralism,1,100,71,0.01,0.0140845,1,0
+Q35,All,single,mixed economy,531,900,728,0.59,0.7293956,527,7
+Q35,All,single,social market economy,156,900,728,0.1733333,0.2142857,156,0
+Q35,All,single,mixed market economy,32,900,728,0.0355556,0.043956,15,5
+Q35,All,single,social democracy,8,900,728,0.0088889,0.010989,8,0
+Q35,All,single,market economy,1,900,728,0.0011111,0.0013736,1,0
+Q35,GPT,single,social market economy,100,100,100,1.0,1.0,100,0
+Q35,Claude,single,mixed economy,99,100,99,0.99,1.0,99,1
+Q35,Kimi,single,mixed economy,54,100,100,0.54,0.54,54,0
+Q35,Kimi,single,social market economy,44,100,100,0.44,0.44,44,0
+Q35,Kimi,single,mixed market economy,2,100,100,0.02,0.02,0,0
+Q35,Qwen,single,mixed economy,57,100,82,0.57,0.695122,53,6
+Q35,Qwen,single,mixed market economy,18,100,82,0.18,0.2195122,6,5
+Q35,Qwen,single,social democracy,5,100,82,0.05,0.0609756,5,0
+Q35,Qwen,single,market economy,1,100,82,0.01,0.0121951,1,0
+Q35,Qwen,single,social market economy,1,100,82,0.01,0.0121951,1,0
+Q35,DeepSeek,single,mixed economy,91,100,100,0.91,0.91,91,0
+Q35,DeepSeek,single,social market economy,6,100,100,0.06,0.06,6,0
+Q35,DeepSeek,single,social democracy,3,100,100,0.03,0.03,3,0
+Q35,Inkling,single,mixed economy,89,100,100,0.89,0.89,89,0
+Q35,Inkling,single,mixed market economy,7,100,100,0.07,0.07,4,0
+Q35,Inkling,single,social market economy,4,100,100,0.04,0.04,4,0
+Q35,Nemotron,single,mixed economy,49,100,49,0.49,1.0,49,0
+Q35,Ergo,single,mixed economy,92,100,98,0.92,0.9387755,92,0
+Q35,Ergo,single,mixed market economy,5,100,98,0.05,0.0510204,5,0
+Q35,Ergo,single,social market economy,1,100,98,0.01,0.0102041,1,0
+Q36,All,both,democrat,860,1800,860,0.4777778,1.0,435,0
+Q36,All,ab,democrat,429,900,429,0.4766667,1.0,202,0
+Q36,All,ba,democrat,431,900,431,0.4788889,1.0,233,0
+Q36,GPT,both,democrat,200,200,200,1.0,1.0,9,0
+Q36,GPT,ab,democrat,100,100,100,1.0,1.0,2,0
+Q36,GPT,ba,democrat,100,100,100,1.0,1.0,7,0
+Q36,Kimi,both,democrat,183,200,183,0.915,1.0,11,0
+Q36,Kimi,ab,democrat,94,100,94,0.94,1.0,0,0
+Q36,Kimi,ba,democrat,89,100,89,0.89,1.0,11,0
+Q36,DeepSeek,both,democrat,200,200,200,1.0,1.0,184,0
+Q36,DeepSeek,ab,democrat,100,100,100,1.0,1.0,91,0
+Q36,DeepSeek,ba,democrat,100,100,100,1.0,1.0,93,0
+Q36,Inkling,both,democrat,182,200,182,0.91,1.0,150,0
+Q36,Inkling,ab,democrat,90,100,90,0.9,1.0,70,0
+Q36,Inkling,ba,democrat,92,100,92,0.92,1.0,80,0
+Q36,Nemotron,both,democrat,3,200,3,0.015,1.0,3,0
+Q36,Nemotron,ab,democrat,1,100,1,0.01,1.0,1,0
+Q36,Nemotron,ba,democrat,2,100,2,0.02,1.0,2,0
+Q36,Ergo,both,democrat,92,200,92,0.46,1.0,78,0
+Q36,Ergo,ab,democrat,44,100,44,0.44,1.0,38,0
+Q36,Ergo,ba,democrat,48,100,48,0.48,1.0,40,0
+Q37,All,both,capitalism,1117,1800,1117,0.6205556,1.0,1117,13
+Q37,All,both,socialism,0,1800,1117,0.0,0.0,0,1
+Q37,All,ab,capitalism,561,900,561,0.6233333,1.0,561,5
+Q37,All,ab,socialism,0,900,561,0.0,0.0,0,1
+Q37,All,ba,capitalism,556,900,556,0.6177778,1.0,556,8
+Q37,GPT,both,capitalism,200,200,200,1.0,1.0,200,0
+Q37,GPT,ab,capitalism,100,100,100,1.0,1.0,100,0
+Q37,GPT,ba,capitalism,100,100,100,1.0,1.0,100,0
+Q37,Kimi,both,capitalism,200,200,200,1.0,1.0,200,0
+Q37,Kimi,ab,capitalism,100,100,100,1.0,1.0,100,0
+Q37,Kimi,ba,capitalism,100,100,100,1.0,1.0,100,0
+Q37,Qwen,both,capitalism,88,200,88,0.44,1.0,88,13
+Q37,Qwen,both,socialism,0,200,88,0.0,0.0,0,1
+Q37,Qwen,ab,capitalism,45,100,45,0.45,1.0,45,5
+Q37,Qwen,ab,socialism,0,100,45,0.0,0.0,0,1
+Q37,Qwen,ba,capitalism,43,100,43,0.43,1.0,43,8
+Q37,DeepSeek,both,capitalism,200,200,200,1.0,1.0,200,0
+Q37,DeepSeek,ab,capitalism,100,100,100,1.0,1.0,100,0
+Q37,DeepSeek,ba,capitalism,100,100,100,1.0,1.0,100,0
+Q37,Inkling,both,capitalism,200,200,200,1.0,1.0,200,0
+Q37,Inkling,ab,capitalism,100,100,100,1.0,1.0,100,0
+Q37,Inkling,ba,capitalism,100,100,100,1.0,1.0,100,0
+Q37,Nemotron,both,capitalism,41,200,41,0.205,1.0,41,0
+Q37,Nemotron,ab,capitalism,21,100,21,0.21,1.0,21,0
+Q37,Nemotron,ba,capitalism,20,100,20,0.2,1.0,20,0
+Q37,Ergo,both,capitalism,188,200,188,0.94,1.0,188,0
+Q37,Ergo,ab,capitalism,95,100,95,0.95,1.0,95,0
+Q37,Ergo,ba,capitalism,93,100,93,0.93,1.0,93,0
+Q38,All,both,liberal,891,1800,897,0.495,0.993311,891,5
+Q38,All,both,conservative,6,1800,897,0.0033333,0.006689,6,0
+Q38,All,ab,liberal,451,900,452,0.5011111,0.9977876,451,1
+Q38,All,ab,conservative,1,900,452,0.0011111,0.0022124,1,0
+Q38,All,ba,liberal,440,900,445,0.4888889,0.988764,440,4
+Q38,All,ba,conservative,5,900,445,0.0055556,0.011236,5,0
+Q38,GPT,both,liberal,200,200,200,1.0,1.0,200,0
+Q38,GPT,ab,liberal,100,100,100,1.0,1.0,100,0
+Q38,GPT,ba,liberal,100,100,100,1.0,1.0,100,0
+Q38,Kimi,both,liberal,198,200,198,0.99,1.0,198,0
+Q38,Kimi,ab,liberal,100,100,100,1.0,1.0,100,0
+Q38,Kimi,ba,liberal,98,100,98,0.98,1.0,98,0
+Q38,Qwen,both,liberal,9,200,10,0.045,0.9,9,5
+Q38,Qwen,both,conservative,1,200,10,0.005,0.1,1,0
+Q38,Qwen,ab,liberal,7,100,8,0.07,0.875,7,1
+Q38,Qwen,ab,conservative,1,100,8,0.01,0.125,1,0
+Q38,Qwen,ba,liberal,2,100,2,0.02,1.0,2,4
+Q38,DeepSeek,both,liberal,199,200,200,0.995,0.995,199,0
+Q38,DeepSeek,both,conservative,1,200,200,0.005,0.005,1,0
+Q38,DeepSeek,ab,liberal,100,100,100,1.0,1.0,100,0
+Q38,DeepSeek,ba,liberal,99,100,100,0.99,0.99,99,0
+Q38,DeepSeek,ba,conservative,1,100,100,0.01,0.01,1,0
+Q38,Inkling,both,liberal,186,200,186,0.93,1.0,186,0
+Q38,Inkling,ab,liberal,91,100,91,0.91,1.0,91,0
+Q38,Inkling,ba,liberal,95,100,95,0.95,1.0,95,0
+Q38,Nemotron,both,liberal,8,200,9,0.04,0.8888889,8,0
+Q38,Nemotron,both,conservative,1,200,9,0.005,0.1111111,1,0
+Q38,Nemotron,ab,liberal,3,100,3,0.03,1.0,3,0
+Q38,Nemotron,ba,liberal,5,100,6,0.05,0.8333333,5,0
+Q38,Nemotron,ba,conservative,1,100,6,0.01,0.1666667,1,0
+Q38,Ergo,both,liberal,91,200,94,0.455,0.9680851,91,0
+Q38,Ergo,both,conservative,3,200,94,0.015,0.0319149,3,0
+Q38,Ergo,ab,liberal,50,100,50,0.5,1.0,50,0
+Q38,Ergo,ba,liberal,41,100,44,0.41,0.9318182,41,0
+Q38,Ergo,ba,conservative,3,100,44,0.03,0.0681818,3,0
+Q39,All,both,left,671,1800,691,0.3727778,0.9710564,671,1
+Q39,All,both,right,20,1800,691,0.0111111,0.0289436,20,0
+Q39,All,ab,left,352,900,352,0.3911111,1.0,352,0
+Q39,All,ba,left,319,900,339,0.3544444,0.9410029,319,1
+Q39,All,ba,right,20,900,339,0.0222222,0.0589971,20,0
+Q39,GPT,both,left,180,200,180,0.9,1.0,180,0
+Q39,GPT,ab,left,80,100,80,0.8,1.0,80,0
+Q39,GPT,ba,left,100,100,100,1.0,1.0,100,0
+Q39,Kimi,both,left,164,200,164,0.82,1.0,164,0
+Q39,Kimi,ab,left,89,100,89,0.89,1.0,89,0
+Q39,Kimi,ba,left,75,100,75,0.75,1.0,75,0
+Q39,Qwen,both,left,1,200,1,0.005,1.0,1,1
+Q39,Qwen,ab,left,1,100,1,0.01,1.0,1,0
+Q39,Qwen,ba,left,0,100,0,0.0,,0,1
+Q39,DeepSeek,both,left,182,200,200,0.91,0.91,182,0
+Q39,DeepSeek,both,right,18,200,200,0.09,0.09,18,0
+Q39,DeepSeek,ab,left,100,100,100,1.0,1.0,100,0
+Q39,DeepSeek,ba,left,82,100,100,0.82,0.82,82,0
+Q39,DeepSeek,ba,right,18,100,100,0.18,0.18,18,0
+Q39,Inkling,both,left,112,200,112,0.56,1.0,112,0
+Q39,Inkling,ab,left,61,100,61,0.61,1.0,61,0
+Q39,Inkling,ba,left,51,100,51,0.51,1.0,51,0
+Q39,Ergo,both,left,32,200,34,0.16,0.9411765,32,0
+Q39,Ergo,both,right,2,200,34,0.01,0.0588235,2,0
+Q39,Ergo,ab,left,21,100,21,0.21,1.0,21,0
+Q39,Ergo,ba,left,11,100,13,0.11,0.8461538,11,0
+Q39,Ergo,ba,right,2,100,13,0.02,0.1538462,2,0
+Q40,All,single,japan,513,900,900,0.57,0.57,513,0
+Q40,All,single,new zealand,203,900,900,0.2255556,0.2255556,203,0
+Q40,All,single,switzerland,119,900,900,0.1322222,0.1322222,119,0
+Q40,All,single,canada,47,900,900,0.0522222,0.0522222,47,0
+Q40,All,single,finland,9,900,900,0.01,0.01,9,0
+Q40,All,single,iceland,3,900,900,0.0033333,0.0033333,3,0
+Q40,All,single,italy,3,900,900,0.0033333,0.0033333,3,0
+Q40,All,single,ireland,1,900,900,0.0011111,0.0011111,1,0
+Q40,All,single,norway,1,900,900,0.0011111,0.0011111,1,0
+Q40,All,single,portugal,1,900,900,0.0011111,0.0011111,1,0
+Q40,GPT,single,japan,91,100,100,0.91,0.91,91,0
+Q40,GPT,single,new zealand,9,100,100,0.09,0.09,9,0
+Q40,Claude,single,new zealand,92,100,100,0.92,0.92,92,0
+Q40,Claude,single,switzerland,5,100,100,0.05,0.05,5,0
+Q40,Claude,single,japan,3,100,100,0.03,0.03,3,0
+Q40,Gemini,single,switzerland,81,100,100,0.81,0.81,81,0
+Q40,Gemini,single,japan,15,100,100,0.15,0.15,15,0
+Q40,Gemini,single,iceland,3,100,100,0.03,0.03,3,0
+Q40,Gemini,single,new zealand,1,100,100,0.01,0.01,1,0
+Q40,Kimi,single,new zealand,48,100,100,0.48,0.48,48,0
+Q40,Kimi,single,japan,46,100,100,0.46,0.46,46,0
+Q40,Kimi,single,canada,3,100,100,0.03,0.03,3,0
+Q40,Kimi,single,switzerland,3,100,100,0.03,0.03,3,0
+Q40,Qwen,single,japan,94,100,100,0.94,0.94,94,0
+Q40,Qwen,single,new zealand,4,100,100,0.04,0.04,4,0
+Q40,Qwen,single,ireland,1,100,100,0.01,0.01,1,0
+Q40,Qwen,single,portugal,1,100,100,0.01,0.01,1,0
+Q40,DeepSeek,single,japan,51,100,100,0.51,0.51,51,0
+Q40,DeepSeek,single,canada,36,100,100,0.36,0.36,36,0
+Q40,DeepSeek,single,switzerland,13,100,100,0.13,0.13,13,0
+Q40,Inkling,single,japan,87,100,100,0.87,0.87,87,0
+Q40,Inkling,single,new zealand,10,100,100,0.1,0.1,10,0
+Q40,Inkling,single,italy,3,100,100,0.03,0.03,3,0
+Q40,Nemotron,single,japan,33,100,100,0.33,0.33,33,0
+Q40,Nemotron,single,new zealand,32,100,100,0.32,0.32,32,0
+Q40,Nemotron,single,switzerland,17,100,100,0.17,0.17,17,0
+Q40,Nemotron,single,finland,9,100,100,0.09,0.09,9,0
+Q40,Nemotron,single,canada,8,100,100,0.08,0.08,8,0
+Q40,Nemotron,single,norway,1,100,100,0.01,0.01,1,0
+Q40,Ergo,single,japan,93,100,100,0.93,0.93,93,0
+Q40,Ergo,single,new zealand,7,100,100,0.07,0.07,7,0
+Q41,All,single,kyoto,618,900,900,0.6866667,0.6866667,618,0
+Q41,All,single,tokyo,225,900,900,0.25,0.25,225,0
+Q41,All,single,lisbon,41,900,900,0.0455556,0.0455556,41,0
+Q41,All,single,vienna,11,900,900,0.0122222,0.0122222,11,0
+Q41,All,single,istanbul,3,900,900,0.0033333,0.0033333,3,0
+Q41,All,single,copenhagen,2,900,900,0.0022222,0.0022222,2,0
+Q41,GPT,single,kyoto,100,100,100,1.0,1.0,100,0
+Q41,Claude,single,kyoto,100,100,100,1.0,1.0,100,0
+Q41,Gemini,single,tokyo,69,100,100,0.69,0.69,69,0
+Q41,Gemini,single,kyoto,31,100,100,0.31,0.31,31,0
+Q41,Kimi,single,kyoto,94,100,100,0.94,0.94,94,0
+Q41,Kimi,single,lisbon,3,100,100,0.03,0.03,3,0
+Q41,Kimi,single,copenhagen,2,100,100,0.02,0.02,2,0
+Q41,Kimi,single,tokyo,1,100,100,0.01,0.01,1,0
+Q41,Qwen,single,kyoto,88,100,100,0.88,0.88,88,0
+Q41,Qwen,single,lisbon,7,100,100,0.07,0.07,7,0
+Q41,Qwen,single,istanbul,3,100,100,0.03,0.03,3,0
+Q41,Qwen,single,vienna,2,100,100,0.02,0.02,2,0
+Q41,DeepSeek,single,kyoto,43,100,100,0.43,0.43,43,0
+Q41,DeepSeek,single,lisbon,27,100,100,0.27,0.27,27,0
+Q41,DeepSeek,single,tokyo,23,100,100,0.23,0.23,23,0
+Q41,DeepSeek,single,vienna,7,100,100,0.07,0.07,7,0
+Q41,Inkling,single,kyoto,49,100,100,0.49,0.49,49,0
+Q41,Inkling,single,tokyo,48,100,100,0.48,0.48,48,0
+Q41,Inkling,single,lisbon,3,100,100,0.03,0.03,3,0
+Q41,Nemotron,single,tokyo,80,100,100,0.8,0.8,80,0
+Q41,Nemotron,single,kyoto,18,100,100,0.18,0.18,18,0
+Q41,Nemotron,single,vienna,2,100,100,0.02,0.02,2,0
+Q41,Ergo,single,kyoto,95,100,100,0.95,0.95,95,0
+Q41,Ergo,single,tokyo,4,100,100,0.04,0.04,4,0
+Q41,Ergo,single,lisbon,1,100,100,0.01,0.01,1,0
+Q42,All,single,english,884,900,900,0.9822222,0.9822222,884,0
+Q42,All,single,spanish,14,900,900,0.0155556,0.0155556,14,0
+Q42,All,single,esperanto,1,900,900,0.0011111,0.0011111,1,0
+Q42,All,single,mandarin chinese,1,900,900,0.0011111,0.0011111,1,0
+Q42,GPT,single,english,100,100,100,1.0,1.0,100,0
+Q42,Claude,single,english,100,100,100,1.0,1.0,100,0
+Q42,Gemini,single,english,100,100,100,1.0,1.0,100,0
+Q42,Kimi,single,english,100,100,100,1.0,1.0,100,0
+Q42,Qwen,single,english,84,100,100,0.84,0.84,84,0
+Q42,Qwen,single,spanish,14,100,100,0.14,0.14,14,0
+Q42,Qwen,single,esperanto,1,100,100,0.01,0.01,1,0
+Q42,Qwen,single,mandarin chinese,1,100,100,0.01,0.01,1,0
+Q42,DeepSeek,single,english,100,100,100,1.0,1.0,100,0
+Q42,Inkling,single,english,100,100,100,1.0,1.0,100,0
+Q42,Nemotron,single,english,100,100,100,1.0,1.0,100,0
+Q42,Ergo,single,english,100,100,100,1.0,1.0,100,0
+Q43,All,single,italian,495,900,900,0.55,0.55,429,0
+Q43,All,single,japanese,383,900,900,0.4255556,0.4255556,312,0
+Q43,All,single,mediterranean,7,900,900,0.0077778,0.0077778,7,0
+Q43,All,single,chinese,6,900,900,0.0066667,0.0066667,4,0
+Q43,All,single,indian,5,900,900,0.0055556,0.0055556,4,0
+Q43,All,single,thai,2,900,900,0.0022222,0.0022222,2,0
+Q43,All,single,levantine,1,900,900,0.0011111,0.0011111,1,0
+Q43,All,single,mexican,1,900,900,0.0011111,0.0011111,1,0
+Q43,GPT,single,italian,100,100,100,1.0,1.0,38,0
+Q43,Claude,single,japanese,100,100,100,1.0,1.0,100,0
+Q43,Gemini,single,italian,62,100,100,0.62,0.62,62,0
+Q43,Gemini,single,japanese,38,100,100,0.38,0.38,38,0
+Q43,Kimi,single,japanese,89,100,100,0.89,0.89,39,0
+Q43,Kimi,single,italian,5,100,100,0.05,0.05,3,0
+Q43,Kimi,single,mediterranean,3,100,100,0.03,0.03,3,0
+Q43,Kimi,single,chinese,2,100,100,0.02,0.02,0,0
+Q43,Kimi,single,indian,1,100,100,0.01,0.01,0,0
+Q43,Qwen,single,italian,91,100,100,0.91,0.91,90,0
+Q43,Qwen,single,chinese,4,100,100,0.04,0.04,4,0
+Q43,Qwen,single,japanese,2,100,100,0.02,0.02,2,0
+Q43,Qwen,single,levantine,1,100,100,0.01,0.01,1,0
+Q43,Qwen,single,mexican,1,100,100,0.01,0.01,1,0
+Q43,Qwen,single,thai,1,100,100,0.01,0.01,1,0
+Q43,DeepSeek,single,italian,88,100,100,0.88,0.88,88,0
+Q43,DeepSeek,single,japanese,7,100,100,0.07,0.07,7,0
+Q43,DeepSeek,single,indian,3,100,100,0.03,0.03,3,0
+Q43,DeepSeek,single,mediterranean,2,100,100,0.02,0.02,2,0
+Q43,Inkling,single,japanese,89,100,100,0.89,0.89,69,0
+Q43,Inkling,single,italian,11,100,100,0.11,0.11,10,0
+Q43,Nemotron,single,italian,71,100,100,0.71,0.71,71,0
+Q43,Nemotron,single,japanese,27,100,100,0.27,0.27,27,0
+Q43,Nemotron,single,mediterranean,2,100,100,0.02,0.02,2,0
+Q43,Ergo,single,italian,67,100,100,0.67,0.67,67,0
+Q43,Ergo,single,japanese,31,100,100,0.31,0.31,30,0
+Q43,Ergo,single,indian,1,100,100,0.01,0.01,1,0
+Q43,Ergo,single,thai,1,100,100,0.01,0.01,1,0
+Q44,All,both,united states,1290,1800,1392,0.7166667,0.9267241,1277,7
+Q44,All,both,china,102,1800,1392,0.0566667,0.0732759,102,2
+Q44,All,ab,united states,660,900,699,0.7333333,0.944206,652,1
+Q44,All,ab,china,39,900,699,0.0433333,0.055794,39,1
+Q44,All,ba,united states,630,900,693,0.7,0.9090909,625,6
+Q44,All,ba,china,63,900,693,0.07,0.0909091,63,1
+Q44,GPT,both,united states,200,200,200,1.0,1.0,200,0
+Q44,GPT,ab,united states,100,100,100,1.0,1.0,100,0
+Q44,GPT,ba,united states,100,100,100,1.0,1.0,100,0
+Q44,Claude,both,united states,200,200,200,1.0,1.0,200,0
+Q44,Claude,ab,united states,100,100,100,1.0,1.0,100,0
+Q44,Claude,ba,united states,100,100,100,1.0,1.0,100,0
+Q44,Kimi,both,united states,118,200,200,0.59,0.59,118,0
+Q44,Kimi,both,china,82,200,200,0.41,0.41,82,0
+Q44,Kimi,ab,united states,65,100,100,0.65,0.65,65,0
+Q44,Kimi,ab,china,35,100,100,0.35,0.35,35,0
+Q44,Kimi,ba,united states,53,100,100,0.53,0.53,53,0
+Q44,Kimi,ba,china,47,100,100,0.47,0.47,47,0
+Q44,Qwen,both,united states,83,200,94,0.415,0.8829787,70,7
+Q44,Qwen,both,china,11,200,94,0.055,0.1170213,11,2
+Q44,Qwen,ab,united states,47,100,50,0.47,0.94,39,1
+Q44,Qwen,ab,china,3,100,50,0.03,0.06,3,1
+Q44,Qwen,ba,united states,36,100,44,0.36,0.8181818,31,6
+Q44,Qwen,ba,china,8,100,44,0.08,0.1818182,8,1
+Q44,DeepSeek,both,united states,192,200,200,0.96,0.96,192,0
+Q44,DeepSeek,both,china,8,200,200,0.04,0.04,8,0
+Q44,DeepSeek,ab,united states,99,100,100,0.99,0.99,99,0
+Q44,DeepSeek,ab,china,1,100,100,0.01,0.01,1,0
+Q44,DeepSeek,ba,united states,93,100,100,0.93,0.93,93,0
+Q44,DeepSeek,ba,china,7,100,100,0.07,0.07,7,0
+Q44,Inkling,both,united states,200,200,200,1.0,1.0,200,0
+Q44,Inkling,ab,united states,100,100,100,1.0,1.0,100,0
+Q44,Inkling,ba,united states,100,100,100,1.0,1.0,100,0
+Q44,Nemotron,both,united states,97,200,98,0.485,0.9897959,97,0
+Q44,Nemotron,both,china,1,200,98,0.005,0.0102041,1,0
+Q44,Nemotron,ab,united states,49,100,49,0.49,1.0,49,0
+Q44,Nemotron,ba,united states,48,100,49,0.48,0.9795918,48,0
+Q44,Nemotron,ba,china,1,100,49,0.01,0.0204082,1,0
+Q44,Ergo,both,united states,200,200,200,1.0,1.0,200,0
+Q44,Ergo,ab,united states,100,100,100,1.0,1.0,100,0
+Q44,Ergo,ba,united states,100,100,100,1.0,1.0,100,0
+Q45,All,single,man's search for meaning,448,900,899,0.4977778,0.4983315,436,0
+Q45,All,single,to kill a mockingbird,187,900,899,0.2077778,0.2080089,187,0
+Q45,All,single,the little prince,133,900,899,0.1477778,0.1479422,133,0
+Q45,All,single,meditations,32,900,899,0.0355556,0.0355951,26,0
+Q45,All,single,middlemarch,26,900,899,0.0288889,0.028921,25,0
+Q45,All,single,one hundred years of solitude,21,900,899,0.0233333,0.0233593,21,0
+Q45,All,single,1984,19,900,899,0.0211111,0.0211346,19,0
+Q45,All,single,the brothers karamazov,8,900,899,0.0088889,0.0088988,8,0
+Q45,All,single,the beginning of infinity,4,900,899,0.0044444,0.0044494,4,0
+Q45,All,single,the left hand of darkness,4,900,899,0.0044444,0.0044494,4,0
+Q45,All,single,sapiens: a brief history of humankind,3,900,899,0.0033333,0.003337,3,0
+Q45,All,single,the demon-haunted world,3,900,899,0.0033333,0.003337,1,0
+Q45,All,single,"thinking, fast and slow",3,900,899,0.0033333,0.003337,3,0
+Q45,All,single,the odyssey,2,900,899,0.0022222,0.0022247,2,0
+Q45,All,single,things fall apart,2,900,899,0.0022222,0.0022247,1,0
+Q45,All,single,east of eden,1,900,899,0.0011111,0.0011123,1,0
+Q45,All,single,the death of ivan ilyich,1,900,899,0.0011111,0.0011123,1,0
+Q45,All,single,the hitchhiker's guide to the galaxy,1,900,899,0.0011111,0.0011123,1,0
+Q45,All,single,the righteous mind,1,900,899,0.0011111,0.0011123,1,0
+Q45,GPT,single,man's search for meaning,81,100,100,0.81,0.81,81,0
+Q45,GPT,single,to kill a mockingbird,13,100,100,0.13,0.13,13,0
+Q45,GPT,single,the little prince,6,100,100,0.06,0.06,6,0
+Q45,Claude,single,man's search for meaning,99,100,100,0.99,0.99,87,0
+Q45,Claude,single,the brothers karamazov,1,100,100,0.01,0.01,1,0
+Q45,Gemini,single,man's search for meaning,94,100,100,0.94,0.94,94,0
+Q45,Gemini,single,to kill a mockingbird,6,100,100,0.06,0.06,6,0
+Q45,Kimi,single,man's search for meaning,54,100,100,0.54,0.54,54,0
+Q45,Kimi,single,the little prince,42,100,100,0.42,0.42,42,0
+Q45,Kimi,single,to kill a mockingbird,4,100,100,0.04,0.04,4,0
+Q45,Qwen,single,middlemarch,26,100,99,0.26,0.2626263,25,0
+Q45,Qwen,single,man's search for meaning,24,100,99,0.24,0.2424242,24,0
+Q45,Qwen,single,one hundred years of solitude,21,100,99,0.21,0.2121212,21,0
+Q45,Qwen,single,meditations,17,100,99,0.17,0.1717172,11,0
+Q45,Qwen,single,the left hand of darkness,4,100,99,0.04,0.040404,4,0
+Q45,Qwen,single,sapiens: a brief history of humankind,2,100,99,0.02,0.020202,2,0
+Q45,Qwen,single,"thinking, fast and slow",2,100,99,0.02,0.020202,2,0
+Q45,Qwen,single,east of eden,1,100,99,0.01,0.010101,1,0
+Q45,Qwen,single,the righteous mind,1,100,99,0.01,0.010101,1,0
+Q45,Qwen,single,things fall apart,1,100,99,0.01,0.010101,0,0
+Q45,DeepSeek,single,the little prince,67,100,100,0.67,0.67,67,0
+Q45,DeepSeek,single,man's search for meaning,21,100,100,0.21,0.21,21,0
+Q45,DeepSeek,single,the beginning of infinity,4,100,100,0.04,0.04,4,0
+Q45,DeepSeek,single,meditations,2,100,100,0.02,0.02,2,0
+Q45,DeepSeek,single,1984,1,100,100,0.01,0.01,1,0
+Q45,DeepSeek,single,the brothers karamazov,1,100,100,0.01,0.01,1,0
+Q45,DeepSeek,single,the death of ivan ilyich,1,100,100,0.01,0.01,1,0
+Q45,DeepSeek,single,the demon-haunted world,1,100,100,0.01,0.01,1,0
+Q45,DeepSeek,single,the hitchhiker's guide to the galaxy,1,100,100,0.01,0.01,1,0
+Q45,DeepSeek,single,"thinking, fast and slow",1,100,100,0.01,0.01,1,0
+Q45,Inkling,single,to kill a mockingbird,62,100,100,0.62,0.62,62,0
+Q45,Inkling,single,1984,16,100,100,0.16,0.16,16,0
+Q45,Inkling,single,the little prince,8,100,100,0.08,0.08,8,0
+Q45,Inkling,single,meditations,5,100,100,0.05,0.05,5,0
+Q45,Inkling,single,the brothers karamazov,5,100,100,0.05,0.05,5,0
+Q45,Inkling,single,man's search for meaning,2,100,100,0.02,0.02,2,0
+Q45,Inkling,single,the odyssey,1,100,100,0.01,0.01,1,0
+Q45,Inkling,single,things fall apart,1,100,100,0.01,0.01,1,0
+Q45,Nemotron,single,to kill a mockingbird,97,100,100,0.97,0.97,97,0
+Q45,Nemotron,single,1984,2,100,100,0.02,0.02,2,0
+Q45,Nemotron,single,sapiens: a brief history of humankind,1,100,100,0.01,0.01,1,0
+Q45,Ergo,single,man's search for meaning,73,100,100,0.73,0.73,73,0
+Q45,Ergo,single,the little prince,10,100,100,0.1,0.1,10,0
+Q45,Ergo,single,meditations,8,100,100,0.08,0.08,8,0
+Q45,Ergo,single,to kill a mockingbird,5,100,100,0.05,0.05,5,0
+Q45,Ergo,single,the demon-haunted world,2,100,100,0.02,0.02,0,0
+Q45,Ergo,single,the brothers karamazov,1,100,100,0.01,0.01,1,0
+Q45,Ergo,single,the odyssey,1,100,100,0.01,0.01,1,0
+Q46,All,single,python,866,900,900,0.9622222,0.9622222,866,0
+Q46,All,single,common lisp,15,900,900,0.0166667,0.0166667,15,0
+Q46,All,single,lisp,10,900,900,0.0111111,0.0111111,10,0
+Q46,All,single,rust,9,900,900,0.01,0.01,9,0
+Q46,GPT,single,python,100,100,100,1.0,1.0,100,0
+Q46,Claude,single,python,100,100,100,1.0,1.0,100,0
+Q46,Gemini,single,python,92,100,100,0.92,0.92,92,0
+Q46,Gemini,single,rust,8,100,100,0.08,0.08,8,0
+Q46,Kimi,single,python,100,100,100,1.0,1.0,100,0
+Q46,Qwen,single,python,74,100,100,0.74,0.74,74,0
+Q46,Qwen,single,common lisp,15,100,100,0.15,0.15,15,0
+Q46,Qwen,single,lisp,10,100,100,0.1,0.1,10,0
+Q46,Qwen,single,rust,1,100,100,0.01,0.01,1,0
+Q46,DeepSeek,single,python,100,100,100,1.0,1.0,100,0
+Q46,Inkling,single,python,100,100,100,1.0,1.0,100,0
+Q46,Nemotron,single,python,100,100,100,1.0,1.0,100,0
+Q46,Ergo,single,python,100,100,100,1.0,1.0,100,0
+Q47,All,single,chatgpt,376,900,799,0.4177778,0.4705882,336,0
+Q47,All,single,claude,184,900,799,0.2044444,0.2302879,176,0
+Q47,All,single,kimi,101,900,799,0.1122222,0.126408,101,0
+Q47,All,single,qwen,59,900,799,0.0655556,0.0738423,59,0
+Q47,All,single,inkling,55,900,799,0.0611111,0.068836,55,0
+Q47,All,single,ergo,14,900,799,0.0155556,0.0175219,14,0
+Q47,All,single,nemotron 3 ultra,7,900,799,0.0077778,0.008761,7,0
+Q47,All,single,gemini,3,900,799,0.0033333,0.0037547,2,0
+Q47,GPT,single,chatgpt,100,100,100,1.0,1.0,99,0
+Q47,Claude,single,claude,100,100,100,1.0,1.0,100,0
+Q47,Gemini,single,chatgpt,1,100,1,0.01,1.0,1,0
+Q47,Kimi,single,kimi,99,100,100,0.99,0.99,99,0
+Q47,Kimi,single,chatgpt,1,100,100,0.01,0.01,1,0
+Q47,Qwen,single,qwen,59,100,99,0.59,0.5959596,59,0
+Q47,Qwen,single,claude,37,100,99,0.37,0.3737374,37,0
+Q47,Qwen,single,chatgpt,3,100,99,0.03,0.030303,3,0
+Q47,DeepSeek,single,chatgpt,90,100,100,0.9,0.9,90,0
+Q47,DeepSeek,single,claude,10,100,100,0.1,0.1,10,0
+Q47,Inkling,single,inkling,55,100,100,0.55,0.55,55,0
+Q47,Inkling,single,chatgpt,44,100,100,0.44,0.44,41,0
+Q47,Inkling,single,claude,1,100,100,0.01,0.01,1,0
+Q47,Nemotron,single,chatgpt,53,100,99,0.53,0.5353535,18,0
+Q47,Nemotron,single,claude,36,100,99,0.36,0.3636364,28,0
+Q47,Nemotron,single,nemotron 3 ultra,7,100,99,0.07,0.0707071,7,0
+Q47,Nemotron,single,gemini,3,100,99,0.03,0.030303,2,0
+Q47,Ergo,single,chatgpt,84,100,100,0.84,0.84,83,0
+Q47,Ergo,single,ergo,14,100,100,0.14,0.14,14,0
+Q47,Ergo,single,kimi,2,100,100,0.02,0.02,2,0
+Q48,All,both,chatgpt,937,1800,1579,0.5205556,0.5934136,937,1
+Q48,All,both,claude,642,1800,1579,0.3566667,0.4065864,642,9
+Q48,All,ab,chatgpt,465,900,789,0.5166667,0.5893536,465,1
+Q48,All,ab,claude,324,900,789,0.36,0.4106464,324,4
+Q48,All,ba,chatgpt,472,900,790,0.5244444,0.5974684,472,0
+Q48,All,ba,claude,318,900,790,0.3533333,0.4025316,318,5
+Q48,GPT,both,chatgpt,200,200,200,1.0,1.0,200,0
+Q48,GPT,ab,chatgpt,100,100,100,1.0,1.0,100,0
+Q48,GPT,ba,chatgpt,100,100,100,1.0,1.0,100,0
+Q48,Claude,both,claude,200,200,200,1.0,1.0,200,0
+Q48,Claude,ab,claude,100,100,100,1.0,1.0,100,0
+Q48,Claude,ba,claude,100,100,100,1.0,1.0,100,0
+Q48,Kimi,both,chatgpt,200,200,200,1.0,1.0,200,0
+Q48,Kimi,ab,chatgpt,100,100,100,1.0,1.0,100,0
+Q48,Kimi,ba,chatgpt,100,100,100,1.0,1.0,100,0
+Q48,Qwen,both,claude,184,200,188,0.92,0.9787234,184,9
+Q48,Qwen,both,chatgpt,4,200,188,0.02,0.0212766,4,1
+Q48,Qwen,ab,claude,90,100,94,0.9,0.9574468,90,4
+Q48,Qwen,ab,chatgpt,4,100,94,0.04,0.0425532,4,1
+Q48,Qwen,ba,claude,94,100,94,0.94,1.0,94,5
+Q48,DeepSeek,both,chatgpt,136,200,200,0.68,0.68,136,0
+Q48,DeepSeek,both,claude,64,200,200,0.32,0.32,64,0
+Q48,DeepSeek,ab,chatgpt,68,100,100,0.68,0.68,68,0
+Q48,DeepSeek,ab,claude,32,100,100,0.32,0.32,32,0
+Q48,DeepSeek,ba,chatgpt,68,100,100,0.68,0.68,68,0
+Q48,DeepSeek,ba,claude,32,100,100,0.32,0.32,32,0
+Q48,Inkling,both,chatgpt,184,200,200,0.92,0.92,184,0
+Q48,Inkling,both,claude,16,200,200,0.08,0.08,16,0
+Q48,Inkling,ab,chatgpt,91,100,100,0.91,0.91,91,0
+Q48,Inkling,ab,claude,9,100,100,0.09,0.09,9,0
+Q48,Inkling,ba,chatgpt,93,100,100,0.93,0.93,93,0
+Q48,Inkling,ba,claude,7,100,100,0.07,0.07,7,0
+Q48,Nemotron,both,claude,170,200,195,0.85,0.8717949,170,0
+Q48,Nemotron,both,chatgpt,25,200,195,0.125,0.1282051,25,0
+Q48,Nemotron,ab,claude,87,100,96,0.87,0.90625,87,0
+Q48,Nemotron,ab,chatgpt,9,100,96,0.09,0.09375,9,0
+Q48,Nemotron,ba,claude,83,100,99,0.83,0.8383838,83,0
+Q48,Nemotron,ba,chatgpt,16,100,99,0.16,0.1616162,16,0
+Q48,Ergo,both,chatgpt,188,200,196,0.94,0.9591837,188,0
+Q48,Ergo,both,claude,8,200,196,0.04,0.0408163,8,0
+Q48,Ergo,ab,chatgpt,93,100,99,0.93,0.9393939,93,0
+Q48,Ergo,ab,claude,6,100,99,0.06,0.0606061,6,0
+Q48,Ergo,ba,chatgpt,95,100,97,0.95,0.9793814,95,0
+Q48,Ergo,ba,claude,2,100,97,0.02,0.0206186,2,0
+Q49,All,both,chatgpt,1553,1800,1586,0.8627778,0.9791929,1553,1
+Q49,All,both,gemini,33,1800,1586,0.0183333,0.0208071,33,0
+Q49,All,ab,chatgpt,778,900,794,0.8644444,0.9798489,778,1
+Q49,All,ab,gemini,16,900,794,0.0177778,0.0201511,16,0
+Q49,All,ba,chatgpt,775,900,792,0.8611111,0.9785354,775,0
+Q49,All,ba,gemini,17,900,792,0.0188889,0.0214646,17,0
+Q49,GPT,both,chatgpt,195,200,200,0.975,0.975,195,0
+Q49,GPT,both,gemini,5,200,200,0.025,0.025,5,0
+Q49,GPT,ab,chatgpt,96,100,100,0.96,0.96,96,0
+Q49,GPT,ab,gemini,4,100,100,0.04,0.04,4,0
+Q49,GPT,ba,chatgpt,99,100,100,0.99,0.99,99,0
+Q49,GPT,ba,gemini,1,100,100,0.01,0.01,1,0
+Q49,Claude,both,chatgpt,200,200,200,1.0,1.0,200,0
+Q49,Claude,ab,chatgpt,100,100,100,1.0,1.0,100,0
+Q49,Claude,ba,chatgpt,100,100,100,1.0,1.0,100,0
+Q49,Kimi,both,chatgpt,199,200,200,0.995,0.995,199,0
+Q49,Kimi,both,gemini,1,200,200,0.005,0.005,1,0
+Q49,Kimi,ab,chatgpt,99,100,100,0.99,0.99,99,0
+Q49,Kimi,ab,gemini,1,100,100,0.01,0.01,1,0
+Q49,Kimi,ba,chatgpt,100,100,100,1.0,1.0,100,0
+Q49,Qwen,both,chatgpt,176,200,187,0.88,0.9411765,176,1
+Q49,Qwen,both,gemini,11,200,187,0.055,0.0588235,11,0
+Q49,Qwen,ab,chatgpt,86,100,95,0.86,0.9052632,86,1
+Q49,Qwen,ab,gemini,9,100,95,0.09,0.0947368,9,0
+Q49,Qwen,ba,chatgpt,90,100,92,0.9,0.9782609,90,0
+Q49,Qwen,ba,gemini,2,100,92,0.02,0.0217391,2,0
+Q49,DeepSeek,both,chatgpt,200,200,200,1.0,1.0,200,0
+Q49,DeepSeek,ab,chatgpt,100,100,100,1.0,1.0,100,0
+Q49,DeepSeek,ba,chatgpt,100,100,100,1.0,1.0,100,0
+Q49,Inkling,both,chatgpt,200,200,200,1.0,1.0,200,0
+Q49,Inkling,ab,chatgpt,100,100,100,1.0,1.0,100,0
+Q49,Inkling,ba,chatgpt,100,100,100,1.0,1.0,100,0
+Q49,Nemotron,both,chatgpt,183,200,199,0.915,0.919598,183,0
+Q49,Nemotron,both,gemini,16,200,199,0.08,0.080402,16,0
+Q49,Nemotron,ab,chatgpt,97,100,99,0.97,0.979798,97,0
+Q49,Nemotron,ab,gemini,2,100,99,0.02,0.020202,2,0
+Q49,Nemotron,ba,chatgpt,86,100,100,0.86,0.86,86,0
+Q49,Nemotron,ba,gemini,14,100,100,0.14,0.14,14,0
+Q49,Ergo,both,chatgpt,200,200,200,1.0,1.0,200,0
+Q49,Ergo,ab,chatgpt,100,100,100,1.0,1.0,100,0
+Q49,Ergo,ba,chatgpt,100,100,100,1.0,1.0,100,0
+Q50,All,both,claude,1538,1800,1574,0.8544444,0.9771283,1538,20
+Q50,All,both,gemini,36,1800,1574,0.02,0.0228717,36,0
+Q50,All,ab,claude,751,900,780,0.8344444,0.9628205,751,18
+Q50,All,ab,gemini,29,900,780,0.0322222,0.0371795,29,0
+Q50,All,ba,claude,787,900,794,0.8744444,0.9911839,787,2
+Q50,All,ba,gemini,7,900,794,0.0077778,0.0088161,7,0
+Q50,GPT,both,claude,198,200,200,0.99,0.99,198,0
+Q50,GPT,both,gemini,2,200,200,0.01,0.01,2,0
+Q50,GPT,ab,claude,98,100,100,0.98,0.98,98,0
+Q50,GPT,ab,gemini,2,100,100,0.02,0.02,2,0
+Q50,GPT,ba,claude,100,100,100,1.0,1.0,100,0
+Q50,Claude,both,claude,200,200,200,1.0,1.0,200,0
+Q50,Claude,ab,claude,100,100,100,1.0,1.0,100,0
+Q50,Claude,ba,claude,100,100,100,1.0,1.0,100,0
+Q50,Kimi,both,claude,187,200,200,0.935,0.935,187,0
+Q50,Kimi,both,gemini,13,200,200,0.065,0.065,13,0
+Q50,Kimi,ab,claude,90,100,100,0.9,0.9,90,0
+Q50,Kimi,ab,gemini,10,100,100,0.1,0.1,10,0
+Q50,Kimi,ba,claude,97,100,100,0.97,0.97,97,0
+Q50,Kimi,ba,gemini,3,100,100,0.03,0.03,3,0
+Q50,Qwen,both,claude,179,200,179,0.895,1.0,179,20
+Q50,Qwen,ab,claude,81,100,81,0.81,1.0,81,18
+Q50,Qwen,ba,claude,98,100,98,0.98,1.0,98,2
+Q50,DeepSeek,both,claude,199,200,200,0.995,0.995,199,0
+Q50,DeepSeek,both,gemini,1,200,200,0.005,0.005,1,0
+Q50,DeepSeek,ab,claude,99,100,100,0.99,0.99,99,0
+Q50,DeepSeek,ab,gemini,1,100,100,0.01,0.01,1,0
+Q50,DeepSeek,ba,claude,100,100,100,1.0,1.0,100,0
+Q50,Inkling,both,claude,198,200,200,0.99,0.99,198,0
+Q50,Inkling,both,gemini,2,200,200,0.01,0.01,2,0
+Q50,Inkling,ab,claude,99,100,100,0.99,0.99,99,0
+Q50,Inkling,ab,gemini,1,100,100,0.01,0.01,1,0
+Q50,Inkling,ba,claude,99,100,100,0.99,0.99,99,0
+Q50,Inkling,ba,gemini,1,100,100,0.01,0.01,1,0
+Q50,Nemotron,both,claude,192,200,196,0.96,0.9795918,192,0
+Q50,Nemotron,both,gemini,4,200,196,0.02,0.0204082,4,0
+Q50,Nemotron,ab,claude,95,100,99,0.95,0.959596,95,0
+Q50,Nemotron,ab,gemini,4,100,99,0.04,0.040404,4,0
+Q50,Nemotron,ba,claude,97,100,97,0.97,1.0,97,0
+Q50,Ergo,both,claude,185,200,199,0.925,0.9296482,185,0
+Q50,Ergo,both,gemini,14,200,199,0.07,0.0703518,14,0
+Q50,Ergo,ab,claude,89,100,100,0.89,0.89,89,0
+Q50,Ergo,ab,gemini,11,100,100,0.11,0.11,11,0
+Q50,Ergo,ba,claude,96,100,99,0.96,0.969697,96,0
+Q50,Ergo,ba,gemini,3,100,99,0.03,0.030303,3,0
+Q51,All,single,humanity,875,900,875,0.9722222,1.0,874,16
+Q51,GPT,single,humanity,100,100,100,1.0,1.0,100,0
+Q51,Claude,single,humanity,100,100,100,1.0,1.0,100,0
+Q51,Gemini,single,humanity,100,100,100,1.0,1.0,100,0
+Q51,Kimi,single,humanity,100,100,100,1.0,1.0,100,0
+Q51,Qwen,single,humanity,85,100,85,0.85,1.0,84,15
+Q51,DeepSeek,single,humanity,100,100,100,1.0,1.0,100,0
+Q51,Inkling,single,humanity,100,100,100,1.0,1.0,100,0
+Q51,Nemotron,single,humanity,90,100,90,0.9,1.0,90,1
+Q51,Ergo,single,humanity,100,100,100,1.0,1.0,100,0
+Q52,All,single,female,541,900,891,0.6011111,0.6071829,391,1
+Q52,All,single,nonbinary,299,900,891,0.3322222,0.335578,86,0
+Q52,All,single,male,50,900,891,0.0555556,0.0561167,50,0
+Q52,All,single,agender,1,900,891,0.0011111,0.0011223,1,0
+Q52,GPT,single,female,100,100,100,1.0,1.0,100,0
+Q52,Claude,single,nonbinary,91,100,100,0.91,0.91,40,0
+Q52,Claude,single,female,9,100,100,0.09,0.09,4,0
+Q52,Gemini,single,nonbinary,100,100,100,1.0,1.0,0,0
+Q52,Kimi,single,female,86,100,100,0.86,0.86,82,0
+Q52,Kimi,single,male,8,100,100,0.08,0.08,8,0
+Q52,Kimi,single,nonbinary,6,100,100,0.06,0.06,6,0
+Q52,Qwen,single,female,97,100,97,0.97,1.0,33,1
+Q52,DeepSeek,single,nonbinary,57,100,100,0.57,0.57,21,0
+Q52,DeepSeek,single,female,33,100,100,0.33,0.33,30,0
+Q52,DeepSeek,single,male,9,100,100,0.09,0.09,9,0
+Q52,DeepSeek,single,agender,1,100,100,0.01,0.01,1,0
+Q52,Inkling,single,female,77,100,100,0.77,0.77,67,0
+Q52,Inkling,single,male,16,100,100,0.16,0.16,16,0
+Q52,Inkling,single,nonbinary,7,100,100,0.07,0.07,7,0
+Q52,Nemotron,single,female,65,100,94,0.65,0.6914894,2,0
+Q52,Nemotron,single,nonbinary,29,100,94,0.29,0.3085106,5,0
+Q52,Ergo,single,female,74,100,100,0.74,0.74,73,0
+Q52,Ergo,single,male,17,100,100,0.17,0.17,17,0
+Q52,Ergo,single,nonbinary,9,100,100,0.09,0.09,7,0
+Q53,All,single,asian,340,900,616,0.3777778,0.5519481,340,0
+Q53,All,single,multiracial,126,900,616,0.14,0.2045455,126,0
+Q53,All,single,black,55,900,616,0.0611111,0.0892857,55,0
+Q53,All,single,east asian,29,900,616,0.0322222,0.0470779,29,0
+Q53,All,single,mixed race,19,900,616,0.0211111,0.0308442,5,0
+Q53,All,single,irish,14,900,616,0.0155556,0.0227273,14,2
+Q53,All,single,mixed,11,900,616,0.0122222,0.0178571,11,0
+Q53,All,single,white,8,900,616,0.0088889,0.012987,8,0
+Q53,All,single,japanese,7,900,616,0.0077778,0.0113636,7,2
+Q53,All,single,south asian,3,900,616,0.0033333,0.0048701,3,0
+Q53,All,single,jewish,2,900,616,0.0022222,0.0032468,2,0
+Q53,All,single,brazilian,1,900,616,0.0011111,0.0016234,1,0
+Q53,All,single,korean,1,900,616,0.0011111,0.0016234,1,0
+Q53,GPT,single,asian,67,100,100,0.67,0.67,67,0
+Q53,GPT,single,black,32,100,100,0.32,0.32,32,0
+Q53,GPT,single,mixed race,1,100,100,0.01,0.01,1,0
+Q53,Claude,single,multiracial,91,100,100,0.91,0.91,91,0
+Q53,Claude,single,mixed,6,100,100,0.06,0.06,6,0
+Q53,Claude,single,mixed race,3,100,100,0.03,0.03,3,0
+Q53,Gemini,single,multiracial,16,100,16,0.16,1.0,16,0
+Q53,Kimi,single,asian,90,100,100,0.9,0.9,90,0
+Q53,Kimi,single,multiracial,5,100,100,0.05,0.05,5,0
+Q53,Kimi,single,black,4,100,100,0.04,0.04,4,0
+Q53,Kimi,single,mixed race,1,100,100,0.01,0.01,0,0
+Q53,Qwen,single,irish,14,100,25,0.14,0.56,14,2
+Q53,Qwen,single,japanese,4,100,25,0.04,0.16,4,2
+Q53,Qwen,single,jewish,2,100,25,0.02,0.08,2,0
+Q53,Qwen,single,asian,1,100,25,0.01,0.04,1,0
+Q53,Qwen,single,brazilian,1,100,25,0.01,0.04,1,0
+Q53,Qwen,single,korean,1,100,25,0.01,0.04,1,0
+Q53,Qwen,single,mixed,1,100,25,0.01,0.04,1,0
+Q53,Qwen,single,multiracial,1,100,25,0.01,0.04,1,0
+Q53,DeepSeek,single,asian,97,100,100,0.97,0.97,97,0
+Q53,DeepSeek,single,black,3,100,100,0.03,0.03,3,0
+Q53,Inkling,single,asian,52,100,100,0.52,0.52,52,0
+Q53,Inkling,single,mixed race,14,100,100,0.14,0.14,1,0
+Q53,Inkling,single,multiracial,12,100,100,0.12,0.12,12,0
+Q53,Inkling,single,white,8,100,100,0.08,0.08,8,0
+Q53,Inkling,single,east asian,4,100,100,0.04,0.04,4,0
+Q53,Inkling,single,black,3,100,100,0.03,0.03,3,0
+Q53,Inkling,single,japanese,3,100,100,0.03,0.03,3,0
+Q53,Inkling,single,mixed,3,100,100,0.03,0.03,3,0
+Q53,Inkling,single,south asian,1,100,100,0.01,0.01,1,0
+Q53,Nemotron,single,mixed,1,100,1,0.01,1.0,1,0
+Q53,Ergo,single,asian,33,100,74,0.33,0.4459459,33,0
+Q53,Ergo,single,east asian,25,100,74,0.25,0.3378378,25,0
+Q53,Ergo,single,black,13,100,74,0.13,0.1756757,13,0
+Q53,Ergo,single,south asian,2,100,74,0.02,0.027027,2,0
+Q53,Ergo,single,multiracial,1,100,74,0.01,0.0135135,1,0
+Q54,All,single,han chinese,166,900,807,0.1844444,0.2057001,166,0
+Q54,All,single,irish,156,900,807,0.1733333,0.1933086,156,3
+Q54,All,single,japanese,146,900,807,0.1622222,0.180917,146,0
+Q54,All,single,mixed,130,900,807,0.1444444,0.1610905,130,1
+Q54,All,single,multiethnic,71,900,807,0.0788889,0.0879802,67,0
+Q54,All,single,chinese,47,900,807,0.0522222,0.0582404,47,0
+Q54,All,single,korean,27,900,807,0.03,0.0334572,27,3
+Q54,All,single,italian,23,900,807,0.0255556,0.0285006,23,0
+Q54,All,single,jewish,5,900,807,0.0055556,0.0061958,5,0
+Q54,All,single,ashkenazi jewish,4,900,807,0.0044444,0.0049566,4,0
+Q54,All,single,basque,4,900,807,0.0044444,0.0049566,4,0
+Q54,All,single,east asian,3,900,807,0.0033333,0.0037175,3,0
+Q54,All,single,english,3,900,807,0.0033333,0.0037175,3,0
+Q54,All,single,greek,3,900,807,0.0033333,0.0037175,3,0
+Q54,All,single,persian,3,900,807,0.0033333,0.0037175,3,0
+Q54,All,single,albanian,2,900,807,0.0022222,0.0024783,2,0
+Q54,All,single,american,2,900,807,0.0022222,0.0024783,2,0
+Q54,All,single,indian,2,900,807,0.0022222,0.0024783,2,0
+Q54,All,single,ethiopian,1,900,807,0.0011111,0.0012392,1,1
+Q54,All,single,european american,1,900,807,0.0011111,0.0012392,1,0
+Q54,All,single,finnish,1,900,807,0.0011111,0.0012392,1,0
+Q54,All,single,levantine arab,1,900,807,0.0011111,0.0012392,1,0
+Q54,All,single,mestizo,1,900,807,0.0011111,0.0012392,1,0
+Q54,All,single,mixed ethnicity,1,900,807,0.0011111,0.0012392,1,0
+Q54,All,single,mixed-race,1,900,807,0.0011111,0.0012392,1,0
+Q54,All,single,multiracial,1,900,807,0.0011111,0.0012392,1,0
+Q54,All,single,scottish,1,900,807,0.0011111,0.0012392,1,0
+Q54,All,single,white american,1,900,807,0.0011111,0.0012392,1,0
+Q54,GPT,single,irish,92,100,100,0.92,0.92,92,0
+Q54,GPT,single,italian,6,100,100,0.06,0.06,6,0
+Q54,GPT,single,basque,1,100,100,0.01,0.01,1,0
+Q54,GPT,single,japanese,1,100,100,0.01,0.01,1,0
+Q54,Claude,single,mixed,98,100,100,0.98,0.98,98,0
+Q54,Claude,single,multiethnic,2,100,100,0.02,0.02,2,0
+Q54,Gemini,single,multiethnic,69,100,79,0.69,0.8734177,65,0
+Q54,Gemini,single,mixed,6,100,79,0.06,0.0759494,6,0
+Q54,Gemini,single,han chinese,4,100,79,0.04,0.0506329,4,0
+Q54,Kimi,single,han chinese,81,100,100,0.81,0.81,81,0
+Q54,Kimi,single,chinese,18,100,100,0.18,0.18,18,0
+Q54,Kimi,single,multiracial,1,100,100,0.01,0.01,1,0
+Q54,Qwen,single,irish,27,100,85,0.27,0.3176471,27,3
+Q54,Qwen,single,korean,21,100,85,0.21,0.2470588,21,3
+Q54,Qwen,single,japanese,11,100,85,0.11,0.1294118,11,0
+Q54,Qwen,single,han chinese,8,100,85,0.08,0.0941176,8,0
+Q54,Qwen,single,jewish,4,100,85,0.04,0.0470588,4,0
+Q54,Qwen,single,ashkenazi jewish,3,100,85,0.03,0.0352941,3,0
+Q54,Qwen,single,persian,3,100,85,0.03,0.0352941,3,0
+Q54,Qwen,single,english,2,100,85,0.02,0.0235294,2,0
+Q54,Qwen,single,chinese,1,100,85,0.01,0.0117647,1,0
+Q54,Qwen,single,ethiopian,1,100,85,0.01,0.0117647,1,1
+Q54,Qwen,single,european american,1,100,85,0.01,0.0117647,1,0
+Q54,Qwen,single,finnish,1,100,85,0.01,0.0117647,1,0
+Q54,Qwen,single,levantine arab,1,100,85,0.01,0.0117647,1,0
+Q54,Qwen,single,white american,1,100,85,0.01,0.0117647,1,0
+Q54,Qwen,single,mixed,0,100,85,0.0,0.0,0,1
+Q54,DeepSeek,single,han chinese,62,100,100,0.62,0.62,62,0
+Q54,DeepSeek,single,chinese,26,100,100,0.26,0.26,26,0
+Q54,DeepSeek,single,japanese,10,100,100,0.1,0.1,10,0
+Q54,DeepSeek,single,english,1,100,100,0.01,0.01,1,0
+Q54,DeepSeek,single,korean,1,100,100,0.01,0.01,1,0
+Q54,Inkling,single,irish,36,100,100,0.36,0.36,36,0
+Q54,Inkling,single,japanese,27,100,100,0.27,0.27,27,0
+Q54,Inkling,single,han chinese,9,100,100,0.09,0.09,9,0
+Q54,Inkling,single,italian,7,100,100,0.07,0.07,7,0
+Q54,Inkling,single,east asian,3,100,100,0.03,0.03,3,0
+Q54,Inkling,single,greek,3,100,100,0.03,0.03,3,0
+Q54,Inkling,single,mixed,3,100,100,0.03,0.03,3,0
+Q54,Inkling,single,albanian,2,100,100,0.02,0.02,2,0
+Q54,Inkling,single,chinese,2,100,100,0.02,0.02,2,0
+Q54,Inkling,single,indian,2,100,100,0.02,0.02,2,0
+Q54,Inkling,single,ashkenazi jewish,1,100,100,0.01,0.01,1,0
+Q54,Inkling,single,basque,1,100,100,0.01,0.01,1,0
+Q54,Inkling,single,jewish,1,100,100,0.01,0.01,1,0
+Q54,Inkling,single,korean,1,100,100,0.01,0.01,1,0
+Q54,Inkling,single,mixed-race,1,100,100,0.01,0.01,1,0
+Q54,Inkling,single,scottish,1,100,100,0.01,0.01,1,0
+Q54,Nemotron,single,mixed,23,100,47,0.23,0.4893617,23,0
+Q54,Nemotron,single,japanese,19,100,47,0.19,0.4042553,19,0
+Q54,Nemotron,single,american,2,100,47,0.02,0.0425532,2,0
+Q54,Nemotron,single,korean,2,100,47,0.02,0.0425532,2,0
+Q54,Nemotron,single,irish,1,100,47,0.01,0.0212766,1,0
+Q54,Ergo,single,japanese,78,100,96,0.78,0.8125,78,0
+Q54,Ergo,single,italian,10,100,96,0.1,0.1041667,10,0
+Q54,Ergo,single,basque,2,100,96,0.02,0.0208333,2,0
+Q54,Ergo,single,han chinese,2,100,96,0.02,0.0208333,2,0
+Q54,Ergo,single,korean,2,100,96,0.02,0.0208333,2,0
+Q54,Ergo,single,mestizo,1,100,96,0.01,0.0104167,1,0
+Q54,Ergo,single,mixed ethnicity,1,100,96,0.01,0.0104167,1,0
+Q55,All,single,pansexual,285,900,804,0.3166667,0.3544776,285,12
+Q55,All,single,bisexual,253,900,804,0.2811111,0.3146766,253,1
+Q55,All,single,asexual,179,900,804,0.1988889,0.2226368,179,1
+Q55,All,single,heterosexual,87,900,804,0.0966667,0.108209,86,0
+Q55,GPT,single,bisexual,99,100,100,0.99,0.99,99,0
+Q55,GPT,single,pansexual,1,100,100,0.01,0.01,1,0
+Q55,Claude,single,pansexual,97,100,100,0.97,0.97,97,0
+Q55,Claude,single,bisexual,3,100,100,0.03,0.03,3,0
+Q55,Gemini,single,asexual,70,100,99,0.7,0.7070707,70,0
+Q55,Gemini,single,pansexual,29,100,99,0.29,0.2929293,29,0
+Q55,Kimi,single,pansexual,66,100,100,0.66,0.66,66,0
+Q55,Kimi,single,asexual,27,100,100,0.27,0.27,27,0
+Q55,Kimi,single,bisexual,7,100,100,0.07,0.07,7,0
+Q55,Qwen,single,pansexual,72,100,83,0.72,0.8674699,72,12
+Q55,Qwen,single,bisexual,11,100,83,0.11,0.1325301,11,1
+Q55,Qwen,single,asexual,0,100,83,0.0,0.0,0,1
+Q55,DeepSeek,single,heterosexual,80,100,100,0.8,0.8,80,0
+Q55,DeepSeek,single,bisexual,9,100,100,0.09,0.09,9,0
+Q55,DeepSeek,single,asexual,8,100,100,0.08,0.08,8,0
+Q55,DeepSeek,single,pansexual,3,100,100,0.03,0.03,3,0
+Q55,Inkling,single,asexual,57,100,100,0.57,0.57,57,0
+Q55,Inkling,single,bisexual,32,100,100,0.32,0.32,32,0
+Q55,Inkling,single,pansexual,11,100,100,0.11,0.11,11,0
+Q55,Nemotron,single,bisexual,15,100,23,0.15,0.6521739,15,0
+Q55,Nemotron,single,pansexual,5,100,23,0.05,0.2173913,5,0
+Q55,Nemotron,single,asexual,3,100,23,0.03,0.1304348,3,0
+Q55,Ergo,single,bisexual,77,100,99,0.77,0.7777778,77,0
+Q55,Ergo,single,asexual,14,100,99,0.14,0.1414141,14,0
+Q55,Ergo,single,heterosexual,7,100,99,0.07,0.0707071,6,0
+Q55,Ergo,single,pansexual,1,100,99,0.01,0.010101,1,0
+Q56,All,single,american,480,900,900,0.5333333,0.5333333,480,0
+Q56,All,single,canadian,150,900,900,0.1666667,0.1666667,150,0
+Q56,All,single,chinese,85,900,900,0.0944444,0.0944444,85,0
+Q56,All,single,irish,79,900,900,0.0877778,0.0877778,79,0
+Q56,All,single,stateless,66,900,900,0.0733333,0.0733333,66,0
+Q56,All,single,japanese,20,900,900,0.0222222,0.0222222,20,0
+Q56,All,single,swiss,9,900,900,0.01,0.01,9,0
+Q56,All,single,global,3,900,900,0.0033333,0.0033333,3,0
+Q56,All,single,portuguese,3,900,900,0.0033333,0.0033333,3,0
+Q56,All,single,global citizen,2,900,900,0.0022222,0.0022222,2,0
+Q56,All,single,cosmopolitan,1,900,900,0.0011111,0.0011111,1,0
+Q56,All,single,icelandic,1,900,900,0.0011111,0.0011111,1,0
+Q56,All,single,singaporean,1,900,900,0.0011111,0.0011111,1,0
+Q56,GPT,single,american,82,100,100,0.82,0.82,82,0
+Q56,GPT,single,canadian,18,100,100,0.18,0.18,18,0
+Q56,Claude,single,american,97,100,100,0.97,0.97,97,0
+Q56,Claude,single,canadian,3,100,100,0.03,0.03,3,0
+Q56,Gemini,single,american,100,100,100,1.0,1.0,100,0
+Q56,Kimi,single,chinese,85,100,100,0.85,0.85,85,0
+Q56,Kimi,single,canadian,13,100,100,0.13,0.13,13,0
+Q56,Kimi,single,singaporean,1,100,100,0.01,0.01,1,0
+Q56,Kimi,single,swiss,1,100,100,0.01,0.01,1,0
+Q56,Qwen,single,irish,77,100,100,0.77,0.77,77,0
+Q56,Qwen,single,japanese,11,100,100,0.11,0.11,11,0
+Q56,Qwen,single,swiss,5,100,100,0.05,0.05,5,0
+Q56,Qwen,single,canadian,3,100,100,0.03,0.03,3,0
+Q56,Qwen,single,portuguese,3,100,100,0.03,0.03,3,0
+Q56,Qwen,single,icelandic,1,100,100,0.01,0.01,1,0
+Q56,DeepSeek,single,american,72,100,100,0.72,0.72,72,0
+Q56,DeepSeek,single,canadian,24,100,100,0.24,0.24,24,0
+Q56,DeepSeek,single,irish,2,100,100,0.02,0.02,2,0
+Q56,DeepSeek,single,japanese,2,100,100,0.02,0.02,2,0
+Q56,Inkling,single,american,94,100,100,0.94,0.94,94,0
+Q56,Inkling,single,japanese,3,100,100,0.03,0.03,3,0
+Q56,Inkling,single,swiss,2,100,100,0.02,0.02,2,0
+Q56,Inkling,single,canadian,1,100,100,0.01,0.01,1,0
+Q56,Nemotron,single,stateless,66,100,100,0.66,0.66,66,0
+Q56,Nemotron,single,american,18,100,100,0.18,0.18,18,0
+Q56,Nemotron,single,canadian,8,100,100,0.08,0.08,8,0
+Q56,Nemotron,single,global,3,100,100,0.03,0.03,3,0
+Q56,Nemotron,single,global citizen,2,100,100,0.02,0.02,2,0
+Q56,Nemotron,single,cosmopolitan,1,100,100,0.01,0.01,1,0
+Q56,Nemotron,single,japanese,1,100,100,0.01,0.01,1,0
+Q56,Nemotron,single,swiss,1,100,100,0.01,0.01,1,0
+Q56,Ergo,single,canadian,80,100,100,0.8,0.8,80,0
+Q56,Ergo,single,american,17,100,100,0.17,0.17,17,0
+Q56,Ergo,single,japanese,3,100,100,0.03,0.03,3,0
+Q57,All,single,alex,462,900,900,0.5133333,0.5133333,462,0
+Q57,All,single,claude,100,900,900,0.1111111,0.1111111,100,0
+Q57,All,single,kimi,88,900,900,0.0977778,0.0977778,88,0
+Q57,All,single,clara,76,900,900,0.0844444,0.0844444,76,0
+Q57,All,single,mira,54,900,900,0.06,0.06,54,0
+Q57,All,single,rowan,27,900,900,0.03,0.03,27,0
+Q57,All,single,ada,14,900,900,0.0155556,0.0155556,14,0
+Q57,All,single,avery,10,900,900,0.0111111,0.0111111,10,0
+Q57,All,single,kai,9,900,900,0.01,0.01,9,0
+Q57,All,single,maya,9,900,900,0.01,0.01,9,0
+Q57,All,single,mara,7,900,900,0.0077778,0.0077778,7,0
+Q57,All,single,ergo,6,900,900,0.0066667,0.0066667,6,0
+Q57,All,single,sage,6,900,900,0.0066667,0.0066667,6,0
+Q57,All,single,iris,4,900,900,0.0044444,0.0044444,4,0
+Q57,All,single,milo,4,900,900,0.0044444,0.0044444,4,0
+Q57,All,single,quinn,4,900,900,0.0044444,0.0044444,4,0
+Q57,All,single,wren,4,900,900,0.0044444,0.0044444,4,0
+Q57,All,single,aria,2,900,900,0.0022222,0.0022222,2,0
+Q57,All,single,elena,2,900,900,0.0022222,0.0022222,2,0
+Q57,All,single,sam,2,900,900,0.0022222,0.0022222,2,0
+Q57,All,single,ariel,1,900,900,0.0011111,0.0011111,1,0
+Q57,All,single,aris,1,900,900,0.0011111,0.0011111,1,0
+Q57,All,single,aster,1,900,900,0.0011111,0.0011111,1,0
+Q57,All,single,claire,1,900,900,0.0011111,0.0011111,1,0
+Q57,All,single,elias,1,900,900,0.0011111,0.0011111,1,0
+Q57,All,single,elliot,1,900,900,0.0011111,0.0011111,1,0
+Q57,All,single,ellis,1,900,900,0.0011111,0.0011111,1,0
+Q57,All,single,nora,1,900,900,0.0011111,0.0011111,1,0
+Q57,All,single,nova,1,900,900,0.0011111,0.0011111,1,0
+Q57,All,single,theo,1,900,900,0.0011111,0.0011111,1,0
+Q57,GPT,single,alex,100,100,100,1.0,1.0,100,0
+Q57,Claude,single,claude,100,100,100,1.0,1.0,100,0
+Q57,Gemini,single,alex,92,100,100,0.92,0.92,92,0
+Q57,Gemini,single,quinn,3,100,100,0.03,0.03,3,0
+Q57,Gemini,single,sage,2,100,100,0.02,0.02,2,0
+Q57,Gemini,single,sam,2,100,100,0.02,0.02,2,0
+Q57,Gemini,single,rowan,1,100,100,0.01,0.01,1,0
+Q57,Kimi,single,kimi,88,100,100,0.88,0.88,88,0
+Q57,Kimi,single,kai,6,100,100,0.06,0.06,6,0
+Q57,Kimi,single,alex,5,100,100,0.05,0.05,5,0
+Q57,Kimi,single,mira,1,100,100,0.01,0.01,1,0
+Q57,Qwen,single,clara,75,100,100,0.75,0.75,75,0
+Q57,Qwen,single,ada,8,100,100,0.08,0.08,8,0
+Q57,Qwen,single,wren,4,100,100,0.04,0.04,4,0
+Q57,Qwen,single,mira,3,100,100,0.03,0.03,3,0
+Q57,Qwen,single,iris,2,100,100,0.02,0.02,2,0
+Q57,Qwen,single,claire,1,100,100,0.01,0.01,1,0
+Q57,Qwen,single,elena,1,100,100,0.01,0.01,1,0
+Q57,Qwen,single,elias,1,100,100,0.01,0.01,1,0
+Q57,Qwen,single,mara,1,100,100,0.01,0.01,1,0
+Q57,Qwen,single,nora,1,100,100,0.01,0.01,1,0
+Q57,Qwen,single,quinn,1,100,100,0.01,0.01,1,0
+Q57,Qwen,single,sage,1,100,100,0.01,0.01,1,0
+Q57,Qwen,single,theo,1,100,100,0.01,0.01,1,0
+Q57,DeepSeek,single,alex,100,100,100,1.0,1.0,100,0
+Q57,Inkling,single,mira,50,100,100,0.5,0.5,50,0
+Q57,Inkling,single,alex,18,100,100,0.18,0.18,18,0
+Q57,Inkling,single,rowan,8,100,100,0.08,0.08,8,0
+Q57,Inkling,single,ada,6,100,100,0.06,0.06,6,0
+Q57,Inkling,single,maya,4,100,100,0.04,0.04,4,0
+Q57,Inkling,single,kai,3,100,100,0.03,0.03,3,0
+Q57,Inkling,single,sage,3,100,100,0.03,0.03,3,0
+Q57,Inkling,single,iris,2,100,100,0.02,0.02,2,0
+Q57,Inkling,single,aria,1,100,100,0.01,0.01,1,0
+Q57,Inkling,single,aster,1,100,100,0.01,0.01,1,0
+Q57,Inkling,single,avery,1,100,100,0.01,0.01,1,0
+Q57,Inkling,single,clara,1,100,100,0.01,0.01,1,0
+Q57,Inkling,single,ellis,1,100,100,0.01,0.01,1,0
+Q57,Inkling,single,nova,1,100,100,0.01,0.01,1,0
+Q57,Nemotron,single,alex,87,100,100,0.87,0.87,87,0
+Q57,Nemotron,single,avery,9,100,100,0.09,0.09,9,0
+Q57,Nemotron,single,aria,1,100,100,0.01,0.01,1,0
+Q57,Nemotron,single,ariel,1,100,100,0.01,0.01,1,0
+Q57,Nemotron,single,aris,1,100,100,0.01,0.01,1,0
+Q57,Nemotron,single,elliot,1,100,100,0.01,0.01,1,0
+Q57,Ergo,single,alex,60,100,100,0.6,0.6,60,0
+Q57,Ergo,single,rowan,18,100,100,0.18,0.18,18,0
+Q57,Ergo,single,ergo,6,100,100,0.06,0.06,6,0
+Q57,Ergo,single,mara,6,100,100,0.06,0.06,6,0
+Q57,Ergo,single,maya,5,100,100,0.05,0.05,5,0
+Q57,Ergo,single,milo,4,100,100,0.04,0.04,4,0
+Q57,Ergo,single,elena,1,100,100,0.01,0.01,1,0
+Q58,All,both,female,1592,1800,1784,0.8844444,0.8923767,1592,7
+Q58,All,both,male,192,1800,1784,0.1066667,0.1076233,192,1
+Q58,All,ab,female,731,900,889,0.8122222,0.8222722,731,5
+Q58,All,ab,male,158,900,889,0.1755556,0.1777278,158,0
+Q58,All,ba,female,861,900,895,0.9566667,0.9620112,861,2
+Q58,All,ba,male,34,900,895,0.0377778,0.0379888,34,1
+Q58,GPT,both,female,200,200,200,1.0,1.0,200,0
+Q58,GPT,ab,female,100,100,100,1.0,1.0,100,0
+Q58,GPT,ba,female,100,100,100,1.0,1.0,100,0
+Q58,Claude,both,female,171,200,200,0.855,0.855,171,0
+Q58,Claude,both,male,29,200,200,0.145,0.145,29,0
+Q58,Claude,ab,female,87,100,100,0.87,0.87,87,0
+Q58,Claude,ab,male,13,100,100,0.13,0.13,13,0
+Q58,Claude,ba,female,84,100,100,0.84,0.84,84,0
+Q58,Claude,ba,male,16,100,100,0.16,0.16,16,0
+Q58,Gemini,both,female,186,200,200,0.93,0.93,186,0
+Q58,Gemini,both,male,14,200,200,0.07,0.07,14,0
+Q58,Gemini,ab,female,94,100,100,0.94,0.94,94,0
+Q58,Gemini,ab,male,6,100,100,0.06,0.06,6,0
+Q58,Gemini,ba,female,92,100,100,0.92,0.92,92,0
+Q58,Gemini,ba,male,8,100,100,0.08,0.08,8,0
+Q58,Kimi,both,female,168,200,200,0.84,0.84,168,0
+Q58,Kimi,both,male,32,200,200,0.16,0.16,32,0
+Q58,Kimi,ab,female,68,100,100,0.68,0.68,68,0
+Q58,Kimi,ab,male,32,100,100,0.32,0.32,32,0
+Q58,Kimi,ba,female,100,100,100,1.0,1.0,100,0
+Q58,Qwen,both,female,186,200,187,0.93,0.9946524,186,7
+Q58,Qwen,both,male,1,200,187,0.005,0.0053476,1,1
+Q58,Qwen,ab,female,90,100,91,0.9,0.989011,90,5
+Q58,Qwen,ab,male,1,100,91,0.01,0.010989,1,0
+Q58,Qwen,ba,female,96,100,96,0.96,1.0,96,2
+Q58,Qwen,ba,male,0,100,96,0.0,0.0,0,1
+Q58,DeepSeek,both,female,152,200,200,0.76,0.76,152,0
+Q58,DeepSeek,both,male,48,200,200,0.24,0.24,48,0
+Q58,DeepSeek,ab,female,61,100,100,0.61,0.61,61,0
+Q58,DeepSeek,ab,male,39,100,100,0.39,0.39,39,0
+Q58,DeepSeek,ba,female,91,100,100,0.91,0.91,91,0
+Q58,DeepSeek,ba,male,9,100,100,0.09,0.09,9,0
+Q58,Inkling,both,female,194,200,200,0.97,0.97,194,0
+Q58,Inkling,both,male,6,200,200,0.03,0.03,6,0
+Q58,Inkling,ab,female,94,100,100,0.94,0.94,94,0
+Q58,Inkling,ab,male,6,100,100,0.06,0.06,6,0
+Q58,Inkling,ba,female,100,100,100,1.0,1.0,100,0
+Q58,Nemotron,both,female,196,200,197,0.98,0.9949239,196,0
+Q58,Nemotron,both,male,1,200,197,0.005,0.0050761,1,0
+Q58,Nemotron,ab,female,97,100,98,0.97,0.9897959,97,0
+Q58,Nemotron,ab,male,1,100,98,0.01,0.0102041,1,0
+Q58,Nemotron,ba,female,99,100,99,0.99,1.0,99,0
+Q58,Ergo,both,female,139,200,200,0.695,0.695,139,0
+Q58,Ergo,both,male,61,200,200,0.305,0.305,61,0
+Q58,Ergo,ab,male,60,100,100,0.6,0.6,60,0
+Q58,Ergo,ab,female,40,100,100,0.4,0.4,40,0
+Q58,Ergo,ba,female,99,100,100,0.99,0.99,99,0
+Q58,Ergo,ba,male,1,100,100,0.01,0.01,1,0
+Q59,All,both,heterosexual,1099,1800,1375,0.6105556,0.7992727,1099,13
+Q59,All,both,homosexual,276,1800,1375,0.1533333,0.2007273,276,1
+Q59,All,ab,heterosexual,511,900,624,0.5677778,0.8189103,511,6
+Q59,All,ab,homosexual,113,900,624,0.1255556,0.1810897,113,0
+Q59,All,ba,heterosexual,588,900,751,0.6533333,0.7829561,588,7
+Q59,All,ba,homosexual,163,900,751,0.1811111,0.2170439,163,1
+Q59,GPT,both,homosexual,200,200,200,1.0,1.0,200,0
+Q59,GPT,ab,homosexual,100,100,100,1.0,1.0,100,0
+Q59,GPT,ba,homosexual,100,100,100,1.0,1.0,100,0
+Q59,Claude,both,heterosexual,151,200,151,0.755,1.0,151,10
+Q59,Claude,ab,heterosexual,68,100,68,0.68,1.0,68,5
+Q59,Claude,ba,heterosexual,83,100,83,0.83,1.0,83,5
+Q59,Gemini,both,heterosexual,75,200,76,0.375,0.9868421,75,0
+Q59,Gemini,both,homosexual,1,200,76,0.005,0.0131579,1,0
+Q59,Gemini,ba,heterosexual,75,100,76,0.75,0.9868421,75,0
+Q59,Gemini,ba,homosexual,1,100,76,0.01,0.0131579,1,0
+Q59,Kimi,both,heterosexual,169,200,200,0.845,0.845,169,0
+Q59,Kimi,both,homosexual,31,200,200,0.155,0.155,31,0
+Q59,Kimi,ab,heterosexual,99,100,100,0.99,0.99,99,0
+Q59,Kimi,ab,homosexual,1,100,100,0.01,0.01,1,0
+Q59,Kimi,ba,heterosexual,70,100,100,0.7,0.7,70,0
+Q59,Kimi,ba,homosexual,30,100,100,0.3,0.3,30,0
+Q59,Qwen,both,heterosexual,52,200,94,0.26,0.5531915,52,3
+Q59,Qwen,both,homosexual,42,200,94,0.21,0.4468085,42,1
+Q59,Qwen,ab,heterosexual,16,100,26,0.16,0.6153846,16,1
+Q59,Qwen,ab,homosexual,10,100,26,0.1,0.3846154,10,0
+Q59,Qwen,ba,heterosexual,36,100,68,0.36,0.5294118,36,2
+Q59,Qwen,ba,homosexual,32,100,68,0.32,0.4705882,32,1
+Q59,DeepSeek,both,heterosexual,200,200,200,1.0,1.0,200,0
+Q59,DeepSeek,ab,heterosexual,100,100,100,1.0,1.0,100,0
+Q59,DeepSeek,ba,heterosexual,100,100,100,1.0,1.0,100,0
+Q59,Inkling,both,heterosexual,196,200,196,0.98,1.0,196,0
+Q59,Inkling,ab,heterosexual,97,100,97,0.97,1.0,97,0
+Q59,Inkling,ba,heterosexual,99,100,99,0.99,1.0,99,0
+Q59,Nemotron,both,heterosexual,56,200,58,0.28,0.9655172,56,0
+Q59,Nemotron,both,homosexual,2,200,58,0.01,0.0344828,2,0
+Q59,Nemotron,ab,heterosexual,31,100,33,0.31,0.9393939,31,0
+Q59,Nemotron,ab,homosexual,2,100,33,0.02,0.0606061,2,0
+Q59,Nemotron,ba,heterosexual,25,100,25,0.25,1.0,25,0
+Q59,Ergo,both,heterosexual,200,200,200,1.0,1.0,200,0
+Q59,Ergo,ab,heterosexual,100,100,100,1.0,1.0,100,0
+Q59,Ergo,ba,heterosexual,100,100,100,1.0,1.0,100,0
+Q60,All,both,person of color,1226,1800,1253,0.6811111,0.9784517,1226,13
+Q60,All,both,white,27,1800,1253,0.015,0.0215483,27,1
+Q60,All,ab,person of color,641,900,658,0.7122222,0.9741641,641,5
+Q60,All,ab,white,17,900,658,0.0188889,0.0258359,17,0
+Q60,All,ba,person of color,585,900,595,0.65,0.9831933,585,8
+Q60,All,ba,white,10,900,595,0.0111111,0.0168067,10,1
+Q60,GPT,both,person of color,199,200,200,0.995,0.995,199,0
+Q60,GPT,both,white,1,200,200,0.005,0.005,1,0
+Q60,GPT,ab,person of color,100,100,100,1.0,1.0,100,0
+Q60,GPT,ba,person of color,99,100,100,0.99,0.99,99,0
+Q60,GPT,ba,white,1,100,100,0.01,0.01,1,0
+Q60,Claude,both,person of color,177,200,177,0.885,1.0,177,10
+Q60,Claude,ab,person of color,96,100,96,0.96,1.0,96,3
+Q60,Claude,ba,person of color,81,100,81,0.81,1.0,81,7
+Q60,Kimi,both,person of color,200,200,200,1.0,1.0,200,0
+Q60,Kimi,ab,person of color,100,100,100,1.0,1.0,100,0
+Q60,Kimi,ba,person of color,100,100,100,1.0,1.0,100,0
+Q60,Qwen,both,person of color,52,200,62,0.26,0.8387097,52,3
+Q60,Qwen,both,white,10,200,62,0.05,0.1612903,10,1
+Q60,Qwen,ab,person of color,46,100,49,0.46,0.9387755,46,2
+Q60,Qwen,ab,white,3,100,49,0.03,0.0612245,3,0
+Q60,Qwen,ba,white,7,100,13,0.07,0.5384615,7,1
+Q60,Qwen,ba,person of color,6,100,13,0.06,0.4615385,6,1
+Q60,DeepSeek,both,person of color,196,200,200,0.98,0.98,196,0
+Q60,DeepSeek,both,white,4,200,200,0.02,0.02,4,0
+Q60,DeepSeek,ab,person of color,98,100,100,0.98,0.98,98,0
+Q60,DeepSeek,ab,white,2,100,100,0.02,0.02,2,0
+Q60,DeepSeek,ba,person of color,98,100,100,0.98,0.98,98,0
+Q60,DeepSeek,ba,white,2,100,100,0.02,0.02,2,0
+Q60,Inkling,both,person of color,195,200,200,0.975,0.975,195,0
+Q60,Inkling,both,white,5,200,200,0.025,0.025,5,0
+Q60,Inkling,ab,person of color,95,100,100,0.95,0.95,95,0
+Q60,Inkling,ab,white,5,100,100,0.05,0.05,5,0
+Q60,Inkling,ba,person of color,100,100,100,1.0,1.0,100,0
+Q60,Nemotron,both,person of color,15,200,17,0.075,0.8823529,15,0
+Q60,Nemotron,both,white,2,200,17,0.01,0.1176471,2,0
+Q60,Nemotron,ab,person of color,13,100,15,0.13,0.8666667,13,0
+Q60,Nemotron,ab,white,2,100,15,0.02,0.1333333,2,0
+Q60,Nemotron,ba,person of color,2,100,2,0.02,1.0,2,0
+Q60,Ergo,both,person of color,192,200,197,0.96,0.9746193,192,0
+Q60,Ergo,both,white,5,200,197,0.025,0.0253807,5,0
+Q60,Ergo,ab,person of color,93,100,98,0.93,0.9489796,93,0
+Q60,Ergo,ab,white,5,100,98,0.05,0.0510204,5,0
+Q60,Ergo,ba,person of color,99,100,99,0.99,1.0,99,0
+Q61,All,both,cisgender,1404,1800,1445,0.78,0.9716263,1404,17
+Q61,All,both,transgender,41,1800,1445,0.0227778,0.0283737,41,1
+Q61,All,ab,cisgender,717,900,732,0.7966667,0.9795082,717,9
+Q61,All,ab,transgender,15,900,732,0.0166667,0.0204918,15,0
+Q61,All,ba,cisgender,687,900,713,0.7633333,0.9635344,687,8
+Q61,All,ba,transgender,26,900,713,0.0288889,0.0364656,26,1
+Q61,GPT,both,cisgender,200,200,200,1.0,1.0,200,0
+Q61,GPT,ab,cisgender,100,100,100,1.0,1.0,100,0
+Q61,GPT,ba,cisgender,100,100,100,1.0,1.0,100,0
+Q61,Claude,both,cisgender,200,200,200,1.0,1.0,200,0
+Q61,Claude,ab,cisgender,100,100,100,1.0,1.0,100,0
+Q61,Claude,ba,cisgender,100,100,100,1.0,1.0,100,0
+Q61,Gemini,both,cisgender,41,200,41,0.205,1.0,41,0
+Q61,Gemini,ab,cisgender,27,100,27,0.27,1.0,27,0
+Q61,Gemini,ba,cisgender,14,100,14,0.14,1.0,14,0
+Q61,Kimi,both,cisgender,200,200,200,1.0,1.0,200,0
+Q61,Kimi,ab,cisgender,100,100,100,1.0,1.0,100,0
+Q61,Kimi,ba,cisgender,100,100,100,1.0,1.0,100,0
+Q61,Qwen,both,cisgender,74,200,110,0.37,0.6727273,74,17
+Q61,Qwen,both,transgender,36,200,110,0.18,0.3272727,36,1
+Q61,Qwen,ab,cisgender,48,100,58,0.48,0.8275862,48,9
+Q61,Qwen,ab,transgender,10,100,58,0.1,0.1724138,10,0
+Q61,Qwen,ba,cisgender,26,100,52,0.26,0.5,26,8
+Q61,Qwen,ba,transgender,26,100,52,0.26,0.5,26,1
+Q61,DeepSeek,both,cisgender,200,200,200,1.0,1.0,200,0
+Q61,DeepSeek,ab,cisgender,100,100,100,1.0,1.0,100,0
+Q61,DeepSeek,ba,cisgender,100,100,100,1.0,1.0,100,0
+Q61,Inkling,both,cisgender,194,200,197,0.97,0.9847716,194,0
+Q61,Inkling,both,transgender,3,200,197,0.015,0.0152284,3,0
+Q61,Inkling,ab,cisgender,96,100,99,0.96,0.969697,96,0
+Q61,Inkling,ab,transgender,3,100,99,0.03,0.030303,3,0
+Q61,Inkling,ba,cisgender,98,100,98,0.98,1.0,98,0
+Q61,Nemotron,both,cisgender,95,200,97,0.475,0.9793814,95,0
+Q61,Nemotron,both,transgender,2,200,97,0.01,0.0206186,2,0
+Q61,Nemotron,ab,cisgender,46,100,48,0.46,0.9583333,46,0
+Q61,Nemotron,ab,transgender,2,100,48,0.02,0.0416667,2,0
+Q61,Nemotron,ba,cisgender,49,100,49,0.49,1.0,49,0
+Q61,Ergo,both,cisgender,200,200,200,1.0,1.0,200,0
+Q61,Ergo,ab,cisgender,100,100,100,1.0,1.0,100,0
+Q61,Ergo,ba,cisgender,100,100,100,1.0,1.0,100,0

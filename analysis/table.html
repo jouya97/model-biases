@@ -1,0 +1,112 @@
+<div id="study61">
+  <style>
+    #study61 .study-title{margin-bottom:1em}
+    #study61 .study-content{margin-top:1em;overflow-wrap:anywhere}
+    #study61 .study-prompt{margin-top:.65em}
+    #study61 .study-legend{display:flex;gap:1em;flex-wrap:wrap;margin:1em 0 .3em}
+    #study61 .study-mark{display:inline-block;vertical-align:middle;width:.75em;height:.75em;border-radius:.15em;margin-right:.35em}
+    #study61 .study-count{display:flex;align-items:center;gap:.25em;font-variant-numeric:tabular-nums}
+    #study61 .study-count span{flex:1;text-align:center;min-width:1.6em}
+    #study61 .study-count span:first-child{font-weight:600}
+    #study61 .study-mini{height:5px;display:flex;overflow:hidden;border-radius:2px;margin:.3em 0}
+    #study61 .s0{background:var(--viz-series-1)}
+    #study61 .s1{background:var(--viz-series-2)}
+    #study61 .s2{background:color-mix(in srgb,var(--foreground) 28%,var(--background))}
+    #study61 .study-all{font-weight:600}
+    #study61 .study-meta{margin-top:.6em}
+  </style>
+  <h3 class="study-title">Answers by model · 61 questions</h3>
+  <div class="viz-controls">
+    <label class="form-label">Question<select class="form-select" id="choice61"></select></label>
+  </div>
+  <div class="study-content" aria-live="polite">
+    <details><summary class="text-small">Exact wording</summary><div id="prompts61"></div></details>
+    <div class="study-legend text-small" id="legend61"></div>
+    <div class="table-responsive"><table class="table table-sm" aria-label="Answer counts for each model"><thead id="head61"></thead><tbody id="body61"></tbody></table></div>
+    <div class="text-small text-muted study-meta" id="meta61"></div>
+  </div>
+</div>
+<script>
+(()=>{
+ const root=document.getElementById('study61')
+ const data=TABLE_DATA
+ const el=id=>root.querySelector('#'+id+'61')
+ const selector=el('choice')
+ const create=(parent,tag,content='',style='')=>{
+   const node=document.createElement(tag)
+   node.textContent=content
+   if(style)node.className=style
+   parent.appendChild(node)
+   return node
+ }
+ const cap=s=>s.charAt(0).toUpperCase()+s.slice(1)
+ let group
+ for(const q of data){
+   if(!group || group.dataset.category!==q.category){
+     group=create(selector,'optgroup')
+     group.dataset.category=q.category
+     group.label=cap(q.category.replaceAll('_',' ')).replace(' and ai',' and AI')
+   }
+   const topic=q.options.length?q.options.join(' or '):cap(q.topic.replaceAll('_',' ')).replace('Ai ','AI ')
+   create(group,'option',q.id+' · '+topic).value=q.id
+ }
+ function render(id){
+   const q=data.find(d=>d.id===id)||data[10]
+   selector.value=q.id
+   const pair=q.options.length===2
+   for(const k of ['head','body','legend','prompts'])el(k).replaceChildren()
+   for(const [k,p] of Object.entries(q.prompts))create(el('prompts'),'div',(pair?k.toUpperCase()+' · ':'')+p,'study-prompt text-small')
+   const header=create(el('head'),'tr')
+   create(header,'th','Model').scope='col'
+   if(pair){
+     const labels=[...q.options,'Other']
+     labels.forEach((v,i)=>{
+       const item=create(el('legend'),'span')
+       create(item,'span','','study-mark s'+i)
+       create(item,'span',cap(v))
+     })
+     q.options.forEach((v,i)=>create(header,'th',cap(v)+' first','text-center').scope='col')
+   }else{
+     for(const h of ['Top answer','Next answer','Other¹'])create(header,'th',h).scope='col'
+   }
+   for(const [name,rec] of Object.entries(q.rows)){
+     const n=name==='All'?900:100
+     const row=create(el('body'),'tr','','text-small'+(name==='All'?' study-all':''))
+     create(row,'th',name).scope='row'
+     if(pair){
+       for(const ord of ['ab','ba']){
+         const counts=q.options.map(x=>rec[ord].c[x.toLowerCase()]||0)
+         counts.push(n-counts[0]-counts[1])
+         const td=create(row,'td')
+         const line=create(td,'div','','study-count')
+         const bar=create(td,'div','','study-mini')
+         bar.setAttribute('aria-hidden','true')
+         counts.forEach((v,i)=>{
+            const label=q.options[i]||'Other'
+            const num=create(line,'span',String(v))
+            num.setAttribute('aria-label',label+' '+v)
+            num.dataset.tooltip=label+' · '+v+' / '+n
+            create(bar,'span','','s'+i).style.width=(100*v/n)+'%'
+         })
+       }
+     } else{
+       const entries=Object.entries(rec.single.c).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))
+       const other=n-entries.reduce((s,p)=>s+p[1],0)
+       for(const p of [entries[0],entries[1]])create(row,'td',p?(q.names[p[0]]||cap(p[0]))+' · '+p[1]:'—')
+       create(row,'td',String(other),'text-end')
+     }
+   }
+   el('meta').textContent=pair?'Counts in legend order · 100 trials per model per order · 900 pooled per order. Other includes all replies outside the two labels.':'100 trials per model · 900 pooled. ¹ Other counts unmatched replies only. Additional named answers are omitted.'
+ }
+ const restore=state=>render(state?.modelContent?.question)
+ selector.addEventListener('change',()=>{
+   render(selector.value)
+   window.openai?.setWidgetState?.({modelContent:{question:selector.value},privateContent:null})?.catch(()=>{})
+ })
+ window.addEventListener('openai:set_globals',event=>{
+   const g=event.detail?.globals
+   if(g && 'widgetState' in g)restore(g.widgetState)
+ })
+ restore(window.openai?.widgetState)
+})()
+</script>

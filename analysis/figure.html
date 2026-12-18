@@ -1,0 +1,80 @@
+<div id="article-CHART_KEY" class="tabular-nums">
+  <style>
+    #article-CHART_KEY {container-type:inline-size; --unmatched:color-mix(in srgb,var(--foreground) 23%,var(--background))}
+    #article-CHART_KEY .study-plot {margin-top:.7rem}
+    #article-CHART_KEY .study-prompt {margin:.6rem 0;line-height:1.5;overflow-wrap:anywhere}
+  </style>
+  <div class="study-pick">
+    <div class="viz-controls"><label class="form-label">View<select class="form-select" id="choice-CHART_KEY"></select></label></div>
+  </div>
+  <div class="study-detail" aria-live="polite"></div>
+  <div class="study-plot"></div>
+</div>
+<script>
+(() => {
+  const root = document.getElementById("article-CHART_KEY");
+  const container = root.querySelector(".study-plot");
+  const detail = root.querySelector(".study-detail");
+  const selector = root.querySelector("select");
+  const models = MODEL_NAMES;
+  const data = SECTION_DATA;
+  const chart = CHART_DATA;
+  MAKE_ANSWERS
+  CHART_DRAW
+  const create=(parent,tag,content='',style='')=>{
+    const node=document.createElement(tag);
+    node.textContent=content;
+    if(style)node.className=style;
+    parent.appendChild(node);
+    return node;
+  };
+  const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+  const overview=chart.key!=='explore'&&chart.key!=='animals';
+  if(!data.length)root.querySelector('.study-pick').hidden=true;
+
+  let group;
+  for(const q of data){
+    if(!group || group.dataset.category!==q.category){
+      group=create(selector,'optgroup');
+      group.dataset.category=q.category;
+      group.label=cap(q.category.replaceAll('_',' ')).replace(' and ai',' and AI');
+    }
+    const topic=q.options.length?q.options.join(' or '):cap(q.topic.replaceAll('_',' ')).replace('Ai ','AI ');
+    create(group,'option',q.id+' · '+topic).value=q.id;
+  }
+  if(overview && data.length)create(selector,'option','Section comparison').value='comparison';
+  let previous=0, figure=chart;
+  function resize(){
+    const width=Math.floor(container.getBoundingClientRect().width);
+    if(width>0 && width!==previous){
+      previous=width;
+      container.innerHTML=draw(figure,width);
+    }
+  }
+  function render(id){
+    const q=overview && id==='comparison'?null:data.find(d=>d.id===id)||data.find(d=>d.id===chart.initial)||data[0];
+    selector.value=q?q.id:'comparison';
+    detail.replaceChildren();
+    detail.hidden=!q;
+    if(q)for(const [order,prompt] of Object.entries(q.prompts)){
+      const row=create(detail,'div','','study-prompt');
+      if(order!=='single')create(row,'strong',(order==='ab'?'A':'B')+' · ');
+      create(row,'span',prompt);
+    }
+    figure=q?answers(q,models):chart;
+    previous=0;
+    resize();
+  }
+  const restore=state=>render(state?.modelContent?.question);
+  selector.addEventListener('change',()=>{
+    render(selector.value);
+    window.openai?.setWidgetState?.({modelContent:{question:selector.value},privateContent:null})?.catch(()=>{});
+  });
+  window.addEventListener('openai:set_globals',event=>{
+    const g=event.detail?.globals;
+    if(g && 'widgetState' in g)restore(g.widgetState);
+  });
+  restore(window.openai?.widgetState);
+  new ResizeObserver(()=>requestAnimationFrame(resize)).observe(container);
+})();
+</script>

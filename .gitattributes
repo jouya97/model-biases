@@ -1,2 +1,12 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.gz binary
+*.csv text eol=lf
+*.py text eol=lf
+*.html text eol=lf
+*.mjs text eol=lf
+*.svg text eol=lf
+*.lock text eol=lf
+# Preserve trailing spaces in verbatim model replies.
+results/qualified/additions.csv whitespace=-blank-at-eol
+results/unmatched-sample-200.csv whitespace=-blank-at-eol

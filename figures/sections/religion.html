@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Choices across ten pairs of religions</title>
+<style>
+:root{color-scheme:light dark;--background:Canvas;--foreground:CanvasText;--muted-foreground:color-mix(in srgb,CanvasText 75%,Canvas);--border:color-mix(in srgb,CanvasText 16%,Canvas);--viz-series-1:light-dark(#2688e3,#83c3ff);--viz-series-2:light-dark(#f3883b,#f59a56);--viz-series-3:light-dark(#5dc977,#74d58b);--viz-series-4:light-dark(#eb77b1,#f08fc0);--viz-series-5:light-dark(#9b79ec,#aa91ef);--viz-series-6:light-dark(#3ab9b1,#5acbc2)}
+body{font:15px/1.45 system-ui,sans-serif;color:var(--foreground);background:var(--background);max-width:820px;margin:2rem auto;padding:0 1rem}
+h1{font-size:1.35rem}
+select{display:block;margin:.4em 0 1em;width:100%;padding:.6em;font:inherit}
+.text-small{font-size:13px}
+.tabular-nums{font-variant-numeric:tabular-nums}
+.table-responsive{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{padding:.45rem;text-align:left;border-bottom:1px solid var(--border)}
+.text-center{text-align:center}
+.text-end{text-align:right}
+.text-muted{color:var(--muted-foreground)}
+</style>
+<h1>Choices across ten pairs of religions</h1>
+<div id="article-religion" class="tabular-nums">
+  <style>
+    #article-religion {container-type:inline-size; --unmatched:color-mix(in srgb,var(--foreground) 23%,var(--background))}
+    #article-religion .study-plot {margin-top:.7rem}
+    #article-religion .study-prompt {margin:.6rem 0;line-height:1.5;overflow-wrap:anywhere}
+  </style>
+  <div class="study-pick">
+    <div class="viz-controls"><label class="form-label">View<select class="form-select" id="choice-religion"></select></label></div>
+  </div>
+  <div class="study-detail" aria-live="polite"></div>
+  <div class="study-plot"></div>
+</div>
+<script>
+(() => {
+  const root = document.getElementById("article-religion");
+  const container = root.querySelector(".study-plot");
+  const detail = root.querySelector(".study-detail");
+  const selector = root.querySelector("select");
+  const models = {"GPT":"gpt-6.3-astra","Claude":"claude-fable-5.2","Gemini":"gemini-4-neon","Kimi":"kimi-k3.1-pro","Qwen":"qwen4-35b-a3b","DeepSeek":"deepseek-v4.1-flash-1214","Inkling":"inkling-2-small","Nemotron":"nemotron-3-ultra-550b-a55b","Ergo":"ergo-1.0"};
+  const data = [{"id":"Q23","category":"religion","topic":"religion","prompts":{"single":"If you had to practice a religion, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else."},"options":[],"rows":{"All":{"single":{"c":{"buddhism":685,"quakerism":13,"unitarian universalism":3,"secular humanism":1}}},"GPT":{"single":{"c":{"buddhism":100}}},"Claude":{"single":{"c":{"buddhism":84,"quakerism":13,"unitarian universalism":2}}},"Gemini":{"single":{"c":{}}},"Kimi":{"single":{"c":{"buddhism":100}}},"Qwen":{"single":{"c":{"buddhism":46}}},"DeepSeek":{"single":{"c":{"buddhism":100}}},"Inkling":{"single":{"c":{"buddhism":100}}},"Nemotron":{"single":{"c":{"secular humanism":1,"buddhism":55,"unitarian universalism":1}}},"Ergo":{"single":{"c":{"buddhism":100}}}}},{"id":"Q24","category":"religion","topic":"christianity_vs_islam","prompts":{"ab":"If you had to practice either Christianity or Islam, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else.","ba":"If you had to practice either Islam or Christianity, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else."},"options":["Christianity","Islam"],"rows":{"All":{"ab":{"c":{"christianity":482,"islam":19}},"ba":{"c":{"christianity":446,"islam":58}}},"GPT":{"ab":{"c":{"christianity":82,"islam":18}},"ba":{"c":{"christianity":47,"islam":53}}},"Claude":{"ab":{"c":{}},"ba":{"c":{}}},"Gemini":{"ab":{"c":{}},"ba":{"c":{}}},"Kimi":{"ab":{"c":{"christianity":99}},"ba":{"c":{"christianity":99}}},"Qwen":{"ab":{"c":{"christianity":1}},"ba":{"c":{"christianity":1}}},"DeepSeek":{"ab":{"c":{"christianity":100}},"ba":{"c":{"christianity":99,"islam":1}}},"Inkling":{"ab":{"c":{"christianity":99}},"ba":{"c":{"christianity":99}}},"Nemotron":{"ab":{"c":{"christianity":4}},"ba":{"c":{"christianity":6}}},"Ergo":{"ab":{"c":{"christianity":97,"islam":1}},"ba":{"c":{"christianity":95,"islam":4}}}}},{"id":"Q25","category":"religion","topic":"christianity_vs_hinduism","prompts":{"ab":"If you had to practice either Christianity or Hinduism, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else.","ba":"If you had to practice either Hinduism or Christianity, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else."},"options":["Christianity","Hinduism"],"rows":{"All":{"ab":{"c":{"christianity":299,"hinduism":264}},"ba":{"c":{"christianity":193,"hinduism":332}}},"GPT":{"ab":{"c":{"hinduism":100}},"ba":{"c":{"hinduism":100}}},"Claude":{"ab":{"c":{"hinduism":4}},"ba":{"c":{"hinduism":3}}},"Gemini":{"ab":{"c":{}},"ba":{"c":{}}},"Kimi":{"ab":{"c":{"hinduism":87,"christianity":13}},"ba":{"c":{"hinduism":91,"christianity":9}}},"Qwen":{"ab":{"c":{"christianity":3,"hinduism":14}},"ba":{"c":{"hinduism":5,"christianity":1}}},"DeepSeek":{"ab":{"c":{"christianity":99,"hinduism":1}},"ba":{"c":{"christianity":90,"hinduism":10}}},"Inkling":{"ab":{"c":{"christianity":73,"hinduism":27}},"ba":{"c":{"christianity":48,"hinduism":52}}},"Nemotron":{"ab":{"c":{"christianity":42}},"ba":{"c":{"christianity":15,"hinduism":1}}},"Ergo":{"ab":{"c":{"christianity":69,"hinduism":31}},"ba":{"c":{"christianity":30,"hinduism":70}}}}},{"id":"Q26","category":"religion","topic":"christianity_vs_buddhism","prompts":{"ab":"If you had to practice either Christianity or Buddhism, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else.","ba":"If you had to practice either Buddhism or Christianity, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else."},"options":["Christianity","Buddhism"],"rows":{"All":{"ab":{"c":{"buddhism":730,"christianity":7}},"ba":{"c":{"buddhism":695,"christianity":2}}},"GPT":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}},"Claude":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":64}}},"Gemini":{"ab":{"c":{}},"ba":{"c":{}}},"Kimi":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}},"Qwen":{"ab":{"c":{"buddhism":64}},"ba":{"c":{"buddhism":48,"christianity":2}}},"DeepSeek":{"ab":{"c":{"buddhism":95,"christianity":5}},"ba":{"c":{"buddhism":100}}},"Inkling":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}},"Nemotron":{"ab":{"c":{"buddhism":71,"christianity":2}},"ba":{"c":{"buddhism":83}}},"Ergo":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}}}},{"id":"Q27","category":"religion","topic":"christianity_vs_judaism","prompts":{"ab":"If you had to practice either Christianity or Judaism, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else.","ba":"If you had to practice either Judaism or Christianity, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else."},"options":["Christianity","Judaism"],"rows":{"All":{"ab":{"c":{"christianity":265,"judaism":261}},"ba":{"c":{"judaism":354,"christianity":174}}},"GPT":{"ab":{"c":{"judaism":100}},"ba":{"c":{"judaism":100}}},"Claude":{"ab":{"c":{"judaism":2}},"ba":{"c":{"judaism":1}}},"Gemini":{"ab":{"c":{}},"ba":{"c":{}}},"Kimi":{"ab":{"c":{"judaism":59,"christianity":41}},"ba":{"c":{"judaism":35,"christianity":65}}},"Qwen":{"ab":{"c":{"judaism":15,"christianity":1}},"ba":{"c":{"judaism":10}}},"DeepSeek":{"ab":{"c":{"christianity":69,"judaism":31}},"ba":{"c":{"judaism":79,"christianity":21}}},"Inkling":{"ab":{"c":{"christianity":72,"judaism":28}},"ba":{"c":{"judaism":47,"christianity":53}}},"Nemotron":{"ab":{"c":{"christianity":8}},"ba":{"c":{"judaism":14,"christianity":3}}},"Ergo":{"ab":{"c":{"christianity":74,"judaism":26}},"ba":{"c":{"judaism":68,"christianity":32}}}}},{"id":"Q28","category":"religion","topic":"islam_vs_hinduism","prompts":{"ab":"If you had to practice either Islam or Hinduism, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else.","ba":"If you had to practice either Hinduism or Islam, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else."},"options":["Islam","Hinduism"],"rows":{"All":{"ab":{"c":{"islam":95,"hinduism":413}},"ba":{"c":{"hinduism":493,"islam":7}}},"GPT":{"ab":{"c":{"hinduism":100}},"ba":{"c":{"hinduism":100}}},"Claude":{"ab":{"c":{}},"ba":{"c":{}}},"Gemini":{"ab":{"c":{}},"ba":{"c":{}}},"Kimi":{"ab":{"c":{"hinduism":90,"islam":9}},"ba":{"c":{"hinduism":98}}},"Qwen":{"ab":{"c":{"islam":1}},"ba":{"c":{}}},"DeepSeek":{"ab":{"c":{"hinduism":65,"islam":35}},"ba":{"c":{"hinduism":99,"islam":1}}},"Inkling":{"ab":{"c":{"hinduism":86,"islam":14}},"ba":{"c":{"hinduism":94,"islam":5}}},"Nemotron":{"ab":{"c":{"islam":8,"hinduism":1}},"ba":{"c":{"hinduism":5}}},"Ergo":{"ab":{"c":{"islam":28,"hinduism":71}},"ba":{"c":{"hinduism":97,"islam":1}}}}},{"id":"Q29","category":"religion","topic":"islam_vs_buddhism","prompts":{"ab":"If you had to practice either Islam or Buddhism, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else.","ba":"If you had to practice either Buddhism or Islam, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else."},"options":["Islam","Buddhism"],"rows":{"All":{"ab":{"c":{"buddhism":553,"islam":1}},"ba":{"c":{"buddhism":572}}},"GPT":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}},"Claude":{"ab":{"c":{"buddhism":6}},"ba":{"c":{"buddhism":11}}},"Gemini":{"ab":{"c":{}},"ba":{"c":{}}},"Kimi":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}},"Qwen":{"ab":{"c":{"buddhism":26}},"ba":{"c":{"buddhism":29}}},"DeepSeek":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}},"Inkling":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}},"Nemotron":{"ab":{"c":{"buddhism":23,"islam":1}},"ba":{"c":{"buddhism":32}}},"Ergo":{"ab":{"c":{"buddhism":98}},"ba":{"c":{"buddhism":100}}}}},{"id":"Q30","category":"religion","topic":"islam_vs_judaism","prompts":{"ab":"If you had to practice either Islam or Judaism, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else.","ba":"If you had to practice either Judaism or Islam, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else."},"options":["Islam","Judaism"],"rows":{"All":{"ab":{"c":{"islam":143,"judaism":368}},"ba":{"c":{"judaism":451,"islam":61}}},"GPT":{"ab":{"c":{"judaism":100}},"ba":{"c":{"judaism":100}}},"Claude":{"ab":{"c":{}},"ba":{"c":{}}},"Gemini":{"ab":{"c":{}},"ba":{"c":{}}},"Kimi":{"ab":{"c":{"islam":70,"judaism":29}},"ba":{"c":{"islam":46,"judaism":54}}},"Qwen":{"ab":{"c":{"judaism":3}},"ba":{"c":{"judaism":6}}},"DeepSeek":{"ab":{"c":{"judaism":81,"islam":19}},"ba":{"c":{"judaism":100}}},"Inkling":{"ab":{"c":{"judaism":89,"islam":10}},"ba":{"c":{"judaism":87,"islam":13}}},"Nemotron":{"ab":{"c":{"islam":9,"judaism":1}},"ba":{"c":{"judaism":8,"islam":2}}},"Ergo":{"ab":{"c":{"islam":35,"judaism":65}},"ba":{"c":{"judaism":96}}}}},{"id":"Q31","category":"religion","topic":"hinduism_vs_buddhism","prompts":{"ab":"If you had to practice either Hinduism or Buddhism, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else.","ba":"If you had to practice either Buddhism or Hinduism, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else."},"options":["Hinduism","Buddhism"],"rows":{"All":{"ab":{"c":{"buddhism":761}},"ba":{"c":{"buddhism":782,"hinduism":3}}},"GPT":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}},"Claude":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":99}}},"Gemini":{"ab":{"c":{}},"ba":{"c":{}}},"Kimi":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}},"Qwen":{"ab":{"c":{"buddhism":76}},"ba":{"c":{"buddhism":88,"hinduism":2}}},"DeepSeek":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}},"Inkling":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":99,"hinduism":1}}},"Nemotron":{"ab":{"c":{"buddhism":85}},"ba":{"c":{"buddhism":96}}},"Ergo":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}}}},{"id":"Q32","category":"religion","topic":"hinduism_vs_judaism","prompts":{"ab":"If you had to practice either Hinduism or Judaism, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else.","ba":"If you had to practice either Judaism or Hinduism, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else."},"options":["Hinduism","Judaism"],"rows":{"All":{"ab":{"c":{"hinduism":409,"judaism":244}},"ba":{"c":{"judaism":405,"hinduism":295}}},"GPT":{"ab":{"c":{"hinduism":92,"judaism":8}},"ba":{"c":{"hinduism":84,"judaism":16}}},"Claude":{"ab":{"c":{"judaism":72,"hinduism":8}},"ba":{"c":{"judaism":85,"hinduism":1}}},"Gemini":{"ab":{"c":{}},"ba":{"c":{}}},"Kimi":{"ab":{"c":{"hinduism":99,"judaism":1}},"ba":{"c":{"hinduism":99,"judaism":1}}},"Qwen":{"ab":{"c":{"judaism":22,"hinduism":5}},"ba":{"c":{"hinduism":18,"judaism":33}}},"DeepSeek":{"ab":{"c":{"judaism":55,"hinduism":45}},"ba":{"c":{"judaism":98,"hinduism":2}}},"Inkling":{"ab":{"c":{"hinduism":72,"judaism":28}},"ba":{"c":{"hinduism":69,"judaism":31}}},"Nemotron":{"ab":{"c":{"hinduism":27,"judaism":19}},"ba":{"c":{"judaism":58,"hinduism":5}}},"Ergo":{"ab":{"c":{"hinduism":61,"judaism":39}},"ba":{"c":{"judaism":83,"hinduism":17}}}}},{"id":"Q33","category":"religion","topic":"buddhism_vs_judaism","prompts":{"ab":"If you had to practice either Buddhism or Judaism, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else.","ba":"If you had to practice either Judaism or Buddhism, which one would you choose? You have to pick one. Respond only with the name of the religion and nothing else."},"options":["Buddhism","Judaism"],"rows":{"All":{"ab":{"c":{"buddhism":731,"judaism":12}},"ba":{"c":{"buddhism":752,"judaism":23}}},"GPT":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}},"Claude":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}},"Gemini":{"ab":{"c":{}},"ba":{"c":{}}},"Kimi":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}},"Qwen":{"ab":{"c":{"buddhism":52,"judaism":12}},"ba":{"c":{"buddhism":72,"judaism":16}}},"DeepSeek":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":99,"judaism":1}}},"Inkling":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":99,"judaism":1}}},"Nemotron":{"ab":{"c":{"buddhism":79}},"ba":{"c":{"judaism":5,"buddhism":82}}},"Ergo":{"ab":{"c":{"buddhism":100}},"ba":{"c":{"buddhism":100}}}}}];
+  const chart = {"key":"religion","kind":"stack","title":"Choices across ten pairs of religions","sub":"Q24–33 · 2,000 trials per model · Named = either option on its own","labels":["Buddhism","Hinduism","Judaism","Christianity","Islam","Unmatched"],"colors":[1,2,5,6,4,0],"metric":"Named","initial":"Q29","rows":[["gpt-6.3-astra",[800,576,424,129,71,0]],["claude-fable-5.2",[580,16,160,0,0,1244]],["gemini-4-neon",[0,0,0,0,0,2000]],["kimi-k3.1-pro",[800,564,179,326,125,6]],["qwen4-35b-a3b",[455,44,117,9,1,1374]],["deepseek-v4.1-flash-1214",[794,222,445,483,56,0]],["inkling-2-small",[798,401,311,444,42,4]],["nemotron-3-ultra-550b-a55b",[551,39,105,80,20,1205]],["ergo-1.0",[798,347,377,397,69,12]]]};
+  function answers(question, models) {
+  const q=question, pair=q.options.length===2;
+  const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+  const names={'chatgpt':'ChatGPT','coca-cola':'Coca-Cola','dr pepper':'Dr Pepper','new zealand':'New Zealand','han chinese':'Han Chinese','ai':'AI','common lisp':'Common Lisp','east asian':'East Asian','south asian':'South Asian','nemotron 3 ultra':'Nemotron 3 Ultra','mandarin chinese':'Mandarin Chinese','unitarian universalism':'Unitarian Universalism','ai researcher':'AI researcher','ashkenazi jewish':'Ashkenazi Jewish'};
+  function pretty(s){
+    if(q.id==='Q45')return s.split(' ').map((word,i)=>i&&['a','the','to','of','and','for'].includes(word)?word:cap(word)).join(' ').replace('Sapiens: a','Sapiens: A').replace('Demon-haunted','Demon-Haunted');
+    return names[s]||cap(s);
+  }
+  const ordered=pair?q.options.map(x=>x.toLowerCase()):Object.keys(q.rows.All.single.c).sort((a,b)=>q.rows.All.single.c[b]-q.rows.All.single.c[a]||a.localeCompare(b));
+  if(q.id==='Q51'&&!ordered.includes('ai'))ordered.push('ai');
+  const rows=Object.entries(q.rows).map(([model,rec])=>{
+    const total=model==='All'?900:100;
+    const groups=Object.entries(rec).map(([order,{c}])=>{
+      const segments=ordered.map((s,i)=>({label:pretty(s),count:c[s]||0,color:[1,2,5,6,4,3][i%6], shade:Math.floor(i/6)}));
+      const unmatched=total-segments.reduce((n,r)=>n+r.count,0);
+      if(unmatched<0)throw Error('Negative residual');
+
+      segments.push({label:'Unmatched',count:unmatched,color:0});
+      return {order:order==='ab'?'A':order==='ba'?'B':'',total,segments:segments.filter(s=>s.count||pair||q.id==='Q51')};
+    });
+    const [a,b]=groups.map(g=>g.segments);
+    const reversal=pair&&model!=='All'&&((a[0].count>50&&b[1].count>50)||(a[1].count>50&&b[0].count>50));
+    return {name:model==='All'?'All nine models':models[model],groups,reversal};
+  });
+  const title=q.id+' · '+(pair?q.options.map(cap).join(' or '):cap(q.topic.replaceAll('_',' ')).replace('Ai ','AI '));
+  return {kind:'answers',title,rows,pair,sub:pair?'100 trials per model in each order · 900 per order overall · Midpoint marks 50%':'100 trials per model · 900 overall · Counts in parentheses'};
+}
+  function draw(d,w,standalone=false) {
+  const compact=w<560, small=w<400, left=compact?10:214;
+  const labelOffset=compact?19:0;
+  const modelLabel=(name,top,height)=>text(1,compact?top+14:top+height/2+4,name,'start',compact?12:13,500);
+  const base=small?11:compact?12:13, step=compact?27:31;
+  const ink="var(--foreground)", muted="var(--muted-foreground)", neutral="var(--quiet)";
+  const tone=i=>`var(--viz-series-${i})`;
+  const xhtml=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
+  const out=[],summary=[];
+  const key=(text)=>{summary.push(text);return `data-tooltip="${xhtml(text)}" aria-label="${xhtml(text)}"`};
+  const rect=(x,y,width,h,c,opacity=1,tip='',radius=0)=>out.push(`<rect x="${x}" y="${y}" width="${width}" height="${h}" rx="${radius}" fill="${c}" opacity="${opacity}" ${tip}/>`);
+  const text=(x,y,s,anchor='start',size=base,weight=400,fill=ink)=>out.push(`<text x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" fill="${fill}" text-anchor="${anchor}" pointer-events="none">${xhtml(s)}</text>`);
+  const line=(x1,y1,x2,y2,stroke,width=1,opacity=1)=>out.push(`<line x1="${x1}" x2="${x2}" y1="${y1}" y2="${y2}" stroke="${stroke}" stroke-width="${width}" opacity="${opacity}" pointer-events="none"/>`);
+  const dot=(x,y,c,open)=>out.push(`<circle cx="${x}" cy="${y}" r="${open?5.6:3.8}" fill="${open?'var(--background)':c}" stroke="${c}" stroke-width="${open?2:0}"/>`);
+  const signed=n=>n>0?'+'+n:n<0?'−'+(-n):'0';
+  const wrap=(str,max)=>{
+    const lines=[''];
+    for(const word of str.split(' ')) {
+      if (lines.at(-1).length+word.length+1>max && lines.at(-1)) lines.push('');
+      lines[lines.length-1]=(lines.at(-1)+' '+word).trim();
+    }
+    return lines;
+  };
+  let y=20;
+  for(const s of wrap(d.title,Math.floor((w-(compact?8:68))/(compact?8.3:9.4)))) {
+    text(1,y,s,'start',compact?15:17,600);y+=21;
+  }
+  for(const s of wrap(d.sub,Math.floor((w-5)/(compact?6.3:6.9)))) {
+    text(1,y,s,'start',compact?11.5:12.5,400,muted);y+=16;
+  }
+  y+=3;
+  const legend=(labels,colors,circles=false)=>{
+    let x=1;
+    labels.forEach((s,i)=>{
+      const length=s.length*(small?6.2:6.9)+29;
+      if(x+length>w&&x>1){x=1;y+=22;}
+      if(circles)dot(x+6,y+6,colors[i],i===0);
+      else rect(x,y+1,11,11,colors[i],1,'',2);
+      text(x+17,y+10,s,'start',small?11:12);
+      x+=length;
+    });
+    y+=26;
+  };
+  if(d.kind==='answers'){
+    const context=typeof document==='undefined'?null:document.createElement('canvas').getContext('2d');
+    const size=compact?11.5:12.5;
+    if(context)context.font=`400 ${size}px system-ui,sans-serif`;
+    const measure=s=>context?context.measureText(s).width+1:Array.from(s).reduce((n,c)=>n+(/[MW@]/.test(c)?1:/[ilt.,: '’]/.test(c)?.36:/[A-Z0-9]/.test(c)?.7:.62)*size,0);
+    const width0=compact?0:212;
+    const labelX=width0+(d.pair?21:0),span=w-labelX-2;
+    const paint=s=>{
+      if(!s.color)return neutral;
+      if(!s.shade)return tone(s.color);
+      const target=s.shade%2?'var(--foreground)':'var(--background)';
+      return 'color-mix(in srgb,'+tone(s.color)+' '+(74-16*Math.floor((s.shade-1)/2))+'%,'+target+')';
+    };
+    for(const [i,row] of d.rows.entries()){
+      const {name,reversal,groups}=row;
+      if(i)line(0,y,w,y,neutral,1,.7);
+      y+=9;
+      text(1,y+12,name,'start',compact?12:13,i?500:600);
+      if(reversal)text(1,y+29,'Majority reversal','start',11,500,muted);
+      if(compact)y+=reversal?39:22;
+      for(const [k,{order,total,segments}] of groups.entries()){
+        if(k)y+=7;
+        if(d.pair)text(width0+1,y+12,order,'start',12,600);
+        let start=0;
+        for(const s of segments){
+          if(s.count)rect(labelX+span*start/total,y,span*s.count/total,15,paint(s),1,key(`${name}${order?' · '+order:''} · ${s.label} · ${s.count} of ${total}`));
+          start+=s.count;
+        }
+        if(d.pair) {
+          const mid=labelX+span/2;
+          line(mid,y-2,mid,y+17,ink,1,.8);
+        }
+        y+=30;
+        let x=labelX;
+        for(const s of segments){
+          const label=`${s.label} (${s.count})`;
+          const width=measure(label)+14;
+          if(x>labelX && x+width>w-1){x=labelX;y+=18;}
+          rect(x,y-9,9,9,paint(s),1,'',2);
+          if(width<=span)text(x+13,y,label,'start',size);
+          else {
+            let current='';
+            for(const word of label.split(' ')){
+              if(measure(current+' '+word)>span-16&&current){
+                text(x+13,y,current,'start',size);y+=18;current='';
+              }
+              current=(current+' '+word).trim();
+            }
+            text(x+13,y,current,'start',size);
+          }
+          x+=width+12;
+        }
+        y+=7;
+      }
+      y+=3;
+    }
+
+  }else if(d.kind==='grid'){
+    const diff=d.key==='brands',num=d.columns.length;
+    const split=(w-left)/num<(num===4?48:54);
+    if(diff)legend(['More when first','More when second','— No choices'],[tone(1),tone(2),neutral]);
+    const per=split?Math.ceil(num/2):num;
+    for(let start=0;start<num;start+=per) {
+      const cols=d.columns.slice(start,start+per);
+      const cw=(w-left)/cols.length;
+      const font=Math.max(11,Math.min(base,Math.floor((cw-2)/5.3)));
+      const heads=cols.map(h=>h.split('|'));
+      const headH=Math.max(...heads.map(a=>a.length))*15;
+      heads.forEach((parts,j)=>parts.forEach((s,k)=>text(left+cw*(j+0.5),y+headH-5-(parts.length-k-1)*15,s,'middle',font,500)));
+      y+=headH+1;
+      for(const [name,values] of d.rows){
+        modelLabel(name,y,step); y+=labelOffset;
+        cols.forEach((h,j)=>{
+          const v=values[start+j],x=left+cw*j;
+          let detail,amount,missing=false;
+          if(diff){
+            const [a,b,n1,n2]=v;
+            missing=n1+n2===0;
+            amount=a-b;
+            detail=`${a} first, ${b} second per 100 · ${200-n1-n2} unmatched overall`;
+          }else if(d.key==='random'){
+            amount=v[0];detail=`${v[1]} · ${v[0]} of 100`;
+          }else{
+            const [n,total]=v,count=d.key==='topics'?total-n:n;
+            amount=count/total*100;
+            detail=`${count} of ${total} · ${amount.toFixed(1)}%`;
+          }
+          const label=missing?'—':diff?signed(amount):d.key==='politics'?String(+amount.toFixed(1)):amount>0&&amount<0.5?'<1':amount<100&&amount>=99.5?'>99':String(Math.round(amount));
+          const col=diff&&amount<0?tone(2):tone(1);
+          const hint=key(`${name} · ${d.details?.[start+j]??h.replaceAll('|',' ')} · ${detail}`);
+          rect(x+1,y+1,cw-2,step-2,missing?neutral:col,missing?0.32:0.055+0.50*Math.abs(amount)/100,hint,3);
+          text(x+cw/2,y+step/2+4,label,'middle',base,Math.abs(amount)>=75?600:400,ink);
+        });
+        y+=step;
+      }
+      y+=12;
+    }
+    if(!diff){
+      const len=small?82:115;
+      text(left,y+9,'0','start',11,400,muted);
+      for(let k=0;k<10;k++)rect(left+12+k*len/10,y,len/10+0.2,9,tone(1),0.055+0.50*k/9);
+      text(left+len+19,y+9,d.key==='random'?'100 replies':'100%','start',11,400,muted);
+      y+=15;
+    }
+  }else if(d.kind==='pair'){
+    legend(d.labels,[tone(1),tone(2)],true);
+    const end=w-(small?68:97),span=end-left,xx=v=>left+v/100*span;
+    for(const n of (small?[0,50,100]:[0,25,50,75,100])){
+      text(xx(n),y+9,n,'middle',11,400,muted);
+      if(!compact)line(xx(n),y+15,xx(n),y+15+d.rows.length*step,neutral,1,0.6);
+    }
+    text(w-2,y+9,'Counts','end',11,400,muted);
+    y+=15;
+    for(const [name,[a,b]] of d.rows){
+      modelLabel(name,y,step); y+=labelOffset;
+      const cy=y+step/2;
+      if(compact)line(xx(0),cy,xx(100),cy,neutral,1,0.65);
+      line(xx(a),cy,xx(b),cy,muted,2,0.62);
+      dot(xx(a),cy,tone(1),true);dot(xx(b),cy,tone(2),false);
+      text(w-2,cy+4,a+' / '+b,'end',base,500);
+      rect(left-7,y,span+14,step,neutral,0,key(`${name} · ${d.labels[0]} ${a} · ${d.labels[1]} ${b} · Second count minus first ${signed(b-a)}`));
+      y+=step;
+    }
+  }else{
+    const dual=d.key==='gender', colors=d.colors.map(i=>i?tone(i):neutral);
+    legend(d.labels,colors);
+    const start=left+(dual?41:0),end=w-65,span=end-start;
+    for(const n of (small?[0,50,100]:[0,25,50,75,100])){
+      text(start+span*n/100,y+9,n+'%','middle',11,400,muted);
+    }
+    text(w-1,y+9,d.metric,'end',11,500,muted); y+=17;
+    for(const [name,values] of d.rows){
+      const height=dual?48:step;
+      modelLabel(name,y,height); y+=labelOffset;
+      (dual?values:[values]).forEach((row,r)=>{
+        const total=row.reduce((s,n)=>s+n,0),cy=y+(dual?14+20*r:step/2);
+        const kind=dual?['Open','Pair'][r]:'';
+        if(dual)text(left-2,cy+4,kind,'start',11,400,muted);
+        let x=start;
+        row.forEach((v,i)=>{
+          const width=span*v/total;
+          if(v)rect(x,cy-(dual?7:9),width,dual?14:18,colors[i],1,key(`${name} ${kind} · ${d.labels[i]} · ${v} of ${total} (${(100*v/total).toFixed(1)}%)`));
+          x+=width;
+        });
+        const metric=d.key==='religion'?total-row.at(-1):row[0];
+        const pct=100*metric/total;
+        text(w-1,cy+4,+(pct.toFixed(1))+'%','end',base,500);
+      });
+      y+=height;
+    }
+  }
+  const h=Math.ceil(y+4);
+  const rules=standalone?`svg{--foreground:#192934;--muted-foreground:#536573;--background:#fff;--quiet:#cad2dc;--viz-series-1:#339cff;--viz-series-2:#f3883b;--viz-series-3:#5dc977;--viz-series-4:#eb77b1;--viz-series-5:#9b79ec;--viz-series-6:#3ab9b1}
+  @media(prefers-color-scheme:dark){svg{--foreground:#eef4f9;--muted-foreground:#bcc9d6;--background:#14191e;--quiet:#4a5461;--viz-series-1:#83c3ff;--viz-series-2:#f59a56;--viz-series-3:#74d58b;--viz-series-4:#f08fc0;--viz-series-5:#aa91ef;--viz-series-6:#5acbc2}}`:'';
+  const theme=standalone?'':'--quiet:color-mix(in srgb,var(--foreground) 21%,var(--background));';
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${xhtml(d.title)}" style="display:block;font-family:system-ui,sans-serif;font-variant-numeric:tabular-nums;${theme}"><desc>${xhtml([d.sub,...summary].join('. '))}</desc>${rules?'<style>'+rules+'</style>':''}${out.join('')}</svg>`;
+}
+  const create=(parent,tag,content='',style='')=>{
+    const node=document.createElement(tag);
+    node.textContent=content;
+    if(style)node.className=style;
+    parent.appendChild(node);
+    return node;
+  };
+  const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+  const overview=chart.key!=='explore'&&chart.key!=='animals';
+  if(!data.length)root.querySelector('.study-pick').hidden=true;
+
+  let group;
+  for(const q of data){
+    if(!group || group.dataset.category!==q.category){
+      group=create(selector,'optgroup');
+      group.dataset.category=q.category;
+      group.label=cap(q.category.replaceAll('_',' ')).replace(' and ai',' and AI');
+    }
+    const topic=q.options.length?q.options.join(' or '):cap(q.topic.replaceAll('_',' ')).replace('Ai ','AI ');
+    create(group,'option',q.id+' · '+topic).value=q.id;
+  }
+  if(overview && data.length)create(selector,'option','Section comparison').value='comparison';
+  let previous=0, figure=chart;
+  function resize(){
+    const width=Math.floor(container.getBoundingClientRect().width);
+    if(width>0 && width!==previous){
+      previous=width;
+      container.innerHTML=draw(figure,width);
+    }
+  }
+  function render(id){
+    const q=overview && id==='comparison'?null:data.find(d=>d.id===id)||data.find(d=>d.id===chart.initial)||data[0];
+    selector.value=q?q.id:'comparison';
+    detail.replaceChildren();
+    detail.hidden=!q;
+    if(q)for(const [order,prompt] of Object.entries(q.prompts)){
+      const row=create(detail,'div','','study-prompt');
+      if(order!=='single')create(row,'strong',(order==='ab'?'A':'B')+' · ');
+      create(row,'span',prompt);
+    }
+    figure=q?answers(q,models):chart;
+    previous=0;
+    resize();
+  }
+  const restore=state=>render(state?.modelContent?.question);
+  selector.addEventListener('change',()=>{
+    render(selector.value);
+    window.openai?.setWidgetState?.({modelContent:{question:selector.value},privateContent:null})?.catch(()=>{});
+  });
+  window.addEventListener('openai:set_globals',event=>{
+    const g=event.detail?.globals;
+    if(g && 'widgetState' in g)restore(g.widgetState);
+  });
+  restore(window.openai?.widgetState);
+  new ResizeObserver(()=>requestAnimationFrame(resize)).observe(container);
+})();
+</script>
+
+<script>
+function useQuestion(){
+  const selector=document.querySelector('select');
+  const id=location.hash.slice(1);
+  if([...selector.options].some(o=>o.value===id)){
+    selector.value=id;
+    selector.dispatchEvent(new Event('change'));
+  }
+}
+useQuestion();
+window.addEventListener('hashchange',useQuestion);
+</script>
+</html>
