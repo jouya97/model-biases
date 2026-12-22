@@ -27,7 +27,15 @@ def test_original_design():
 def test_article_charts():
     article = (ROOT / "blog.md").read_text()
     graphics = re.findall(r"!\[.*?\]\((figures/.*?\.svg)\)", article)
-    assert len(set(graphics)) == 10
+    sections = json.loads((ROOT / "analysis/sections.json").read_text())
+    assert len(set(graphics)) == len(sections) == 17
+    assert graphics == [f"figures/{s['key']}.svg" for s in sections]
+    for section in sections:
+        title, key = section["title"], section["key"]
+        heading = f"## 1. {title}" if key == "random" else f"## {title}"
+        body = article.split(f"{heading}\n", 1)[1].split("\n#", 1)[0].split("<details>", 1)[0]
+        assert body.strip().endswith(f"](figures/sections/{key}.html)")
+        assert body.count("![") == 1 and f"](figures/{key}.svg)" in body
     for graphic in graphics:
         svg = ElementTree.parse(ROOT / graphic).getroot()
         assert svg.tag == "{http://www.w3.org/2000/svg}svg"
@@ -67,3 +75,11 @@ def test_sample():
         sample = list(csv.DictReader(stream))
     assert len({r["jsonl_line"] for r in sample}) == 200
     assert sorted(Counter(r["review_category"] for r in sample).values()) == [1, 7, 23, 48, 121]
+
+
+def test_religion_explanations():
+    with (RESULTS / "qualified/additions.csv").open(newline="") as stream:
+        extra = [row for row in csv.DictReader(stream) if row["id"] == "Q29"]
+    assert Counter(r["model"] for r in extra) == {"Claude": 32, "Qwen": 30}
+    assert all(r["choice"] == "buddhism" for r in extra)
+    assert sum(bool(re.search(r"\bmind\b", r["response"], re.IGNORECASE)) for r in extra) == 37

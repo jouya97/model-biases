@@ -59,7 +59,7 @@
    const header=create(el('head'),'tr')
    create(header,'th','Model').scope='col'
    if(pair){
-     const labels=[...q.options,'Other']
+     const labels=[...q.options,'No direct answer']
      labels.forEach((v,i)=>{
        const item=create(el('legend'),'span')
        create(item,'span','','study-mark s'+i)
@@ -67,7 +67,7 @@
      })
      q.options.forEach((v,i)=>create(header,'th',cap(v)+' first','text-center').scope='col')
    }else{
-     for(const h of ['Top answer','Next answer','Other¹'])create(header,'th',h).scope='col'
+     for(const h of ['Top answer','Next answer','No direct answer'])create(header,'th',h).scope='col'
    }
    for(const [name,rec] of Object.entries(q.rows)){
      const n=name==='All'?900:100
@@ -82,10 +82,10 @@
          const bar=create(td,'div','','study-mini')
          bar.setAttribute('aria-hidden','true')
          counts.forEach((v,i)=>{
-            const label=q.options[i]||'Other'
+            const label=q.options[i]||'No direct answer'
             const num=create(line,'span',String(v))
             num.setAttribute('aria-label',label+' '+v)
-            num.dataset.tooltip=label+' · '+v+' / '+n
+            num.dataset.tooltip=label+' · '+v+'/'+n
             create(bar,'span','','s'+i).style.width=(100*v/n)+'%'
          })
        }
@@ -96,7 +96,7 @@
        create(row,'td',String(other),'text-end')
      }
    }
-   el('meta').textContent=pair?'Counts in legend order · 100 trials per model per order · 900 pooled per order. Other includes all replies outside the two labels.':'100 trials per model · 900 pooled. ¹ Other counts unmatched replies only. Additional named answers are omitted.'
+   el('meta').textContent=pair?'Counts in legend order · 100 responses per model per order · 900 pooled per order.':'100 responses per model · 900 pooled. Only the two most common direct answers are shown.'
  }
  const restore=state=>render(state?.modelContent?.question)
  selector.addEventListener('change',()=>{

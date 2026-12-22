@@ -29,8 +29,8 @@
     return node;
   };
   const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
-  const overview=chart.key!=='explore'&&chart.key!=='animals';
-  if(!data.length)root.querySelector('.study-pick').hidden=true;
+  const overview=chart.kind==='stack' && data.length>1;
+  if(data.length<2)root.querySelector('.study-pick').hidden=true;
 
   let group;
   for(const q of data){
@@ -42,7 +42,7 @@
     const topic=q.options.length?q.options.join(' or '):cap(q.topic.replaceAll('_',' ')).replace('Ai ','AI ');
     create(group,'option',q.id+' · '+topic).value=q.id;
   }
-  if(overview && data.length)create(selector,'option','Section comparison').value='comparison';
+  if(overview)create(selector,'option','Compare the ten pairs').value='comparison';
   let previous=0, figure=chart;
   function resize(){
     const width=Math.floor(container.getBoundingClientRect().width);

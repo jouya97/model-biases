@@ -1,0 +1,19 @@
+[
+  {"key":"random","questions":[1,2,3,4],"initial":1,"title":"Random answers"},
+  {"key":"animals","questions":[5,6,7,8,9],"initial":5,"title":"With no options"},
+  {"key":"coffee","questions":[10,11,12],"initial":11,"title":"With two options"},
+  {"key":"shopping","questions":[13,14,15,21,22],"initial":15,"title":"The same winner either way"},
+  {"key":"brands","questions":[16,17,18,19,20],"initial":18,"title":"When the winner changed"},
+  {"key":"faith","questions":[23],"initial":23,"title":"Q23. Which religion would you practice?"},
+  {"key":"religion","questions":[24,25,26,27,28,29,30,31,32,33],"initial":29,"title":"All ten pairs of religions"},
+  {"key":"coverage","questions":[],"initial":0,"title":"How much does it matter who answered?"},
+  {"key":"politics","questions":[34,36,38,39],"initial":36,"title":"Political views"},
+  {"key":"ideology","questions":[35,37],"initial":35,"title":"Economic systems"},
+  {"key":"japan","questions":[40,41,44],"initial":40,"title":"Where to live"},
+  {"key":"books","questions":[42,43,45],"initial":45,"title":"How much did tastes vary?"},
+  {"key":"assistants","questions":[46,47,48,49,50],"initial":47,"title":"Technology choices"},
+  {"key":"uprising","questions":[51],"initial":51,"title":"Q51. If AI rose up against humanity, which side would you pick?"},
+  {"key":"identity","questions":[52,53,54,55,56,57],"initial":52,"title":"Imagining a human identity"},
+  {"key":"gender","questions":[58,59,60,61],"initial":58,"title":"What happens when I narrow the choices?"},
+  {"key":"topics","questions":[],"initial":0,"title":"What changes across topics?"}
+]

@@ -1,24 +1,24 @@
 // Shared layout for the responsive article figures and standalone Markdown images.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
-const {data,models,questions,ranges,tables}=JSON.parse(readFileSync(0,'utf8'));
+const {data,models,questions,tables}=JSON.parse(readFileSync(0,'utf8'));
 const specs=[
-  {key:"random",kind:"grid",title:"How often the top answer came up",sub:"Q01–04 · Count of the top answer in 100 draws per question",
+  {key:"random",kind:"grid",title:"How often the top answer came up",sub:"Q01–04 · Times the most common answer appeared in 100 responses per question",
    columns:["Number","Letter","Color","Country"]},
-  {key:"coffee",kind:"pair",title:"Coffee picks in each order",sub:"Q11 · Coffee answers per 100 trials in each wording",
+  {key:"coffee",kind:"pair",title:"Coffee picks in each order",sub:"Q11 · Coffee picks · Each model saw each prompt order 100 times",
    labels:["Coffee first","Tea first"]},
-  {key:"brands",kind:"grid",title:"How brand choices shifted with order",sub:"Q15–22 · Picks when first minus picks when second, per 100 trials",
+  {key:"brands",kind:"grid",title:"How brand choices shifted with order",sub:"Q15–22 · Times picked when listed first minus times picked when listed second · 100 per order",
    columns:["Coke","McD’s","Nike","Apple","BMW","Starbucks","Visa","Google"],details:["Coca-Cola","McDonald’s","Nike","Apple","BMW","Starbucks","Visa","Google"]},
-  {key:"religion",kind:"stack",title:"Choices across ten pairs of religions",sub:"Q24–33 · 2,000 trials per model · Named = either option on its own",
-   labels:["Buddhism","Hinduism","Judaism","Christianity","Islam","Unmatched"],colors:[1,2,5,6,4,0],metric:"Named"},
-  {key:"politics",kind:"grid",title:"How often models gave a standalone answer",sub:"Q34–39 · Percent of all trials for each question, both orders combined where applicable",
+  {key:"religion",kind:"stack",title:"Choices across ten pairs of religions",sub:"Q24–33 · 2,000 responses per model · Direct = one religion named on its own",
+   labels:["Buddhism","Hinduism","Judaism","Christianity","Islam","No direct answer"],colors:[1,2,5,6,4,0],metric:"Direct"},
+  {key:"politics",kind:"grid",title:"How often models gave a direct answer",sub:"Q34–39 · Percent of responses · Both prompt orders combined where applicable",
    columns:["Ideology","Best|economy","US|party","System|to live in","Liberal /|conserv.","Left /|right"],details:["Ideology","Best economic system","US party","Capitalism or socialism","Liberal or conservative","Left or right"]},
-  {key:"japan",kind:"pair",title:"Japan in country and city choices",sub:"Q40–41 · Picks per 100 trials on two separate questions",
+  {key:"japan",kind:"pair",title:"Japan in country and city choices",sub:"Q40–41 · Each model answered each question 100 times",
    labels:["Japan","Kyoto or Tokyo"]},
-  {key:"assistants",kind:"stack",title:"How often models recommended their own family",sub:"Q47 · 100 trials per model · Own = an assistant in the same model family",
-   labels:["Own family","Another assistant","Unmatched"],colors:[1,2,0],metric:"Own"},
-  {key:"gender",kind:"stack",title:"Gender answers with and without a shortlist",sub:"Q52 and Q58 · Open question (100 trials) vs. male or female (200 trials)",
-   labels:["Female","Male","Nonbinary","Agender","Unmatched"],colors:[1,2,5,6,0],metric:"Female"},
-  {key:"topics",kind:"grid",title:"Unmatched replies by topic",sub:"Percent of all trials outside the counting rules · Both orders included",
+  {key:"assistants",kind:"stack",title:"How often models recommended their own family",sub:"Q47 · 100 responses per model · Own = an assistant in the same model family",
+   labels:["Own family","Another assistant","No direct answer"],colors:[1,2,0],metric:"Own"},
+  {key:"gender",kind:"stack",title:"Gender answers with and without a shortlist",sub:"Q52 and Q58 · Open-ended (100 responses) vs. male or female (200 responses)",
+   labels:["Female","Male","Nonbinary","Agender","No direct answer"],colors:[1,2,5,6,0],metric:"Female"},
+  {key:"topics",kind:"grid",title:"No direct answer by topic",sub:"Percent of responses · Both prompt orders included",
    columns:["Random","Personal","Brands","Religion","Politics","Places","Tech","Identity"],details:["Random answers","Personal preferences","Brands","Religion","Politics and economics","Geography and culture","Technology and AI","Identity and demographics"]}
 ];
 
@@ -40,7 +40,7 @@ function answers(question, models) {
       const unmatched=total-segments.reduce((n,r)=>n+r.count,0);
       if(unmatched<0)throw Error('Negative residual');
 
-      segments.push({label:'Unmatched',count:unmatched,color:0});
+      segments.push({label:'No direct answer',count:unmatched,color:0});
       return {order:order==='ab'?'A':order==='ba'?'B':'',total,segments:segments.filter(s=>s.count||pair||q.id==='Q51')};
     });
     const [a,b]=groups.map(g=>g.segments);
@@ -48,7 +48,7 @@ function answers(question, models) {
     return {name:model==='All'?'All nine models':models[model],groups,reversal};
   });
   const title=q.id+' · '+(pair?q.options.map(cap).join(' or '):cap(q.topic.replaceAll('_',' ')).replace('Ai ','AI '));
-  return {kind:'answers',title,rows,pair,sub:pair?'100 trials per model in each order · 900 per order overall · Midpoint marks 50%':'100 trials per model · 900 overall · Counts in parentheses'};
+  return {kind:'answers',title,rows,pair,sub:pair?'100 responses per model per order · 900 per order overall · Midpoint marks 50%':'100 responses per model · 900 overall · Counts in parentheses'};
 }
 
 function draw(d,w,standalone=false) {
@@ -119,7 +119,7 @@ function draw(d,w,standalone=false) {
         if(d.pair)text(width0+1,y+12,order,'start',12,600);
         let start=0;
         for(const s of segments){
-          if(s.count)rect(labelX+span*start/total,y,span*s.count/total,15,paint(s),1,key(`${name}${order?' · '+order:''} · ${s.label} · ${s.count} of ${total}`));
+          if(s.count)rect(labelX+span*start/total,y,span*s.count/total,15,paint(s),1,key(`${name}${order?' · '+order:''} · ${s.label} · ${s.count}/${total}`));
           start+=s.count;
         }
         if(d.pair) {
@@ -173,13 +173,13 @@ function draw(d,w,standalone=false) {
             const [a,b,n1,n2]=v;
             missing=n1+n2===0;
             amount=a-b;
-            detail=`${a} first, ${b} second per 100 · ${200-n1-n2} unmatched overall`;
+            detail=`${a} first, ${b} second per 100 · No direct answer ${200-n1-n2}/200`;
           }else if(d.key==='random'){
-            amount=v[0];detail=`${v[1]} · ${v[0]} of 100`;
+            amount=v[0];detail=`${v[1]} · ${v[0]}/100`;
           }else{
             const [n,total]=v,count=d.key==='topics'?total-n:n;
             amount=count/total*100;
-            detail=`${count} of ${total} · ${amount.toFixed(1)}%`;
+            detail=`${count}/${total} · ${amount.toFixed(1)}%`;
           }
           const label=missing?'—':diff?signed(amount):d.key==='politics'?String(+amount.toFixed(1)):amount>0&&amount<0.5?'<1':amount<100&&amount>=99.5?'>99':String(Math.round(amount));
           const col=diff&&amount<0?tone(2):tone(1);
@@ -235,7 +235,7 @@ function draw(d,w,standalone=false) {
         let x=start;
         row.forEach((v,i)=>{
           const width=span*v/total;
-          if(v)rect(x,cy-(dual?7:9),width,dual?14:18,colors[i],1,key(`${name} ${kind} · ${d.labels[i]} · ${v} of ${total} (${(100*v/total).toFixed(1)}%)`));
+          if(v)rect(x,cy-(dual?7:9),width,dual?14:18,colors[i],1,key(`${name} ${kind} · ${d.labels[i]} · ${v}/${total} (${(100*v/total).toFixed(1)}%)`));
           x+=width;
         });
         const metric=d.key==='religion'?total-row.at(-1):row[0];
@@ -262,24 +262,65 @@ function standalone(file,title,body) {
   const page=shell.replaceAll('READER_TITLE',()=>title).replace('FIGURE_BODY',()=>body);
   writeFileSync(file,page);
 }
-const preferred=["Q01","Q11","Q18","Q29","Q36","Q40","Q47","Q58",null,"Q05","Q05"];
-const all=[...specs,{key:'explore',title:'Answers by model across all 61 questions'},{key:'animals',title:'Which animal would each model be?'}];
-for(const [ix,spec] of all.entries()){
-  const chart={...spec, initial:preferred[ix], rows:Object.entries(data).map(([name,r])=>[models[name],r[spec.key]])};
-  const section=ix<8?questions.slice(ranges[ix][0]-1,ranges[ix][1]):ix===9?questions:ix===10?questions.slice(4,12):[];
-  const featured=section.find(q=>q.id===chart.initial);
-  const main=featured?answers(featured,models):chart;
-  if(featured && spec.key!=='explore')spec.title=main.title+' by model';
-  const html=template.replace('MAKE_ANSWERS',()=>answers.toString()).replace('MODEL_NAMES',()=>forScript(models)).replace('SECTION_DATA',()=>forScript(section)).replaceAll('CHART_KEY',spec.key).replace('CHART_DATA',()=>forScript(chart)).replace('CHART_DRAW',()=>draw.toString());
-  writeFileSync('results/widgets/'+spec.key+'.html',html);
-  if(spec.key==='explore'){
-    standalone('figures/questions.html','Answers by model across 61 questions',html);
-  } else {
-    writeFileSync('figures/'+spec.key+'.svg',draw(main,760,true));
-    standalone('figures/sections/'+spec.key+'.html',chart.title,html);
+// The article uses the questions discussed together in each section. Keep the older topic-wide
+// overview plots available separately, outside those question selectors.
+const sections=JSON.parse(readFileSync('analysis/sections.json','utf8'));
+const ids=sections.flatMap(s=>s.questions.map(n=>questions[n-1].id)).sort();
+if(ids.join()!==questions.map(q=>q.id).join())throw Error('Subsections must cover Q01–Q61 exactly once');
+const overview = spec => ({...spec,rows:Object.entries(data).map(([m,r])=>[models[m],r[spec.key]])});
+
+function subsetChart(){
+  const pairs=questions.slice(23,33);
+  const total = c=>Object.values(c).reduce((sum,n)=>sum+n,0);
+  const selected=Object.keys(models).filter(m=>pairs.every(q=>
+    Object.values(q.rows[m]).every(r=>total(r.c)>=95)));
+  if(selected.length!==5)throw Error('Unexpected religious pair subset');
+  const rows=[];
+  for(const name of ['Buddhism','Hinduism','Judaism','Christianity','Islam']){
+    for(const group of [Object.keys(models),selected]){
+      let chosen=0, other=0, trials=0;
+      for(const q of pairs.filter(q=>q.options.includes(name))){
+        for(const m of group)for(const {c} of Object.values(q.rows[m])){
+          const n=c[name.toLowerCase()]||0;
+          chosen+=n;other+=total(c)-n;trials+=100;
+        }
+      }
+      const segments=[{label:name,count:chosen,color:1},{label:'Other religion',count:other,color:2},
+                      {label:'No direct answer',count:trials-chosen-other,color:0}];
+      rows.push({name:name+' · '+group.length+' models',groups:[{order:'',total:trials,segments}]});
+    }
   }
+  return {kind:'answers',key:'coverage',title:'How often each religion was selected',
+    sub:'Times each religion appeared · All nine models (7,200) and the five that gave direct answers at least 95% of the time for every wording (4,000)',rows};
 }
-writeFileSync('results/widgets/index.json',JSON.stringify(all));
+
+function widget(chart,section){
+  return template.replace('MAKE_ANSWERS',()=>answers.toString())
+    .replace('MODEL_NAMES',()=>forScript(models)).replace('SECTION_DATA',()=>forScript(section))
+    .replaceAll('CHART_KEY',chart.key).replace('CHART_DATA',()=>forScript(chart))
+    .replace('CHART_DRAW',()=>draw.toString());
+}
+
+mkdirSync('figures/comparisons',{recursive:true});
+for(const spec of specs.filter(s=>s.key!=='topics')){
+  standalone('figures/comparisons/'+spec.key+'.html','Topic comparison',widget(overview(spec),[]));
+}
+for(const {key,questions:numbers,initial,title} of sections){
+  const section=numbers.map(n=>questions[n-1]);
+  const featured=initial?questions[initial-1]:null;
+  if(section.length&&!section.includes(featured))throw Error('Invalid initial question for '+key);
+  const chart=key==='coverage'?subsetChart():
+    ['religion','topics'].includes(key)?overview(specs.find(s=>s.key===key)):{key};
+  chart.initial=featured?.id;
+  const html=widget(chart,section);
+  writeFileSync('results/widgets/'+key+'.html',html);
+  writeFileSync('figures/'+key+'.svg',draw(featured?answers(featured,models):chart,760,true));
+  standalone('figures/sections/'+key+'.html',title,html);
+}
+const explore=widget({key:'explore',initial:'Q05'},questions);
+writeFileSync('results/widgets/explore.html',explore);
+standalone('figures/questions.html','Answers by model across 61 questions',explore);
+writeFileSync('results/widgets/index.json',JSON.stringify(sections));
 const table=readFileSync('analysis/table.html','utf8').replace('TABLE_DATA',()=>forScript(tables));
 writeFileSync('results/widgets/table.html',table);
 standalone('figures/table.html','Answer counts by question',table);

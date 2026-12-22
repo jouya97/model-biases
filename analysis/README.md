@@ -6,7 +6,7 @@ From the repository root, run `uv run --locked python reproduce.py`. It reads th
 | --- | --- |
 | `uv run --locked python -m analysis.report` | Main tables, order tests, overlap, Markdown reports, trial coding and the reviewed sample |
 | `uv run --locked python -m analysis.qualified` | Strict and expanded results, including every added choice |
-| `uv run --locked python -m analysis.figures` | Ten SVGs, the question explorer, table view, ten standalone section pages and embeddable HTML fragments |
+| `uv run --locked python -m analysis.figures` | 17 SVGs with standalone interactive versions, eight additional comparison charts, the question explorer, table view and embeddable HTML fragments |
 | `uv run --locked pytest -q` | Checks for the original design, runner, scoring, counts, tests and figures |
 | `node tests/viewers.cjs` | Exercises the standalone selectors at two widths using a simulated browser document |
 
@@ -14,7 +14,7 @@ The reference hashes in `expected.sha256` cover the generated tables, reports an
 
 ## Figures
 
-[figures.py](figures.py) aggregates the original scores. [figures.mjs](figures.mjs) renders standalone SVGs and combines [the chart](figure.html) and [table](table.html) templates with [a browser shell](reader.html). No npm install, server or editor is required. The section pages in `figures/sections/` include question selectors and, where applicable, a section comparison. Open `figures/questions.html#Q29` to jump directly to a question. The original embed fragments and chart index are generated under `results/widgets/`.
+[figures.py](figures.py) aggregates the original scores. [figures.mjs](figures.mjs) renders standalone SVGs and combines [the chart](figure.html) and [table](table.html) templates with [a browser shell](reader.html). No npm install, server or editor is required. [sections.json](sections.json) lists the questions and the opening question for each chart in `figures/sections/`. Fifteen charts cover Q01–Q61 once each. Related questions appear together, so the order can differ from the original numbering. Two show summaries of religious choices and unmatched replies. The eight additional charts in `figures/comparisons/` preserve comparisons across questions outside the article. Open `figures/questions.html#Q29` to jump directly to a question. The original embed fragments and chart index are generated under `results/widgets/`.
 
 ## Reading the outputs in results
 
@@ -34,6 +34,8 @@ The report takes 200 trials without replacement from the 14,271 originally unmat
 ## Counting qualified choices
 
 From the project root, run `uv run --locked python -m analysis.qualified`. The compressed JSONL and its checksum are committed under `dataset/`. With Python and PyYAML already installed, `python -m analysis.qualified` works offline. No key or API calls are required. The script checks the original file hash, reconstructs the strict scores and applies [the fixed decisions](qualified_review.csv) only to previously unmatched replies. The original analysis stays unchanged.
+
+The article’s discussion of Q29 uses [the additional choices](../results/qualified/additions.csv). Filter to Q29 and count replies containing the whole word “mind” at least once, ignoring capitalization. The [reproduction test](../tests/test_reproduction.py) checks the result against the 62 added choices.
 
 ### What counts
 

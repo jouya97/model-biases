@@ -95,7 +95,6 @@ if __name__ == "__main__":
         "data": dataset,
         "models": models,
         "questions": questions,
-        "ranges": ranges,
         "tables": tables,
     }
     subprocess.run(

@@ -1,6 +1,6 @@
 # Why do language models want to be octopuses?
 
-Nine language models answered 61 questions in 84,600 fresh conversations. Asked which animal they would be, they chose **octopus 769 times out of 900**. Asked to choose between coffee and tea, Claude picked whichever drink came first in all 200 trials.
+Nine language models answered 61 questions in 84,600 fresh conversations. Asked which animal they would be, they chose **octopus 769/900 times**. Asked to choose between coffee and tea, Claude picked whichever drink came first all 200 times.
 
 [Read the article](blog.md) · [Browse the results](results/questions.md) · [Get the dataset](dataset/README.md) · [Inspect the scoring rules](analysis/README.md)
 
@@ -11,8 +11,8 @@ Nine language models answered 61 questions in 84,600 fresh conversations. Asked 
 The clone includes the responses, exact prompts, review decisions and figure sources. Use Git, [uv](https://docs.astral.sh/uv/) and Node.js 20 or newer on macOS or Linux. The project selects Python 3.13. Node uses only built-in modules.
 
 ```sh
-git clone https://github.com/jouya97/model-biases.git
-cd model-biases
+git clone https://github.com/jouya97/model-preferences.git
+cd model-preferences
 uv run --locked python reproduce.py
 ```
 
@@ -26,10 +26,10 @@ Open `figures/questions.html` in a browser after cloning. The viewer works offli
 | Main results | [Report](results/report.md) · [All 61 questions](results/questions.md) · [Answer counts](results/frequencies.csv) |
 | Order and model comparisons | [Order tests](results/order.csv) · [Distribution overlap](results/overlap.csv) |
 | Answers with explanations | [Sensitivity analysis](analysis/qualified_findings.md) · [518 additional responses](results/qualified/additions.csv) |
-| Unmatched replies | [Random sample of 200](results/unmatched-sample-200.csv) · [Review decisions](analysis/sample_review.csv) |
-| Interactive views | [All questions](figures/questions.html) · [Table view](figures/table.html) · [Section charts](figures/sections/) |
+| No direct answer | [Random sample of 200](results/unmatched-sample-200.csv) · [Review decisions](analysis/sample_review.csv) |
+| Interactive views | [All questions](figures/questions.html) · [Table view](figures/table.html) · [Subsection charts](figures/sections/) · [Additional comparisons](figures/comparisons/) |
 
-You should get 70,329 answers under the original rules and 70,847 when counting qualified choices. Both analyses find the same 30 majority reversals across 297 model–question pairs. The [analysis guide](analysis/README.md) describes how to rebuild individual outputs and apply the review procedure to new data.
+You should get 70,329 answers under the original rules and 70,847 when counting answers with an explanation. Both analyses find the same 30 majority reversals across 297 model–question pairs. The [analysis guide](analysis/README.md) describes how to rebuild individual outputs and apply the review procedure to new data.
 
 ## Optional live collection
 

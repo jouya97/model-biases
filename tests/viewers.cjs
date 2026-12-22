@@ -21,11 +21,18 @@ class Element {
   }
 }
 
-const sections = fs.readdirSync('figures/sections').filter(s => s.endsWith('.html'));
-assert.equal(sections.length, 10);
+const specs = require('../analysis/sections.json');
+const sections = specs.map(s => 'sections/' + s.key + '.html');
+const comparisons = fs.readdirSync('figures/comparisons')
+  .filter(s => s.endsWith('.html')).map(s => 'comparisons/' + s);
+assert.equal(comparisons.length, 8);
+const qid = i => 'Q' + String(i).padStart(2, '0');
+const covered = [];
 let checks = 0;
-for (const file of ['questions.html', 'table.html', ...sections.map(s => 'sections/' + s)]) {
+for (const file of ['questions.html', 'table.html', ...sections, ...comparisons]) {
   const html = fs.readFileSync('figures/' + file, 'utf8');
+  assert.ok(html.includes('No direct answer'), file);
+  assert.doesNotMatch(html, /Unmatched|[0-9] trials|standalone answer/, file);
   const selector = new Element(), plot = new Element(), body = new Element();
   const detail = new Element();
   const elements = {
@@ -47,9 +54,18 @@ for (const file of ['questions.html', 'table.html', ...sections.map(s => 'sectio
     assert.equal(selector.options.length, 61);
     assert.equal(selector.value, 'Q29');
   }
+  if (sections.includes(file)) {
+    const {questions, key} = specs[sections.indexOf(file)];
+    const ids = selector.options.map(o => o.value);
+    const expected = questions.map(qid);
+    covered.push(...ids.filter(id => id !== 'comparison'));
+    if (key === 'religion') expected.push('comparison');
+    assert.deepEqual(ids, expected, file);
+    assert.equal(!!querySelector('.study-pick').hidden, questions.length < 2);
+  }
   if (!selector.options.length) {
-    assert.equal(file, 'sections/topics.html');
     assert.match(plot.innerHTML, /<svg/);
+    assert.doesNotMatch(plot.innerHTML, /NaN|undefined|="-?Infinity"/);
   }
   for (const option of selector.options) {
     for (const width of [320, 760]) {
@@ -70,4 +86,5 @@ for (const file of ['questions.html', 'table.html', ...sections.map(s => 'sectio
     }
   }
 }
+assert.deepEqual(covered.sort(), Array.from({length:61}, (_,i) => qid(i+1)));
 console.log('Passed ' + checks + ' selector and width checks.');
